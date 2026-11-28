@@ -49,7 +49,7 @@ cannot move squad, and its squad's order cannot change. The hold ends early when
 is spent, that is, used up: the target or the ship it guards is gone, or the ship has
 arrived at its go-to point. The details are on the [commander page](/commander/).
 
-<!-- figure-idea: a timeline of one ship's orders over thirty seconds, under the old three-second locks (a new order every second or two, from squad moves and squad orders slipping past each other's locks) and under the five-second hold (each order a solid five-second bar, cut short only when its target dies). Helps a reader see the gap in the old locks and what the hold changes. -->
+<div data-figure="diagram" data-src="figures/order-hold.svg" data-caption="A sketch of one ship under each rule, not a recorded match. The numbers under each strip are the measured ones from the table below, for c1_shaped against the scripted commander on the same 144 matches."></div>
 
 `c1_shaped`, the learned commander already on the live page, against the scripted
 commander on the same 144 matches under both rules. "Orders a ship-minute" is how many new
@@ -143,3 +143,5 @@ phase 1, and the live page now applies the hold to them.
   give. That is the pilots' side of the loop, and it is their turn next.
 - The script losing to random orders needs a look before the pilots' next night, since
   their matches are commanded by it.
+
+<div data-figure="diagram" data-name="training-loop" data-caption="This night was the second commander phase. The pilots' turn comes next."></div>

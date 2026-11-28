@@ -149,7 +149,7 @@ was settled before training could reward holding back.
   reading (launch entropy near zero from the start, first launch always at 2 s); we did
   not test it directly.
 
-  <!-- figure-idea: why holding is hard to stumble on: a strip of the commander's successive decisions, each a coin flip "launch / don't", showing how fast a 10% or 30% launch chance empties the hangar against the long unbroken run of "don't" that hold_late needs; one decision "hold until hull < 60%" beside it as the alternative. -->
+  <div data-figure="diagram" data-src="figures/hold-odds.svg" data-caption="Computed, not measured: the chance that a commander exploring at random keeps the whole reserve docked, deciding once a second with three launch choices each time. Our commanders' launch choices were far less random than this from the first updates."></div>
 
 - **The carrier's position is learnable but was not worth much here.** `from_c3`'s
   carrier closes to 190 m by 90 s, near `carrier_push`'s path, and its attack is level

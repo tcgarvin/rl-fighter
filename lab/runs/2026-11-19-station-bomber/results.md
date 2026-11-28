@@ -23,8 +23,8 @@ both sides, as they do in fleet fights.
 RL Fighter is a space-combat game in which every small ship is flown by a neural network
 (a pilot) that learned by trial and error, and each side has a commander that gives its
 ships orders. The strike craft are the fighter and strafer, whose guns are fixed to the
-nose so they must point at a target to shoot, and the gunship, slower, with turrets that
-aim on their own. Until this night there were three missions: team deathmatch (small
+nose so they must point at a target to shoot, and the gunship, slower, with turrets the
+pilot swings to aim without pointing the ship. Until this night there were three missions: team deathmatch (small
 ships only, last side standing), and two added in [the mission
 survey](../2026-10-30-mission-survey/results.md): the carrier battle, where each side's
 carrier launches its strike craft and a side wins by destroying the enemy carrier, and
@@ -177,7 +177,7 @@ bomber-specific orders, so its bombers spend their torpedoes on strike craft (37
 rather than the carrier (124). A learned pilot in a bomber barely fights: 33 damage a
 deathmatch against 127 as a gunship. The swap lowers its side's score by 0.38.
 
-<!-- figure-idea: a gunship's self-aiming turrets beside the bomber's fixed nose rack, with the torpedo's 240 m reach; shows why a pilot that treats a bomber as a gunship never lines up a shot. -->
+<div data-figure="diagram" data-src="figures/bomber-rack.svg" data-caption="The bomber's rack points where the hull points. Our pilots read the bomber as a gunship. In the station assault their bombers each dealt 36 damage to capital ships, where the script's dealt 305."></div>
 
 ## What we learned
 
@@ -186,8 +186,8 @@ deathmatch against 127 as a gunship. The swap lowers its side's score by 0.38.
   of the 150. That is the intended range. The two readings give identical matches.
 - **Pilots fly it zero-shot, but not the bomber.** The pilots read a bomber as the slow
   gunship class (a pilot's inputs describe each ship by a class, and the bomber has the
-  gunship's class). A gunship's turrets aim themselves, but the bomber's rack points where
-  the hull points.
+  gunship's class). A gunship's turrets swing to aim off the nose, but the bomber's
+  rack points only where the hull points.
   With no pilot trained on a fixed torpedo, pilot-flown bombers deal
   36 damage to capital ships per ship (the script's deal 305), and the attacker's win
   falls to 0.36–0.39. The bomber needs pilot training (drills and missions with

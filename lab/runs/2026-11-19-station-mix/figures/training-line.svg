@@ -1,0 +1,105 @@
+<svg class="diagram" viewBox="0 0 360 769" role="img" aria-labelledby="training-line-title training-line-desc">
+  <title id="training-line-title">Station mix: two training lines</title>
+  <desc id="training-line-desc">Two copies of pilot 1052 trained the same way with different randomness, mix_s1 (seed 191, bright line, filled dots) and mix_s2 (seed 192, soft line, open dots), each with saved copies at updates 725, 2200 and its final (2422 and 2447). Every value is the share of matches won against 1052. Top chart, new: attacking the station, 0 to 1. Both start at 0.23, 1052 attacking its own defence. mix_s1: 0.50 at 725, 0.85 at 2200, 0.87 at 2422. mix_s2: 0.54 at 725, 0.81 at 2200, 0.86 at 2447. A dashed line marks the plan's pass mark of 0.45. Below, old: three stacked charts on a closer scale from 0.2 to 0.6, each starting at 0.5, an even fight with the parent, with values at 725, 2200 and the final. Carrier battle: s1 0.48, 0.43, 0.42, s2 0.46, 0.30, 0.46. Convoy escort: s1 0.47, 0.39, 0.46, s2 0.45, 0.32, 0.41. 3 v 3 fight: s1 0.42, 0.42, 0.48, s2 0.50, 0.32, 0.31. The 3 v 3 is 48 matches a point, a margin of error of about plus or minus 0.14, the missions 192, about plus or minus 0.07.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">Two copies from one parent</text>
+  <text class="dg-small" x="20" y="41">Pilot 1052 trained twice the same way, with different</text>
+  <text class="dg-small" x="20" y="54">randomness (seeds 191 and 192). Each line starts at 1052</text>
+  <text class="dg-small" x="20" y="67">and runs through its saved copies at 725, 2,200 and the</text>
+  <text class="dg-small" x="20" y="80">final. Up: the share of matches won against 1052.</text>
+
+  <text class="dg-label dg-label--strong" x="20" y="112">New: attacking the station</text>
+  <path class="dg-grid" d="M48,233.0 H296 M48,198.0 H296 M48,163.0 H296 M48,128.0 H296" />
+  <path class="dg-line" d="M48,128 V268 H296 M48.0,268 V272 M147.2,268 V272 M246.4,268 V272" />
+  <path class="dg-line dg-dash" d="M48,205.0 H296" />
+  <text class="dg-small" x="43" y="271.5" text-anchor="end">0</text>
+  <text class="dg-small" x="43" y="236.5" text-anchor="end">0.25</text>
+  <text class="dg-small" x="43" y="201.5" text-anchor="end">0.5</text>
+  <text class="dg-small" x="43" y="166.5" text-anchor="end">0.75</text>
+  <text class="dg-small" x="43" y="131.5" text-anchor="end">1</text>
+  <text class="dg-small" x="48.0" y="283" text-anchor="middle">0</text>
+  <text class="dg-small" x="147.2" y="283" text-anchor="middle">1,000</text>
+  <text class="dg-small" x="246.4" y="283" text-anchor="middle">2,000</text>
+  <text class="dg-small" x="304" y="208.5">mark 0.45</text>
+  <path class="dg-curve dg-curve-soft" d="M48.0,236.3 L119.9,192.0 L266.2,154.8 L290.7,148.2" />
+  <path class="dg-curve" d="M48.0,236.3 L119.9,198.0 L266.2,148.8 L288.3,145.8" />
+  <circle class="dg-fill-fg" cx="48.0" cy="236.3" r="2.6" />
+  <circle class="dg-fill-fg" cx="119.9" cy="198.0" r="2.6" />
+  <circle class="dg-fill-fg" cx="266.2" cy="148.8" r="2.6" />
+  <circle class="dg-fill-fg" cx="288.3" cy="145.8" r="2.6" />
+  <circle class="box" cx="119.9" cy="192.0" r="2.5" />
+  <circle class="box" cx="266.2" cy="154.8" r="2.5" />
+  <circle class="box" cx="290.7" cy="148.2" r="2.5" />
+  <text class="dg-small" x="304" y="144.5">s1 0.87</text>
+  <text class="dg-small" x="304" y="156.5">s2 0.86</text>
+  <text class="dg-small" x="56.0" y="249.3">1052 attacking its own defence, 0.23</text>
+  <text class="dg-label dg-label--strong" x="20" y="316">Old: the missions it already knew</text>
+  <text class="dg-small" x="20" y="332">A closer scale, 0.2 to 0.6. Each starts at 0.5, an even</text>
+  <text class="dg-small" x="20" y="345">fight, since 1052 against itself wins half.</text>
+  <text class="dg-small dg-label--strong" x="48" y="372">Carrier battle</text>
+  <text class="dg-small" x="296" y="372" text-anchor="end">192 matches a point, about ± 0.07</text>
+  <path class="dg-grid" d="M48,419.0 H296 M48,384.0 H296" />
+  <path class="dg-line" d="M48,384 V454 H296 M48.0,454 V458 M147.2,454 V458 M246.4,454 V458" />
+  <path class="dg-line dg-dash" d="M48,410.2 H296" />
+  <text class="dg-small" x="43" y="457.5" text-anchor="end">0.2</text>
+  <text class="dg-small" x="43" y="422.5" text-anchor="end">0.4</text>
+  <text class="dg-small" x="43" y="387.5" text-anchor="end">0.6</text>
+  <path class="dg-curve dg-curve-soft" d="M48.0,401.5 L119.9,408.8 L266.2,436.1 L290.7,408.8" />
+  <path class="dg-curve" d="M48.0,401.5 L119.9,404.2 L266.2,413.3 L288.3,416.1" />
+  <circle class="dg-fill-fg" cx="48.0" cy="401.5" r="2.6" />
+  <circle class="dg-fill-fg" cx="119.9" cy="404.2" r="2.6" />
+  <circle class="dg-fill-fg" cx="266.2" cy="413.3" r="2.6" />
+  <circle class="dg-fill-fg" cx="288.3" cy="416.1" r="2.6" />
+  <circle class="box" cx="119.9" cy="408.8" r="2.5" />
+  <circle class="box" cx="266.2" cy="436.1" r="2.5" />
+  <circle class="box" cx="290.7" cy="408.8" r="2.5" />
+  <text class="dg-small" x="304" y="421.9">s1 0.42</text>
+  <text class="dg-small" x="304" y="409.9">s2 0.46</text>
+  <text class="dg-small dg-label--strong" x="48" y="476">Convoy escort</text>
+  <text class="dg-small" x="296" y="476" text-anchor="end">192 matches a point, about ± 0.07</text>
+  <path class="dg-grid" d="M48,523.0 H296 M48,488.0 H296" />
+  <path class="dg-line" d="M48,488 V558 H296 M48.0,558 V562 M147.2,558 V562 M246.4,558 V562" />
+  <path class="dg-line dg-dash" d="M48,514.2 H296" />
+  <text class="dg-small" x="43" y="561.5" text-anchor="end">0.2</text>
+  <text class="dg-small" x="43" y="526.5" text-anchor="end">0.4</text>
+  <text class="dg-small" x="43" y="491.5" text-anchor="end">0.6</text>
+  <path class="dg-curve dg-curve-soft" d="M48.0,505.5 L119.9,513.7 L266.2,536.5 L290.7,521.9" />
+  <path class="dg-curve" d="M48.0,505.5 L119.9,510.1 L266.2,524.6 L288.3,511.9" />
+  <circle class="dg-fill-fg" cx="48.0" cy="505.5" r="2.6" />
+  <circle class="dg-fill-fg" cx="119.9" cy="510.1" r="2.6" />
+  <circle class="dg-fill-fg" cx="266.2" cy="524.6" r="2.6" />
+  <circle class="dg-fill-fg" cx="288.3" cy="511.9" r="2.6" />
+  <circle class="box" cx="119.9" cy="513.7" r="2.5" />
+  <circle class="box" cx="266.2" cy="536.5" r="2.5" />
+  <circle class="box" cx="290.7" cy="521.9" r="2.5" />
+  <text class="dg-small" x="304" y="514.4">s1 0.46</text>
+  <text class="dg-small" x="304" y="526.4">s2 0.41</text>
+  <text class="dg-small dg-label--strong" x="48" y="580">3 v 3 fight</text>
+  <text class="dg-small" x="296" y="580" text-anchor="end">48 matches a point, about ± 0.14</text>
+  <path class="dg-grid" d="M48,627.0 H296 M48,592.0 H296" />
+  <path class="dg-line" d="M48,592 V662 H296 M48.0,662 V666 M147.2,662 V666 M246.4,662 V666" />
+  <path class="dg-line dg-dash" d="M48,618.2 H296" />
+  <text class="dg-small" x="43" y="665.5" text-anchor="end">0.2</text>
+  <text class="dg-small" x="43" y="630.5" text-anchor="end">0.4</text>
+  <text class="dg-small" x="43" y="595.5" text-anchor="end">0.6</text>
+  <path class="dg-curve dg-curve-soft" d="M48.0,609.5 L119.9,609.5 L266.2,640.5 L290.7,642.3" />
+  <path class="dg-curve" d="M48.0,609.5 L119.9,624.1 L266.2,624.1 L288.3,613.1" />
+  <circle class="dg-fill-fg" cx="48.0" cy="609.5" r="2.6" />
+  <circle class="dg-fill-fg" cx="119.9" cy="624.1" r="2.6" />
+  <circle class="dg-fill-fg" cx="266.2" cy="624.1" r="2.6" />
+  <circle class="dg-fill-fg" cx="288.3" cy="613.1" r="2.6" />
+  <circle class="box" cx="119.9" cy="609.5" r="2.5" />
+  <circle class="box" cx="266.2" cy="640.5" r="2.5" />
+  <circle class="box" cx="290.7" cy="642.3" r="2.5" />
+  <text class="dg-small" x="304" y="616.6">s1 0.48</text>
+  <text class="dg-small" x="304" y="645.8">s2 0.31</text>
+  <text class="dg-small" x="48.0" y="677" text-anchor="middle">0</text>
+  <text class="dg-small" x="147.2" y="677" text-anchor="middle">1,000</text>
+  <text class="dg-small" x="246.4" y="677" text-anchor="middle">2,000</text>
+
+  <text class="dg-small" x="172" y="696" text-anchor="middle">round of training (update), on every chart</text>
+  <text class="dg-small" x="20" y="718">Bright line, filled dots: s1 (mix_s1, seed 191).</text>
+  <text class="dg-small" x="20" y="731">Soft line, open dots: s2 (mix_s2, seed 192).</text>
+  <text class="dg-small" x="20" y="744">Dashed: the plan's pass mark, 0.45. ± is the margin</text>
+  <text class="dg-small" x="20" y="757">of error. Finals: s1 at 2,422, s2 at 2,447.</text>
+</svg>

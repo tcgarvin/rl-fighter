@@ -1,0 +1,66 @@
+<svg class="diagram" viewBox="0 0 360 568" role="img" aria-labelledby="fight-follow-title fight-follow-desc">
+  <title id="fight-follow-title">Fighting against following, second night</title>
+  <desc id="fight-follow-desc">A scatter of the second night's pilots. Across: combat rating in that night's round robin, from minus 150 to plus 500, higher fights better. Up: following, the mean of the three drill scores the entry's table uses (go-to, attack and defend), from 0 to 1. A dashed box in the top right corner, rating above plus 200 and following above 0.6, is labelled the goal: fights like the top four, follows like the followers. Nobody yet. fighters_pay1_462: rating +300, go-to 0.20, attack 0.25, defend 0.21, following 0.22. fighters_506: rating +255, go-to 0.21, attack 0.32, defend 0.36, following 0.30. fighters_959: rating +240, go-to 0.30, attack 0.50, defend 0.56, following 0.45. f995_701: rating +214, go-to 0.22, attack 0.14, defend 0.11, following 0.16. followers_955: rating +146, go-to 0.50, attack 0.81, defend 0.77, following 0.69. followers_513: rating +80, go-to 0.62, attack 0.88, defend 0.86, following 0.79. hide_644: rating minus 44, go-to 0.13, attack 0.18, defend 0.18, following 0.16. reward_300: rating minus 90, go-to 0.12, attack 0.12, defend 0.10, following 0.12. transit_300: rating minus 122, go-to 0.70, attack 0.87, defend 1.00, following 0.86. script: rating minus 416, go-to 1.00, attack 0.97, defend 1.00, following 0.99. scratch_417: rating minus 607, go-to 0.06, attack 0.08, defend 0.09, following 0.08. The script and scratch_417 are off the scale to the left: the script is marked by an arrow at the left edge, scratch_417 is named under the chart. Arrows run from parent to child: f995_701 to fighters_506. fighters_506 to fighters_959. f995_701 to fighters_pay1_462. transit_300 to followers_513. followers_513 to followers_955. reward_300 to hide_644. Not drawn, never drilled: f99_696, f995_400, w1_400, v1.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">Fight or follow, not yet both</text>
+  <text class="dg-small" x="20" y="41">Each dot is a pilot. Across: its combat rating. Up:</text>
+  <text class="dg-small" x="20" y="54">following, the mean of its go-to, attack and defend</text>
+  <text class="dg-small" x="20" y="67">drill scores, 0 to 1. It is not the order gate.</text>
+  <text class="dg-small" x="20" y="80">An arrow joins a pilot to a new one trained from it.</text>
+
+  <rect class="dg-line dg-dash" x="202.2" y="120.0" width="141.8" height="136.0" rx="3" />
+  <text class="dg-small" x="210.2" y="135.0">the goal: fights like the</text>
+  <text class="dg-small" x="210.2" y="148.0">top four, follows like the</text>
+  <text class="dg-small" x="210.2" y="161.0">followers. Nobody yet.</text>
+  <path class="dg-grid" d="M46,375.0 H336 M46,290.0 H336 M46,205.0 H336 M46,120.0 H336" />
+  <path class="dg-line" d="M46,114 V460 H336 M68.3,460 V465 M112.9,460 V465 M157.5,460 V465 M202.2,460 V465 M246.8,460 V465 M291.4,460 V465" />
+  <text class="dg-small" x="40" y="463.5" text-anchor="end">0</text>
+  <text class="dg-small" x="40" y="378.5" text-anchor="end">0.25</text>
+  <text class="dg-small" x="40" y="293.5" text-anchor="end">0.5</text>
+  <text class="dg-small" x="40" y="208.5" text-anchor="end">0.75</text>
+  <text class="dg-small" x="40" y="123.5" text-anchor="end">1</text>
+  <text class="dg-small" x="68.3" y="477" text-anchor="middle">−100</text>
+  <text class="dg-small" x="112.9" y="477" text-anchor="middle">0</text>
+  <text class="dg-small" x="157.5" y="477" text-anchor="middle">+100</text>
+  <text class="dg-small" x="202.2" y="477" text-anchor="middle">+200</text>
+  <text class="dg-small" x="246.8" y="477" text-anchor="middle">+300</text>
+  <text class="dg-small" x="291.4" y="477" text-anchor="middle">+400</text>
+  <text class="dg-small" x="191" y="494" text-anchor="middle">combat rating, second night's round robin</text>
+  <text class="dg-small" x="336" y="508" text-anchor="end">fights better →</text>
+  <text class="dg-small" x="20" y="104">↑ follows better</text>
+  <path class="dg-line" d="M209.9,402.7 L222.8,369.1" />
+  <path class="dg-arrow" d="M224.9,363.5 L225.6,370.1 L220.0,368.0 Z" />
+  <path class="dg-line" d="M226.2,354.8 L221.3,317.4" />
+  <path class="dg-arrow" d="M220.6,311.5 L224.3,317.0 L218.4,317.8 Z" />
+  <path class="dg-line" d="M212.0,404.5 L237.2,391.0" />
+  <path class="dg-arrow" d="M242.4,388.2 L238.6,393.7 L235.7,388.4 Z" />
+  <path class="dg-line" d="M62.3,170.1 L138.1,189.2" />
+  <path class="dg-arrow" d="M143.9,190.7 L137.4,192.1 L138.8,186.3 Z" />
+  <path class="dg-line" d="M151.5,194.9 L170.8,216.3" />
+  <path class="dg-arrow" d="M174.8,220.8 L168.6,218.3 L173.0,214.3 Z" />
+  <path class="dg-line" d="M75.7,418.3 L84.7,411.1" />
+  <path class="dg-arrow" d="M89.4,407.3 L86.6,413.4 L82.8,408.7 Z" />
+  <circle class="dg-fill-fg" cx="208.5" cy="406.4" r="3.2" />
+  <text class="dg-small" x="208.5" y="423.4" text-anchor="middle">f995_701</text>
+  <circle class="dg-fill-fg" cx="226.7" cy="358.8" r="3.2" />
+  <text class="dg-small" x="234.7" y="362.8" text-anchor="start">fighters_506</text>
+  <circle class="dg-fill-fg" cx="219.9" cy="306.5" r="3.2" />
+  <text class="dg-small" x="227.9" y="310.5" text-anchor="start">fighters_959</text>
+  <circle class="dg-fill-fg" cx="246.8" cy="385.8" r="3.2" />
+  <text class="dg-small" x="254.8" y="389.8" text-anchor="start">fighters_pay1_462</text>
+  <circle class="dg-fill-fg" cx="148.8" cy="191.9" r="3.2" />
+  <text class="dg-small" x="140.8" y="213.9" text-anchor="end">followers_513</text>
+  <circle class="dg-fill-fg" cx="178.2" cy="224.5" r="3.2" />
+  <text class="dg-small" x="182.2" y="241.5" text-anchor="end">followers_955</text>
+  <circle class="dg-fill-fg" cx="93.3" cy="404.2" r="3.2" />
+  <text class="dg-small" x="101.3" y="408.2" text-anchor="start">hide_644</text>
+  <circle class="dg-fill-fg" cx="72.6" cy="420.7" r="3.2" />
+  <text class="dg-small" x="66.6" y="437.7" text-anchor="start">reward_300</text>
+  <path class="dg-arrow" d="M47.0,123.3 L54.0,119.3 L54.0,127.3 Z" />
+  <text class="dg-small" x="58.0" y="133.3">the script, at −416</text>
+  <circle class="dg-fill-fg" cx="58.4" cy="169.2" r="3.2" />
+  <text class="dg-small" x="52.4" y="159.2" text-anchor="start">transit_300</text>
+  <text class="dg-small" x="20" y="530">Ratings compare pilots within this night's field only.</text>
+  <text class="dg-small" x="20" y="543">Not drawn, never drilled: f99_696, f995_400, w1_400, v1.</text>
+  <text class="dg-small" x="20" y="556">Off the scale: scratch_417, rated −607, following 0.08.</text>
+</svg>

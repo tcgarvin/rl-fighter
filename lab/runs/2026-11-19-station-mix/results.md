@@ -29,7 +29,7 @@ station, the other attacks it with a carrier and strike craft (the small piloted
 them bombers, a
 slow new ship with a torpedo fixed to its nose. With scripted pilots (written by hand
 as rules) on both sides it was balanced, but the [first measurements](../2026-11-19-station-bomber/results.md)
-showed our trained pilots barely fire the torpedo: a gunship's turrets aim themselves,
+showed our trained pilots barely fire the torpedo: a gunship's turrets swing to aim,
 but the torpedo goes where the hull points, and no pilot had trained with one.
 
 The parent, `followers_school_1052`, is from the followers family (pilots bred to fight
@@ -180,6 +180,8 @@ of roster (1 v 1 to 4 v 4, an uneven 2 v 3, and drafts, where both sides buy shi
 the same budget, so one gunship can face three fighters), 32 to 48 each. The table shows the small classes too, because `s2`'s drop is
 largest there.
 
+<div data-figure="diagram" data-name="fleet-suite" data-caption="The sixteen line-ups of the fleet suite. In this entry they were flown against the parent, 1052, rather than the script."></div>
+
 | Checkpoint | Carrier | Convoy | Fleet 1 v 1 (48) | 2 v 2 (48) | 3 v 3 (48) | 4 v 4 (32) | All fleet (256) |
 |---|---|---|---|---|---|---|---|
 | mix_s1 725 | 0.484 | 0.474 | 0.188 | 0.333 | 0.417 | 0.562 | 0.367 |
@@ -201,7 +203,7 @@ largest there.
   `s1`'s 48-match 3 v 3. By 2200 both have dropped on the carrier and the convoy. `s1`
   recovers some of it by 2422. `s2` recovers the carrier but loses the small fleets.
 
-<!-- figure-idea: shared: a pilot's training line drawn as a timeline (parent 1052, two seeds branching, checkpoints at 725, 2200 and the final), with the new-skill score rising and the old-mission score sagging on each branch; it shows at a glance the trade this entry measures and why two seeds are run. -->
+<div data-figure="diagram" data-src="figures/training-line.svg" data-caption="Both seeds from the tables above. The station attack climbs on both lines from the start. The old missions sag on both by 2,200. mix_s1 ends near the mark, mix_s2 far under it in the 3 v 3."></div>
 
 ## Training telemetry (`log.jsonl`)
 

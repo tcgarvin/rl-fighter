@@ -58,7 +58,7 @@ not been destroyed and moving at no more than 15 m/s relative to it. In the hang
 shield is full at once, its hull repairs at 5% a second, and it may launch again after 4
 s. If the carrier dies, so does everything in its hangar.
 
-<!-- figure-idea: the dock approach seen from above: the carrier, a bay mouth, the dock point 8 m out, the 10 m capture circle, the 15 m/s speed limit relative to the moving bay, and the script's funnel along the bay axis. It shows at a glance why a pilot that arrives fast flies straight through. -->
+<div data-figure="diagram" data-src="figures/dock-approach.svg" data-caption="The bay's rule and the script's way in, with the carrier drawn to scale. The tracks are a sketch, not a recorded match. The few live pilots that reached the bay mostly flew through it, like the fast one."></div>
 
 **Who recalls.** Only a commander. The scripted commander recalls every own craft below
 half its hull, but not one finishing a kill or still under an enemy capital ship's guns,

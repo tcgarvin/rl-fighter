@@ -1,0 +1,51 @@
+<svg class="diagram" viewBox="0 0 360 372" role="img" aria-labelledby="engine-duty-title engine-duty-desc">
+  <title id="engine-duty-title">Fighter engine duty through training</title>
+  <desc id="engine-duty-desc">How hard the learned pilot's fighters used their engines at each saved copy of the run, in fleet matches against the script. Engine duty is the average thrust of a ship's strongest thruster, from 0 to 1. The horizontal axis is the training stage: copy, the best copy of the script before trial and error, then trial-and-error updates 200, 400 and 600. The vertical axis runs from 0 to 0.5. The warm arm, started from the duel pilot, reads 0.345, 0.350, 0.130, 0.124. The fresh arm, started from random weights, reads 0.344, 0.348, 0.151, 0.113. A dashed line marks the script's own fighters at 0.39. A second dashed line marks the original pass mark of 0.15, which the owner waived. The promoted pilot, warm at update 400, sits at 0.130, below the floor. Both arms fly close to the script while copying and at update 200, and both drop to coasting by update 400.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">The fighters learn to coast</text>
+  <text class="dg-small" x="20" y="41">Engine duty: the average thrust of a fighter's strongest</text>
+  <text class="dg-small" x="20" y="54">thruster, from 0 to 1, in fleet matches against the</text>
+  <text class="dg-small" x="20" y="67">script, the hand-written pilot. One reading per saved</text>
+  <text class="dg-small" x="20" y="80">copy of each version of the run (each arm).</text>
+
+  <path class="dg-grid" d="M52,256.0 H300 M52,216.0 H300 M52,176.0 H300 M52,136.0 H300 M52,96.0 H300" />
+  <path class="dg-line" d="M52,96 V296 H300 M52.0,296 V301 M134.7,296 V301 M217.3,296 V301 M300.0,296 V301" />
+  <text class="dg-small" x="44" y="299.0" text-anchor="end">0.0</text>
+  <text class="dg-small" x="44" y="259.0" text-anchor="end">0.1</text>
+  <text class="dg-small" x="44" y="219.0" text-anchor="end">0.2</text>
+  <text class="dg-small" x="44" y="179.0" text-anchor="end">0.3</text>
+  <text class="dg-small" x="44" y="139.0" text-anchor="end">0.4</text>
+  <text class="dg-small" x="44" y="99.0" text-anchor="end">0.5</text>
+  <text class="dg-small" x="52.0" y="314" text-anchor="middle">copy</text>
+  <text class="dg-small" x="134.7" y="314" text-anchor="middle">200</text>
+  <text class="dg-small" x="217.3" y="314" text-anchor="middle">400</text>
+  <text class="dg-small" x="300.0" y="314" text-anchor="middle">600</text>
+  <text class="dg-small" x="176" y="332" text-anchor="middle">round of training (copy: copying the script first)</text>
+
+  <path class="dg-line dg-dash" d="M52,140.0 H300" />
+  <text class="dg-small" x="306" y="138.0">script</text>
+  <text class="dg-small" x="306" y="151.0">0.39</text>
+  <path class="dg-line dg-dash" d="M52,236.0 H300" />
+  <text class="dg-small" x="306" y="234.0">pass mark</text>
+  <text class="dg-small" x="306" y="247.0">0.15,</text>
+  <text class="dg-small" x="306" y="260.0">waived</text>
+
+  <path class="dg-curve dg-curve-soft dg-dash" d="M52.0,158.6 L134.7,156.7 L217.3,235.7 L300.0,250.8" />
+  <path class="dg-curve" d="M52.0,157.8 L134.7,156.0 L217.3,243.9 L300.0,246.4" />
+  <circle class="box" cx="52.0" cy="158.6" r="2.5" />
+  <circle class="box" cx="134.7" cy="156.7" r="2.5" />
+  <circle class="box" cx="217.3" cy="235.7" r="2.5" />
+  <circle class="box" cx="300.0" cy="250.8" r="2.5" />
+  <circle class="dg-fill-fg" cx="52.0" cy="157.8" r="2.8" />
+  <circle class="dg-fill-fg" cx="134.7" cy="156.0" r="2.8" />
+  <circle class="dg-fill-fg" cx="217.3" cy="243.9" r="2.8" />
+  <circle class="dg-fill-fg" cx="300.0" cy="246.4" r="2.8" />
+  <text class="dg-small" x="64.0" y="188.0">both versions</text>
+  <text class="dg-small" x="64.0" y="201.0">about 0.35</text>
+  <text class="dg-label" x="211.3" y="268.9" text-anchor="end">warm 0.130</text>
+  <text class="dg-small" x="211.3" y="281.9" text-anchor="end">the promoted pilot</text>
+  <text class="dg-small" x="224.3" y="226.7">fresh 0.151</text>
+
+  <text class="dg-small" x="20" y="352">Solid: warm, started from the earlier duel pilot.</text>
+  <text class="dg-small" x="20" y="365">Dashed: fresh, started from scratch (random weights).</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg class="diagram" viewBox="0 0 360 610" role="img" aria-labelledby="follow-pay-title follow-pay-desc">
+  <title id="follow-pay-title">Why following lost to winning</title>
+  <desc id="follow-pay-desc">Why following lost to winning. One ship with a hold order. Training pays in points. Each choice below is drawn to the same scale. A small map seen from above places an outlined azure hold circle with a centre dot on the left, labelled random hold point, usually far from the fight. An azure dart in the middle is labelled ordered to hold. Two ember darts face it from the right, labelled the fight. Two dashed arrows leave the azure ship. The left arrow toward the circle is labelled follow. The right arrow toward the enemies is labelled fight. A box titled What each choice pays contains four horizontal bars with the same starting point and scale. The first three bars are foreground coloured and the last is an ember outline. Each value sits just past the right end of its bar. Hold the point pays at most 0.19, shown by a bar 38 drawing units long. It pays 0.1 once on arriving, up to 0.09 for time inside. Destroy an enemy pays about 1, shown by a bar 200 drawing units long. Win the match pays +1. Lose the match pays −1. Both match result bars are 200 drawing units long, showing the magnitude of the gain or loss. The match result applies to every ship on the side, win or lose. The axis is labelled points in training at its right end and marked 0, 0.5 and 1, with 1 point spanning 200 drawing units. Pay for closing on the point nets to nothing: it is taken back when the ship moves away. Order pay counted at weight 1 here. The other arm counted it at 0.3. So the pilot ignored its holds. Guard and attack overlap with fighting, which is why they moved a little. The numbers come from this entry's Why, probably and Corrections sections and the run's reward code.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">Why following lost to winning</text>
+  <text class="dg-small" x="20" y="41">One ship with a hold order. Training pays in points.</text>
+  <text class="dg-small" x="20" y="54">Each choice below is drawn to the same scale.</text>
+
+  <rect class="box" x="8" y="68" width="344" height="122" rx="3" />
+  <g aria-hidden="true">
+    <circle class="dg-stroke-a" cx="55" cy="118" r="16" />
+    <circle class="dg-a" cx="55" cy="118" r="2" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(178 118)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(303 110) rotate(180)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(318 126) rotate(180)" />
+    <path class="dg-line dg-dash" d="M166,118 H77 M190,118 H286" />
+    <path class="dg-line" d="M82,114 L77,118 L82,122 M281,114 L286,118 L281,122" />
+  </g>
+  <text class="dg-small" x="118" y="103" text-anchor="middle">follow</text>
+  <text class="dg-small" x="238" y="103" text-anchor="middle">fight</text>
+  <text class="dg-small" x="20" y="158">random hold point,</text>
+  <text class="dg-small" x="20" y="171">usually far from the fight</text>
+  <text class="dg-small" x="178" y="158" text-anchor="middle">ordered to hold</text>
+  <text class="dg-small" x="308" y="158" text-anchor="middle">the fight</text>
+
+  <rect class="box" x="8" y="202" width="344" height="342" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="223">What each choice pays</text>
+
+  <text class="dg-label dg-label--strong" x="32" y="246">Hold the point</text>
+  <text class="dg-num" x="76" y="264">at most 0.19</text>
+  <rect class="dg-fill-fg" x="32" y="255" width="38" height="10" />
+  <text class="dg-small" x="32" y="281">0.1 once on arriving, up to 0.09 for time inside</text>
+
+  <text class="dg-label dg-label--strong" x="32" y="307">Destroy an enemy</text>
+  <text class="dg-num" x="238" y="325">about 1</text>
+  <rect class="dg-fill-fg" x="32" y="316" width="200" height="10" />
+
+  <text class="dg-label dg-label--strong" x="32" y="349">Win the match</text>
+  <text class="dg-num" x="238" y="367">+1</text>
+  <rect class="dg-fill-fg" x="32" y="358" width="200" height="10" />
+
+  <text class="dg-label dg-label--strong" x="32" y="391">Lose the match</text>
+  <text class="dg-num" x="238" y="409">−1</text>
+  <rect class="dg-stroke-b" x="32" y="400" width="200" height="10" />
+  <text class="dg-small" x="32" y="427">every ship on the side, win or lose</text>
+
+  <path class="dg-line" d="M32,442 H232 M32,442 V447 M132,442 V447 M232,442 V447" aria-hidden="true" />
+  <text class="dg-num" x="32" y="461" text-anchor="middle">0</text>
+  <text class="dg-num" x="132" y="461" text-anchor="middle">0.5</text>
+  <text class="dg-num" x="232" y="461" text-anchor="middle">1</text>
+  <text class="dg-small" x="326" y="461" text-anchor="end">points in training</text>
+
+  <text class="dg-small" x="20" y="484">Pay for closing on the point nets to nothing:</text>
+  <text class="dg-small" x="20" y="497">it is taken back when the ship moves away.</text>
+  <text class="dg-small" x="20" y="518">Order pay counted at weight 1 here.</text>
+  <text class="dg-small" x="20" y="531">The other arm counted it at 0.3.</text>
+
+  <text class="dg-label" x="20" y="566">So the pilot ignored its holds. Guard and</text>
+  <text class="dg-label" x="20" y="580">attack overlap with fighting, which is why</text>
+  <text class="dg-label" x="20" y="594">they moved a little.</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg class="diagram" viewBox="0 0 360 690" role="img" aria-labelledby="carrier-timeline-title carrier-timeline-desc">
+  <title id="carrier-timeline-title">A carrier battle over its 150 s</title>
+  <desc id="carrier-timeline-desc">A carrier battle over its 150 s, from the final survey in rules version 4. The learned pilot of the day flies the strike craft, scripts fly the carriers, and the scripted commander leads both sides. 128 matches of each wing size. The first panel, launches in each 30 s of the match, shows bar charts of the strike craft sent out of the hangars, both sides together, on average, in the slices 0 to 30, 30 to 60, 60 to 90, 90 to 120 and 120 to 150 seconds into the match, all on one scale. Two a side jump in at the start. Wing of 6, 6 craft a side and 8 launches a match: 7.6, 0.4, 0, 0, 0. Wing of 8, 8 craft a side and 12 launches a match: 4.9, 5.3, 1.8, 0, 0. Wing of 9, 9 craft a side and 14 launches a match: 5.0, 5.8, 3.1, 0.1, 0. The launches come early, and almost none come after 90 s. The second panel, when things happen, uses the same time scale. A shaded band covers the last 60 s, when each carrier closes on the enemy carrier. A line labelled launches, all wing sizes, runs from a dot at 28 s, half the launches made, to a tick at 64 s, nine in ten made. A line labelled match over, all wing sizes, runs from a dot at 116 s, half the matches over, to a tick at 136 s, nine in ten over. 98 % end with a carrier destroyed, 2 % on the clock. By the end both wings are spent: 0.7 strike craft left a side, 0 in the hangars. A surviving carrier keeps about 37 % of its hull.</desc>
+  <text class="dg-label dg-label--strong" x="20" y="22">A carrier battle over its 150 s</text>
+  <text class="dg-small" x="20" y="39">The learned pilot of the day flies the strike craft,</text>
+  <text class="dg-small" x="20" y="52">scripts fly the carriers, and the scripted commander</text>
+  <text class="dg-small" x="20" y="65">leads both sides. 128 matches of each wing size.</text>
+  <rect class="box" x="8" y="80" width="344" height="350" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="98">Launches in each 30 s of the match</text>
+  <text class="dg-small" x="20" y="114">Strike craft sent out of the hangars, both sides</text>
+  <text class="dg-small" x="20" y="127">together, on average. Two a side jump in at the start.</text>
+  <text class="dg-small" x="20" y="140">All three rows share one scale.</text>
+  <text class="dg-label dg-label--strong" x="20" y="162">Wing of 6</text>
+  <text class="dg-small" x="336" y="162" text-anchor="end">8 launches a match</text>
+  <path class="dg-grid" d="M52,224.0 H336" />
+  <rect class="dg-fill-fg" x="62.4" y="182.3" width="36" height="41.7" rx="1" />
+  <text class="dg-num" x="80.4" y="178.3" text-anchor="middle">7.6</text>
+  <rect class="dg-fill-fg" x="119.2" y="221.7" width="36" height="2.3" rx="1" />
+  <text class="dg-num" x="137.2" y="217.7" text-anchor="middle">0.4</text>
+  <text class="dg-num" x="194.0" y="220.0" text-anchor="middle">0</text>
+  <text class="dg-num" x="250.8" y="220.0" text-anchor="middle">0</text>
+  <text class="dg-num" x="307.6" y="220.0" text-anchor="middle">0</text>
+  <text class="dg-label dg-label--strong" x="20" y="242">Wing of 8</text>
+  <text class="dg-small" x="336" y="242" text-anchor="end">12 launches a match</text>
+  <path class="dg-grid" d="M52,304.0 H336" />
+  <rect class="dg-fill-fg" x="62.4" y="277.1" width="36" height="26.9" rx="1" />
+  <text class="dg-num" x="80.4" y="273.1" text-anchor="middle">4.9</text>
+  <rect class="dg-fill-fg" x="119.2" y="274.9" width="36" height="29.1" rx="1" />
+  <text class="dg-num" x="137.2" y="270.9" text-anchor="middle">5.3</text>
+  <rect class="dg-fill-fg" x="176.0" y="293.9" width="36" height="10.1" rx="1" />
+  <text class="dg-num" x="194.0" y="289.9" text-anchor="middle">1.8</text>
+  <text class="dg-num" x="250.8" y="300.0" text-anchor="middle">0</text>
+  <text class="dg-num" x="307.6" y="300.0" text-anchor="middle">0</text>
+  <text class="dg-label dg-label--strong" x="20" y="322">Wing of 9</text>
+  <text class="dg-small" x="336" y="322" text-anchor="end">14 launches a match</text>
+  <path class="dg-grid" d="M52,384.0 H336" />
+  <rect class="dg-fill-fg" x="62.4" y="356.3" width="36" height="27.7" rx="1" />
+  <text class="dg-num" x="80.4" y="352.3" text-anchor="middle">5.0</text>
+  <rect class="dg-fill-fg" x="119.2" y="352.4" width="36" height="31.6" rx="1" />
+  <text class="dg-num" x="137.2" y="348.4" text-anchor="middle">5.8</text>
+  <rect class="dg-fill-fg" x="176.0" y="366.9" width="36" height="17.1" rx="1" />
+  <text class="dg-num" x="194.0" y="362.9" text-anchor="middle">3.1</text>
+  <rect class="dg-fill-fg" x="232.8" y="383.5" width="36" height="0.5" rx="1" />
+  <text class="dg-num" x="250.8" y="379.5" text-anchor="middle">0.1</text>
+  <text class="dg-num" x="307.6" y="380.0" text-anchor="middle">0</text>
+  <path class="dg-line" d="M52,388 H336 M52.0,388 V392 M108.8,388 V392 M165.6,388 V392 M222.4,388 V392 M279.2,388 V392 M336.0,388 V392" />
+  <text class="dg-small" x="52.0" y="404" text-anchor="middle">0</text>
+  <text class="dg-small" x="108.8" y="404" text-anchor="middle">30</text>
+  <text class="dg-small" x="165.6" y="404" text-anchor="middle">60</text>
+  <text class="dg-small" x="222.4" y="404" text-anchor="middle">90</text>
+  <text class="dg-small" x="279.2" y="404" text-anchor="middle">120</text>
+  <text class="dg-small" x="336.0" y="404" text-anchor="middle">150</text>
+  <text class="dg-small" x="194" y="418" text-anchor="middle">seconds into the match</text>
+  <rect class="box" x="8" y="442" width="344" height="240" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="460">When things happen</text>
+  <rect class="dg-band" x="222.4" y="470" width="113.6" height="112" />
+  <text class="dg-small" x="228.4" y="484">last 60 s: each</text>
+  <text class="dg-small" x="228.4" y="497">carrier closes on</text>
+  <text class="dg-small" x="228.4" y="510">the enemy carrier</text>
+  <text class="dg-label dg-label--strong" x="20" y="506">Launches, all wing sizes</text>
+  <text class="dg-small" x="20" y="519">half by 28 s, nine in ten by 64 s</text>
+  <path class="dg-grid" d="M52,528 H336" />
+  <path class="dg-curve" d="M105.0,528 H173.2" />
+  <path class="dg-line" d="M173.2,523 V533" />
+  <circle class="dg-arrow" cx="105.0" cy="528" r="3" />
+  <text class="dg-label dg-label--strong" x="20" y="552">Match over, all wing sizes</text>
+  <text class="dg-small" x="20" y="565">half by 116 s, nine in ten by 136 s</text>
+  <path class="dg-grid" d="M52,574 H336" />
+  <path class="dg-curve" d="M271.2,574 H310.3" />
+  <path class="dg-line" d="M310.3,569 V579" />
+  <circle class="dg-arrow" cx="271.2" cy="574" r="3" />
+  <path class="dg-line" d="M52,582 H336 M52.0,582 V586 M108.8,582 V586 M165.6,582 V586 M222.4,582 V586 M279.2,582 V586 M336.0,582 V586" />
+  <text class="dg-small" x="52.0" y="598" text-anchor="middle">0</text>
+  <text class="dg-small" x="108.8" y="598" text-anchor="middle">30</text>
+  <text class="dg-small" x="165.6" y="598" text-anchor="middle">60</text>
+  <text class="dg-small" x="222.4" y="598" text-anchor="middle">90</text>
+  <text class="dg-small" x="279.2" y="598" text-anchor="middle">120</text>
+  <text class="dg-small" x="336.0" y="598" text-anchor="middle">150</text>
+  <text class="dg-small" x="20" y="622">98 % end with a carrier destroyed, 2 % on the clock.</text>
+  <text class="dg-small" x="20" y="635">By the end both wings are spent: 0.7 strike craft</text>
+  <text class="dg-small" x="20" y="648">left a side, 0 in the hangars. A surviving carrier</text>
+  <text class="dg-small" x="20" y="661">keeps about 37 % of its hull.</text>
+</svg>

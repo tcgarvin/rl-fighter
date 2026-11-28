@@ -1,0 +1,126 @@
+<svg class="diagram" viewBox="0 0 360 1336" role="img" aria-labelledby="citadel-hardpoints-title citadel-hardpoints-desc">
+  <title id="citadel-hardpoints-title">The citadel and the dreadnought</title>
+  <desc id="citadel-hardpoints-desc">The citadel and the dreadnought are seen from above. A hardpoint is a gun turret or a launch bay with hit points of its own. A hit on the hull within 8 m of one, or 7 m for a bay, damages it by the same amount. The hull still takes the full hit. At zero the hardpoint is gone for the match. A dead turret never fires and a dead bay never launches. The first two panels are both drawn to the same scale, 2.4 drawing units per metre, with a 20 m scale bar. The shapes and hardpoint positions come from the two ships' hull files. The first panel shows the azure citadel, the garrison's base. Its hull has 3,200 hit points and its shield has 600. It never moves. A faint dashed circle labelled shield has a radius of 56 m. A round core of radius 20 m connects by six spokes to six hexagonal modules of radius 11 m, with their centres 38 m from the core. A short leader labels the core just below it, between the two lower modules. Other leaders label a module, a bay, and a gap of about 16 m between modules that small craft can fly through. Four dark bay notches face the gaps. The dark filled markers have thin outlines, and the legends repeat their shapes and fill. Twelve turret markers show two square lances, six round flak guns and four diamond gauss guns on the modules. The lances are anti-ship guns with 430 m reach and 250 hit points each. Lance shots pass through small craft and only hit big ships. The flak fires bursting shells against small craft and has 120 hit points each. The gauss is a fast gun with 100 hit points each. The four bays launch and take back the garrison's craft and have 200 hit points each. A rightward arrow shows that attackers come from the right. The second panel shows the ember dreadnought, an attacker, with its bow pointing right. Its hull has 1,800 hit points, its shield has 350 and its top speed is 7 m/s. It is 62 m long. Two rectangular markers show its fore and aft rails, two round markers show its flak and one diamond marks its bow gauss. All five turrets are hardpoints. Rails are heavy guns with 380 m reach. Flak and gauss use the same marker shapes as above. Four dashed rays divide the armour zones. The bow takes 0.4 of a hit's damage within 60 degrees of its nose. The top and bottom flanks each take 0.7 from 60 to 135 degrees. The stern takes 1.3 in the last 45 degrees on each side of the tail. Each number is the share of a hit's damage the hull takes, by where the hit lands. The bow is armoured and the stern is soft. The third panel, How it holds the citadel, is a smaller scale sketch at 0.6 drawing units per metre, not a recorded match. The citadel is on the left. A dashed horizontal line of sight runs to a dreadnought 304 m away. The dreadnought's bow points toward the upper left, 40 degrees off the line to the citadel. An angle arc spans from the upper left bow direction to the leftward line of sight and reads 40 degrees. Two ember lines show both rails can fire. A tick at the dreadnought reads 304 m: it stops closing. A farther short, solid pale tick on the line of sight reads 424 m below the line. A dashed azure arc labelled lance reach 430 m above the line shows that the dreadnought holds inside the citadel's reach. The reach arc is interrupted around the line of sight to keep it distinct from the tick. Its script points the bow at the citadel until it is 424 m away. Closer, it keeps the citadel 40 degrees off its bow, on whichever side it turns to sooner. The armoured bow faces the guns, and both rails can fire. The aft rail cannot fire within 30 degrees of the bow. It stops closing at 304 m, 0.8 of its rails' 380 m reach, inside the lances' 430 m. Its rails aim at the citadel's turrets, lances first.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">The citadel and the dreadnought</text>
+  <text class="dg-small" x="20" y="41">A hardpoint is a gun turret or a launch bay with</text>
+  <text class="dg-small" x="20" y="54">hit points of its own. A hit on the hull within</text>
+  <text class="dg-small" x="20" y="67">8 m of one (7 m for a bay) damages it by the same</text>
+  <text class="dg-small" x="20" y="80">amount, and the hull still takes the full hit.</text>
+  <text class="dg-small" x="20" y="93">At zero it is gone for the match: a dead turret</text>
+  <text class="dg-small" x="20" y="106">never fires, a dead bay never launches.</text>
+  <text class="dg-small dg-label--strong" x="20" y="125">Both drawn to the same scale</text>
+
+  <rect class="box" x="8" y="138" width="344" height="497" rx="3"/>
+  <text class="dg-label dg-label--strong" x="20" y="157">1. The citadel, the garrison's base</text>
+  <text class="dg-small" x="20" y="174">Hull 3,200 hit points, shield 600. It never moves.</text>
+  <g aria-hidden="true">
+    <circle class="dg-stroke-a dg-dash dg-faint" cx="180" cy="330" r="134.4"/>
+    <g transform="translate(0 330)">
+      <path class="dg-a" d="M228 -4.3 H244.8 V4.3 H228 Z M200.3 -43.8 L208.7 -58.3 L216.1 -54 L207.7 -39.5 Z M152.3 -39.5 L143.9 -54 L151.3 -58.3 L159.7 -43.8 Z M115.2 -4.3 H132 V4.3 H115.2 Z M152.3 39.5 L143.9 54 L151.3 58.3 L159.7 43.8 Z M200.3 43.8 L208.7 58.3 L216.1 54 L207.7 39.5 Z"/>
+      <circle class="dg-a" cx="180" cy="0" r="48"/>
+      <path class="dg-a" d="M297.6 0 L284.4 -22.9 H258 L244.8 0 L258 22.9 H284.4 Z M252 -79 L238.8 -101.8 H212.4 L199.2 -79 L212.4 -56.1 H238.8 Z M160.8 -79 L147.6 -101.8 H121.2 L108 -79 L121.2 -56.1 H147.6 Z M115.2 0 L102 -22.9 H75.6 L62.4 0 L75.6 22.9 H102 Z M160.8 79 L147.6 56.1 H121.2 L108 79 L121.2 101.8 H147.6 Z M252 79 L238.8 56.1 H212.4 L199.2 79 L212.4 101.8 H238.8 Z"/>
+      <g class="dg-line">
+        <path class="dg-chip" d="M204.85 -24.16 L221.45 -33.76 L229.95 -19.04 L213.35 -9.44 Z M155.15 -24.16 L138.55 -33.76 L130.05 -19.04 L146.65 -9.44 Z M146.65 9.44 L130.05 19.04 L138.55 33.76 L155.15 24.16 Z M213.35 9.44 L229.95 19.04 L221.45 33.76 L204.85 24.16 Z"/>
+        <rect class="dg-chip" x="280.6" y="-5" width="10" height="10"/>
+        <rect class="dg-chip" x="69.4" y="-5" width="10" height="10"/>
+        <circle class="dg-chip" cx="279.8" cy="14" r="4"/>
+        <circle class="dg-chip" cx="242.1" cy="-79.4" r="4"/>
+        <circle class="dg-chip" cx="142.2" cy="-93.5" r="4"/>
+        <circle class="dg-chip" cx="80.2" cy="-14" r="4"/>
+        <circle class="dg-chip" cx="117.9" cy="79.4" r="4"/>
+        <circle class="dg-chip" cx="217.8" cy="93.5" r="4"/>
+        <path class="dg-chip" d="M217.8 -97.5 L221.8 -93.5 L217.8 -89.5 L213.8 -93.5 Z M117.9 -83.4 L121.9 -79.4 L117.9 -75.4 L113.9 -79.4 Z M142.2 89.5 L146.2 93.5 L142.2 97.5 L138.2 93.5 Z M242.1 75.4 L246.1 79.4 L242.1 83.4 L238.1 79.4 Z"/>
+      </g>
+    </g>
+    <path class="dg-line" d="M63 233 L102 242 L110 248 M281 215 L275 231 M180 381 V391 M230 359 L273 378 H300 M101 367 L108 361 M24 490 H72 M24 486 V494 M72 486 V494 M320 330 H337"/>
+    <path class="dg-arrow" d="M332 326 L338 330 L332 334 Z"/>
+  </g>
+  <text class="dg-small" x="20" y="229">module</text>
+  <text class="dg-small" x="270" y="208">shield</text>
+  <text class="dg-small" x="306" y="382">bay</text>
+  <text class="dg-small" x="70" y="380">gap, about 16 m</text>
+  <text class="dg-small" x="180" y="403" text-anchor="middle">core</text>
+  <text class="dg-small" x="48" y="479" text-anchor="middle">20 m</text>
+  <text class="dg-small" x="20" y="510">Attackers come from the right.</text>
+
+  <g class="dg-line" aria-hidden="true">
+    <rect class="dg-chip" x="21" y="523" width="10" height="10"/>
+    <circle class="dg-chip" cx="26" cy="558" r="4"/>
+    <path class="dg-chip" d="M26 584 L30 588 L26 592 L22 588 Z"/>
+    <rect class="dg-chip" x="20" y="603" width="12" height="6"/>
+  </g>
+  <text class="dg-small" x="40" y="531">lance: anti-ship gun, 430 m (2)</text>
+  <text class="dg-small" x="40" y="544">250 hit points each.</text>
+  <text class="dg-small" x="40" y="561">flak: bursting shells against small craft (6)</text>
+  <text class="dg-small" x="40" y="574">120 hit points each.</text>
+  <text class="dg-small" x="40" y="591">gauss: fast gun, 100 hit points (4)</text>
+  <text class="dg-small" x="40" y="608">bay: launches and takes back garrison craft (4)</text>
+  <text class="dg-small" x="40" y="621">200 hit points each.</text>
+
+  <rect class="box" x="8" y="647" width="344" height="361" rx="3"/>
+  <text class="dg-label dg-label--strong" x="20" y="666">2. The dreadnought, an attacker</text>
+  <text class="dg-small" x="20" y="683">Hull 1,800 hit points, shield 350, top speed 7 m/s.</text>
+  <text class="dg-small" x="20" y="696">62 m long. Every turret is a hardpoint.</text>
+  <g aria-hidden="true">
+    <path class="dg-line dg-dash" d="M193.5 776.6 L230 713.4 M156.5 776.5 L109.3 729.3 M193.5 823.4 L230 886.6 M156.5 823.5 L109.3 870.7"/>
+    <g transform="translate(0 800)">
+      <path class="dg-b" d="M244.8 0 L232.8 -16.8 L199.2 -23 L139.2 -20.6 L124.8 -18 L105.6 -16.8 V16.8 L124.8 18 L139.2 20.6 L199.2 23 L232.8 16.8 Z"/>
+      <g class="dg-line">
+        <rect class="dg-chip" x="207.6" y="-3" width="12" height="6"/>
+        <rect class="dg-chip" x="140.4" y="-3" width="12" height="6"/>
+        <circle class="dg-chip" cx="180" cy="-21.6" r="4"/>
+        <circle class="dg-chip" cx="180" cy="21.6" r="4"/>
+        <path class="dg-chip" d="M242.4 -4 L246.4 0 L242.4 4 L238.4 0 Z"/>
+      </g>
+    </g>
+    <g class="dg-line">
+      <rect class="dg-chip" x="20" y="919" width="12" height="6"/>
+    </g>
+  </g>
+  <text class="dg-num" x="164" y="719" text-anchor="middle">flank 0.7</text>
+  <text class="dg-num" x="164" y="900" text-anchor="middle">flank 0.7</text>
+  <text class="dg-num" x="26" y="804">stern 1.3</text>
+  <text class="dg-num" x="264" y="804">bow 0.4</text>
+  <text class="dg-small" x="40" y="926">rail: heavy gun, 380 m reach (2)</text>
+  <text class="dg-small" x="40" y="939">Also 2 flak and 1 gauss, as above.</text>
+  <text class="dg-small" x="20" y="970">Each number is the share of a hit's damage</text>
+  <text class="dg-small" x="20" y="983">the hull takes, by where the hit lands.</text>
+  <text class="dg-small" x="20" y="996">The bow is armoured, the stern is soft.</text>
+
+  <rect class="box" x="8" y="1020" width="344" height="308" rx="3"/>
+  <text class="dg-label dg-label--strong" x="20" y="1039">3. How it holds the citadel</text>
+  <text class="dg-small" x="20" y="1054">Smaller scale. A sketch of its firing position.</text>
+  <g aria-hidden="true">
+    <path class="dg-stroke-a dg-dash" d="M302.3 1080 A258 258 0 0 1 307.8 1124 M307.8 1144 A258 258 0 0 1 307.2 1154"/>
+    <path class="dg-line dg-dash" d="M79 1134 H328"/>
+    <path class="dg-line" d="M282 1083 L302.9 1090 M232 1128 V1181"/>
+    <path class="dg-curve dg-curve-soft" d="M304 1130 V1138"/>
+    <path class="dg-stroke-b" d="M225.6 1128.6 L78 1127 M238.4 1139.4 L78 1142"/>
+    <path class="dg-line" d="M200 1134 A32 32 0 0 1 207.5 1113.4"/>
+    <path class="dg-line dg-dash" d="M216.7 1121.1 L199 1106.3"/>
+    <circle class="dg-a" cx="50" cy="1134" r="29"/>
+    <g transform="translate(232 1134) rotate(-140) scale(0.25) translate(-180 0)">
+      <path class="dg-b" d="M244.8 0 L232.8 -16.8 L199.2 -23 L139.2 -20.6 L124.8 -18 L105.6 -16.8 V16.8 L124.8 18 L139.2 20.6 L199.2 23 L232.8 16.8 Z"/>
+      <g class="dg-line">
+        <rect class="dg-chip" x="207.6" y="-3" width="12" height="6"/>
+        <rect class="dg-chip" x="140.4" y="-3" width="12" height="6"/>
+      </g>
+    </g>
+  </g>
+  <text class="dg-small" x="218" y="1075">lance reach 430 m</text>
+  <text class="dg-num" x="170" y="1098">40°</text>
+  <text class="dg-small" x="112" y="1163">both rails fire</text>
+  <text class="dg-small" x="50" y="1185" text-anchor="middle">citadel</text>
+  <text class="dg-small" x="304" y="1168" text-anchor="middle">424 m</text>
+  <text class="dg-small" x="154" y="1195">304 m: it stops closing</text>
+
+  <text class="dg-small" x="20" y="1220">Its script points the bow at the citadel until it is</text>
+  <text class="dg-small" x="20" y="1233">424 m away. Closer, it keeps the citadel 40° off its</text>
+  <text class="dg-small" x="20" y="1246">bow, on whichever side it turns to sooner. The</text>
+  <text class="dg-small" x="20" y="1259">armoured bow faces the guns, and both rails can</text>
+  <text class="dg-small" x="20" y="1272">fire: the aft rail cannot fire within 30° of the</text>
+  <text class="dg-small" x="20" y="1285">bow. It stops closing at 304 m, 0.8 of its rails'</text>
+  <text class="dg-small" x="20" y="1298">380 m reach, inside the lances' 430 m. Its rails aim</text>
+  <text class="dg-small" x="20" y="1311">at the citadel's turrets, lances first.</text>
+</svg>

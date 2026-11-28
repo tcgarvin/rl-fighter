@@ -35,6 +35,8 @@ were still climbing when their one night ran out. [The order-cost night](../2026
 showed why an order costs: an ordered pilot keeps flying at its target and loses the
 duel, where a free one falls back and fights on its own terms.
 
+<div data-figure="diagram" data-name="training-loop" data-caption="The long run is a commander phase that lasted days. It is paused so the next pilot phase can go first."></div>
+
 Every commander so far had trained for a single night, often with shortcuts added. The
 owner's reading was that patience, not more shortcuts, was what was missing. So this run
 asks what one commander finds on the plain defaults if it is given days.
@@ -66,7 +68,7 @@ order" is the share of its ships' time spent carrying an order.
 | 5,000–5,900 | 10 | 0.487 | 0.49 | 0.44 | 0.48 | 0.53 | 1.1% |
 | 6,000–7,100 | 12 | 0.491 | 0.51 | 0.44 | 0.49 | 0.52 | 0.5% |
 
-<!-- figure-idea: a two-line chart over the 7,149 updates: win rate against the no-orders side (with its margin of error) and time under an order, with the fixes at update 1235 marked. It shows at a glance that the score rose as the orders fell away, and the dip after the fixes. -->
+<div data-figure="diagram" data-src="figures/long-run-curve.svg" data-caption="Each checkpoint against the side with no orders. Right after the fixes at update 1,235 the commander gave more orders and lost more. From about update 3,000 its score is flat near 0.49 while its orders fall toward none."></div>
 
 - **The fixes cost it first.** A review found three faults in the trainer, fixed at
   update 1235 (the [plan](plan.md) has them in full). The parts of the commander's output
@@ -81,7 +83,7 @@ order" is the share of its ships' time spent carrying an order.
   still near random, so a ship moved into an empty squad would probably still draw a
   random order until they relearned.) It took about 1,000 updates to go back to giving
   few orders.
-- **From about update 3,000 it is flat.** Forty-four checkpoints between 0.465 and 0.512,
+- **From about update 3,000 it is flat.** Forty-two checkpoints between 0.465 and 0.512,
   with no trend. Its training win rate (in the matches it trained on, not the eval)
   against unseen stayed between 0.47 and 0.50 over the same stretch, against the script
   0.62 to 0.68, against its own snapshots (saved earlier copies of itself) about 0.50.

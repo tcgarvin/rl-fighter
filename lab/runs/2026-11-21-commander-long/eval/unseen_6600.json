@@ -1,0 +1,159 @@
+{
+ "schema": "rlf.eval.commander/1",
+ "a": "learner/commander_6600",
+ "b": "unseen",
+ "seed": 20261107,
+ "pilots": [
+  "fighters_pay1_1317",
+  "followers_pay3_810",
+  "fighters_pay1_v8_351",
+  "f995_400",
+  "f99_696",
+  "fighters_pay1_462",
+  "followers_v8_352",
+  "f995_701",
+  "followers_school_600",
+  "followers_dock_v8_2676"
+ ],
+ "missions": {
+  "deathmatch": {
+   "n": 192,
+   "score_a": 0.5,
+   "draw_rate": 0.0,
+   "a_on_team0": 0.5416666666666666,
+   "a_on_team1": 0.4583333333333333,
+   "end_reasons": {
+    "1": 192
+   },
+   "orders_a": {
+    "orders_given": 16,
+    "orders_ended": 12,
+    "orders_per_ship_min": 0.0761212018691954,
+    "ordered_share": 0.005175184488190391,
+    "order_seconds_median": 5.0,
+    "order_seconds_mean": 4.833333333333333,
+    "orders_under_5s": 0.08333333333333333
+   },
+   "orders_b": {
+    "orders_given": 1329,
+    "orders_ended": 817,
+    "orders_per_ship_min": 6.375425747957135,
+    "ordered_share": 0.9959357393756231,
+    "order_seconds_median": 8.0,
+    "order_seconds_mean": 9.365973072215422,
+    "orders_under_5s": 0.3011015911872705
+   },
+   "secs": 40.0
+  },
+  "carrier_battle": {
+   "n": 192,
+   "score_a": 0.4036458333333333,
+   "draw_rate": 0.005208333333333333,
+   "a_on_team0": 0.4010416666666667,
+   "a_on_team1": 0.40625,
+   "end_reasons": {
+    "3": 192
+   },
+   "orders_a": {
+    "orders_given": 7,
+    "orders_ended": 6,
+    "orders_per_ship_min": 0.008323748910811186,
+    "ordered_share": 0.0006573119179569253,
+    "order_seconds_median": 5.0,
+    "order_seconds_mean": 4.833333333333333,
+    "orders_under_5s": 0.16666666666666666
+   },
+   "orders_b": {
+    "orders_given": 2811,
+    "orders_ended": 1898,
+    "orders_per_ship_min": 4.072237589848329,
+    "ordered_share": 0.861354949775098,
+    "order_seconds_median": 8.0,
+    "order_seconds_mean": 10.204425711275027,
+    "orders_under_5s": 0.321390937829294
+   },
+   "secs": 122.4
+  },
+  "convoy_escort": {
+   "n": 192,
+   "score_a": 0.4739583333333333,
+   "draw_rate": 0.0,
+   "a_on_team0": 0.40625,
+   "a_on_team1": 0.5416666666666666,
+   "end_reasons": {
+    "1": 78,
+    "4": 5,
+    "5": 109
+   },
+   "orders_a": {
+    "orders_given": 30,
+    "orders_ended": 25,
+    "orders_per_ship_min": 0.06543122814415363,
+    "ordered_share": 0.004982466854236256,
+    "order_seconds_median": 5.0,
+    "order_seconds_mean": 5.16,
+    "orders_under_5s": 0.12
+   },
+   "orders_b": {
+    "orders_given": 2218,
+    "orders_ended": 1262,
+    "orders_per_ship_min": 4.685475542202603,
+    "ordered_share": 0.9720812599755897,
+    "order_seconds_median": 14.0,
+    "order_seconds_mean": 12.530903328050712,
+    "orders_under_5s": 0.2115689381933439
+   },
+   "secs": 65.0
+  },
+  "station_assault": {
+   "n": 192,
+   "score_a": 0.484375,
+   "draw_rate": 0.0,
+   "a_on_team0": 0.6145833333333334,
+   "a_on_team1": 0.3541666666666667,
+   "end_reasons": {
+    "2": 31,
+    "6": 71,
+    "7": 90
+   },
+   "orders_a": {
+    "orders_given": 11,
+    "orders_ended": 10,
+    "orders_per_ship_min": 0.012984100378899232,
+    "ordered_share": 0.0011357809018309756,
+    "order_seconds_median": 5.0,
+    "order_seconds_mean": 5.2,
+    "orders_under_5s": 0.0
+   },
+   "orders_b": {
+    "orders_given": 3430,
+    "orders_ended": 2213,
+    "orders_per_ship_min": 3.8157630444523227,
+    "ordered_share": 0.8731867554580304,
+    "order_seconds_median": 6.0,
+    "order_seconds_mean": 10.507004066877542,
+    "orders_under_5s": 0.3140533212833258
+   },
+   "secs": 156.9
+  }
+ },
+ "score_a": 0.46549479166666663,
+ "orders_a": {
+  "orders_given": 64,
+  "orders_ended": 53,
+  "orders_per_ship_min": 0.027154946549306256,
+  "ordered_share": 0.002073629034672274,
+  "order_seconds_median": 5.0,
+  "order_seconds_mean": 5.056603773584905,
+  "orders_under_5s": 0.09433962264150944
+ },
+ "orders_b": {
+  "orders_given": 9788,
+  "orders_ended": 6190,
+  "orders_per_ship_min": 4.309955531505891,
+  "ordered_share": 0.9014713890325368,
+  "order_seconds_median": 8.0,
+  "order_seconds_mean": 10.676252019386107,
+  "orders_under_5s": 0.2936995153473344
+ }
+}

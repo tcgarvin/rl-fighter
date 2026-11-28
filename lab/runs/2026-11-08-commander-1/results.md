@@ -88,7 +88,7 @@ on about one decision in twenty.
 
 ## Next
 
-<!-- figure-idea: shared: the training loop as a cycle, commanders train with pilots frozen, then pilots train under the new commanders, then commanders again, with this night marked as the first commander turn; several later entries refer to "the loop" -->
+<div data-figure="diagram" data-name="training-loop" data-caption="This night was the first commander phase. The pilot phase that follows trains under these commanders."></div>
 
 The loop is commanders, then pilots, then commanders. Tonight's pilot phase trains under
 these commanders with more go-to drills (short practice scenarios in which a pilot is sent

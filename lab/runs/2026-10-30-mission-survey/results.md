@@ -40,7 +40,6 @@ and the movement of the big ships. The next step, called stage B in the project 
 teaches pilots to follow orders by copying hand-written pilots that already do.
 
 <div data-figure="diagram" data-name="missions" data-caption="This survey played the first three missions. The station assault, bottom right, did not exist yet: it came three weeks later, in rules version 9."></div>
-<!-- figure-idea: shared: the command layer, a commander above its side's ships, sending launches, a carrier waypoint and one order per squad (attack, guard, hold) down to the pilots. -->
 
 ## Verdict in detail
 
@@ -68,6 +67,8 @@ scripts, not for the live page.
   action at random from its learned odds, as it does on the page, rather than always
   taking its top choice.
 
+<div data-figure="diagram" data-name="command-layer" data-caption="The commander measured here sends launches and carrier waypoints. Its squad orders reach only the hand-written pilots, since fleet pilot v1 cannot see them."></div>
+
 ## Final, live configuration (n = 128 per roster)
 
 A **roster** is the lineup of ships each side gets. Each row below is one default
@@ -91,7 +92,7 @@ Carrier battle (150 s clock):
 Every other ending is a carrier kill. Carriers move about 270 m a match; a surviving
 carrier ends with about 37 % of its hull.
 
-<!-- figure-idea: a carrier battle on a timeline: launches per 30-second slice as bars, the two wings thinning, and the carriers closing for the endgame. Helps the reader see "launches are front-loaded" and "the result rests on the carriers' endgame" at a glance. -->
+<div data-figure="diagram" data-src="figures/carrier-timeline.svg" data-caption="Computed from the final live survey. Launches come early and almost none come after 90 s. Half the matches are over by 116 s, inside the last minute, when the carriers close on each other."></div>
 
 In the convoy table each row is a default roster named by its number of freighters.
 "Escaped" and "destroyed" are freighters per match, "route progress" is how far along

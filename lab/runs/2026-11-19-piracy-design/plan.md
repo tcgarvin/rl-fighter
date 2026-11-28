@@ -32,7 +32,7 @@ a piracy mission with more for a commander to do. The base assault was built tha
 design, built mostly from the cheap orders and meant to give a commander facts its pilots
 cannot see. The owner's answer to "build it?" was "not yet".
 
-<!-- figure-idea: the piracy map: three freighter lanes 260 m apart, each to its own jump point, the pirates' two exits on their edge, a disabled freighter with its 60 m boarding ring; the rules below are hard to hold in mind without it. -->
+<div data-figure="diagram" data-src="figures/piracy-map.svg" data-caption="A sketch of the planned mission, roughly to scale. The plan sets the distances and the rules below, not where on the map each lane and exit sits. Nothing here is built."></div>
 
 ## The rules
 

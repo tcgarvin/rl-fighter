@@ -104,7 +104,7 @@ Order pay multiplies everything an order pays, so for `fighters_v8` a deadline i
 plus or minus 3. The blind line is the control: it is paid and charged by deadlines it
 cannot see. If seeing the deadline matters, the seeing twin should pull ahead of it.
 
-<!-- figure-idea: one ship sent to a circle with a deadline, drawn as two paths on the same map: the script's straight line arriving in time, and a trained pilot's detour to a harmless enemy, the kill, then a late straight run to the circle, with the clock on each. Helps a reader see "fights first" and what the deadline was meant to change. -->
+<div data-figure="diagram" data-src="figures/fights-first.svg" data-caption="A sketch. The deadline follows the rule above at an allowance of 2, the tight end of training's range. The times are examples, not measurements."></div>
 
 ## The ten
 

@@ -31,6 +31,8 @@ attack a named enemy, guard a friendly ship (the "ward", the ship to protect), o
 point. The live pilot, [fleet pilot v1](../2026-10-30-fleet-pilot/results.md), cannot
 see orders, so the orders drawn on the page did not change how ships flew.
 
+<div data-figure="diagram" data-name="command-layer" data-caption="The commander of this rules version. Its squad orders are the three this entry is about: attack, guard and hold."></div>
+
 Run 1, the [first order-pilot run](../2026-10-31-order-pilot/results.md), showed pilots
 their orders and paid them a little for following, and got almost no following. Its
 best checkpoint, `w1_400` (the arm with order reward weight 1, saved at training update
@@ -59,6 +61,8 @@ pay more, with random hold points drawn near the fight.
   penalises the pilot for moving its choices far from v1's, held it close to v1 on rows without an order.
 - Gate evals 06:47–08:23 (with the anchor's values cached during play: about 21 s per
   update, 4.3 k samples a second).
+
+<div data-figure="diagram" data-name="order-v5" data-caption="This run kept these orders and raised the pay for time inside a hold to 0.0009 a tick. The pull toward the script came on top."></div>
 
 ## Verdict in detail
 

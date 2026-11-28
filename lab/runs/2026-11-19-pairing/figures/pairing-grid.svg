@@ -1,0 +1,94 @@
+<svg class="diagram" viewBox="0 0 360 700" role="img" aria-labelledby="pairing-grid-title pairing-grid-desc">
+  <title id="pairing-grid-title">The grid: one commander and one pilot a side</title>
+  <desc id="pairing-grid-desc">The grid explains how each cell builds side a from one commander and one pilot to play against the same side b. A grid of four rows and five columns has empty rounded cells. The row heading is commander. The rows are scripted, no orders, learned 1 and learned 2. They represent the hand-written commander, the same commander with its orders hidden from its pilots, and two learned commanders. The column heading is pilot. The columns are pilot 1, pilot 2, pilot 3, pilot 4 and drawn. The first four columns use four of the live ten pilots. The last uses pilots drawn ship by ship. The scripted row and pilot 2 column meet in a cell highlighted in azure. A matching azure outline around the heading One cell links the highlighted cell to its expanded view below. Inside, side a on the left is azure and side b on the right is ember. Each side has a box labelled scripted commander above three strike craft seen from above. Side a's craft point right and each has a small pilot tag marked 2. One pilot flies every ship. Side b's craft point left and have different pilot tags a, d and g. Each ship's pilot is drawn from the live ten. Thin lines connect each commander to its three ships. Side b is the same in every cell, the live page's side as it is today. That makes the cells comparable. The box What a cell plays says 96 matches in each of three missions: team deathmatch, carrier battle and convoy escort. Side a is on each team half the time. There are 288 matches a cell, the same matches in every cell. Rosters and side b pilots match too, so two cells can be compared match by match. A cell's number is side a's share of those matches won. A draw counts half.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="20">The grid</text>
+  <text class="dg-small" x="20" y="37">Each cell is a side a, built from one commander</text>
+  <text class="dg-small" x="20" y="50">and one pilot, played against the same side b.</text>
+
+  <rect class="box" x="8" y="64" width="344" height="156" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="84">commander</text>
+  <text class="dg-label dg-label--strong" x="217" y="84" text-anchor="middle">pilot</text>
+  <text class="dg-small" x="121" y="103" text-anchor="middle">pilot 1</text>
+  <text class="dg-small" x="169" y="103" text-anchor="middle">pilot 2</text>
+  <text class="dg-small" x="217" y="103" text-anchor="middle">pilot 3</text>
+  <text class="dg-small" x="265" y="103" text-anchor="middle">pilot 4</text>
+  <text class="dg-small" x="313" y="103" text-anchor="middle">drawn</text>
+  <text class="dg-small" x="20" y="128">scripted</text>
+  <rect class="box" x="100" y="114" width="42" height="20" rx="3" />
+  <rect class="box" x="148" y="114" width="42" height="20" rx="3" />
+  <rect class="box" x="196" y="114" width="42" height="20" rx="3" />
+  <rect class="box" x="244" y="114" width="42" height="20" rx="3" />
+  <rect class="box" x="292" y="114" width="42" height="20" rx="3" />
+  <text class="dg-small" x="20" y="153">no orders</text>
+  <rect class="box" x="100" y="139" width="42" height="20" rx="3" />
+  <rect class="box" x="148" y="139" width="42" height="20" rx="3" />
+  <rect class="box" x="196" y="139" width="42" height="20" rx="3" />
+  <rect class="box" x="244" y="139" width="42" height="20" rx="3" />
+  <rect class="box" x="292" y="139" width="42" height="20" rx="3" />
+  <text class="dg-small" x="20" y="178">learned 1</text>
+  <rect class="box" x="100" y="164" width="42" height="20" rx="3" />
+  <rect class="box" x="148" y="164" width="42" height="20" rx="3" />
+  <rect class="box" x="196" y="164" width="42" height="20" rx="3" />
+  <rect class="box" x="244" y="164" width="42" height="20" rx="3" />
+  <rect class="box" x="292" y="164" width="42" height="20" rx="3" />
+  <text class="dg-small" x="20" y="203">learned 2</text>
+  <rect class="box" x="100" y="189" width="42" height="20" rx="3" />
+  <rect class="box" x="148" y="189" width="42" height="20" rx="3" />
+  <rect class="box" x="196" y="189" width="42" height="20" rx="3" />
+  <rect class="box" x="244" y="189" width="42" height="20" rx="3" />
+  <rect class="box" x="292" y="189" width="42" height="20" rx="3" />
+  <rect class="dg-band-a" x="148" y="114" width="42" height="20" rx="3" />
+  <rect class="dg-stroke-a" x="148" y="114" width="42" height="20" rx="3" />
+  <text class="dg-small" x="20" y="238">Rows: the hand-written commander, the same</text>
+  <text class="dg-small" x="20" y="251">commander with its orders hidden from its pilots,</text>
+  <text class="dg-small" x="20" y="264">and two learned commanders.</text>
+  <text class="dg-small" x="20" y="284">Columns: four of the live ten pilots, and last,</text>
+  <text class="dg-small" x="20" y="297">pilots drawn ship by ship.</text>
+
+  <rect class="box" x="8" y="314" width="344" height="202" rx="3" />
+  <rect class="dg-stroke-a" x="16" y="318" width="62" height="21" rx="3" aria-hidden="true" />
+  <text class="dg-label dg-label--strong" x="20" y="332">One cell</text>
+  <text class="dg-label dg-label--strong" x="92" y="352" text-anchor="middle">side a</text>
+  <text class="dg-label dg-label--strong" x="268" y="352" text-anchor="middle">side b</text>
+  <rect class="box dg-stroke-a" x="24" y="362" width="136" height="25" rx="3" />
+  <rect class="box dg-stroke-b" x="200" y="362" width="136" height="25" rx="3" />
+  <text class="dg-small" x="92" y="378" text-anchor="middle">scripted commander</text>
+  <text class="dg-small" x="268" y="378" text-anchor="middle">scripted commander</text>
+  <path class="dg-stroke-a" d="M92,387 V398 H58 V404 M92,398 V404 M92,398 H126 V404" aria-hidden="true" />
+  <path class="dg-stroke-b" d="M268,387 V398 H234 V404 M268,398 V404 M268,398 H302 V404" aria-hidden="true" />
+  <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(58 412)" aria-hidden="true" />
+  <rect class="box" x="50" y="423" width="16" height="16" rx="3" />
+  <text class="dg-small" x="58" y="434" text-anchor="middle">2</text>
+  <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(92 412)" aria-hidden="true" />
+  <rect class="box" x="84" y="423" width="16" height="16" rx="3" />
+  <text class="dg-small" x="92" y="434" text-anchor="middle">2</text>
+  <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(126 412)" aria-hidden="true" />
+  <rect class="box" x="118" y="423" width="16" height="16" rx="3" />
+  <text class="dg-small" x="126" y="434" text-anchor="middle">2</text>
+  <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(234 412) rotate(180)" aria-hidden="true" />
+  <rect class="box" x="226" y="423" width="16" height="16" rx="3" />
+  <text class="dg-small" x="234" y="434" text-anchor="middle">a</text>
+  <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(268 412) rotate(180)" aria-hidden="true" />
+  <rect class="box" x="260" y="423" width="16" height="16" rx="3" />
+  <text class="dg-small" x="268" y="434" text-anchor="middle">d</text>
+  <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(302 412) rotate(180)" aria-hidden="true" />
+  <rect class="box" x="294" y="423" width="16" height="16" rx="3" />
+  <text class="dg-small" x="302" y="434" text-anchor="middle">g</text>
+  <text class="dg-small" x="24" y="458">one pilot flies every ship</text>
+  <text class="dg-small" x="200" y="458">each ship's pilot drawn</text>
+  <text class="dg-small" x="200" y="471">from the live ten</text>
+  <text class="dg-small" x="20" y="491">Side b is the same in every cell: the live page's</text>
+  <text class="dg-small" x="20" y="504">side as it is today. That makes the cells comparable.</text>
+
+  <rect class="box" x="8" y="528" width="344" height="164" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="546">What a cell plays</text>
+  <text class="dg-small" x="20" y="564">96 matches in each of three missions:</text>
+  <text class="dg-small" x="20" y="577">team deathmatch, carrier battle, convoy escort</text>
+  <text class="dg-small" x="20" y="590">side a on each team half the time</text>
+  <text class="dg-small" x="20" y="610">288 matches a cell, the same matches in every cell.</text>
+  <text class="dg-small" x="20" y="623">Rosters and side b pilots match too, so two cells</text>
+  <text class="dg-small" x="20" y="636">can be compared match by match.</text>
+  <text class="dg-label" x="20" y="660">A cell's number is side a's share of those</text>
+  <text class="dg-label" x="20" y="673">matches won. A draw counts half.</text>
+</svg>

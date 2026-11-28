@@ -113,7 +113,7 @@ pilot's orders hidden", which for `w1_400` comes to 0.39 of the hull a minute (0
 not meet the bar and it was replaced by 0.62 (the teacher's 0.59 × 1.05). A pilot that
 fights well protects its ward better than one that stations by it.
 
-<!-- figure-idea: the paired eval: the same match flown twice side by side, once with the pilot shown its order and once with the order hidden, the difference in where the ship goes highlighted. Helps the reader see what "followed vs hidden" measures, which this entry's numbers all rest on. -->
+<div data-figure="diagram" data-name="followed-hidden" data-caption="Every following measure in this entry is read this way: the same pilot on the same starts, with its orders shown and then hidden by the sim."></div>
 
 ## Verdict in detail
 

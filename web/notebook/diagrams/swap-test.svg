@@ -1,6 +1,6 @@
 <svg class="diagram" viewBox="0 0 360 612" role="img" aria-labelledby="swap-test-title swap-test-desc">
   <title id="swap-test-title">The bomber swap test</title>
-  <desc id="swap-test-desc">The bomber swap test shows the same match played twice. One ship changes. Run 1: as drawn shows three azure ships on the left facing three ember ships on the right, seen from above. Azure is the side tested, with its first gunship and two fighters. Its gunship has three turret chips, a thin solid azure ring and the label its first gunship beside it. The ember side has a gunship, a fighter and a strafer facing left in a formation mirroring the azure side. A downward arrow says replay the same match. Run 2: one swap repeats every ship in the same place except the azure gunship, now a bomber, same pilot, marked with a dashed azure ring and its label beside it in the same position as in Run 1. Same line-up, same starting positions, same pilots in every seat. The two hulls are shown side by side. Gunship: slow, with three turrets that aim on their own. Bomber: slow, a torpedo fixed to its nose, for big ships. The cost is defined as Swap cost = the side's win rate with the bomber minus with the gunship, compared match by match. Zero: the bomber costs the side nothing. Below zero: the side wins less with the bomber. Played in fleet fights of three a side where that side has a gunship, and in carrier battles.</desc>
+  <desc id="swap-test-desc">The bomber swap test shows the same match played twice. One ship changes. Run 1: as drawn shows three azure ships on the left facing three ember ships on the right, seen from above. Azure is the side tested, with its first gunship and two fighters. Its gunship has three turret chips, a thin solid azure ring and the label its first gunship beside it. The ember side has a gunship, a fighter and a strafer facing left in a formation mirroring the azure side. A downward arrow says replay the same match. Run 2: one swap repeats every ship in the same place except the azure gunship, now a bomber, same pilot, marked with a dashed azure ring and its label beside it in the same position as in Run 1. Same line-up, same starting positions, same pilots in every seat. The two hulls are shown side by side. Gunship: slow, with three turrets that swing to aim. Bomber: slow, a torpedo fixed to its nose, for big ships. The cost is defined as Swap cost = the side's win rate with the bomber minus with the gunship, compared match by match. Zero: the bomber costs the side nothing. Below zero: the side wins less with the bomber. Played in fleet fights of three a side where that side has a gunship, and in carrier battles.</desc>
 
   <text class="dg-label dg-label--strong" x="20" y="24">The bomber swap test</text>
   <text class="dg-small" x="20" y="41">The same match played twice. One ship changes.</text>
@@ -53,7 +53,7 @@
   <text class="dg-label dg-label--strong" x="48" y="415">Gunship</text>
   <text class="dg-label dg-label--strong" x="218" y="415">Bomber</text>
   <text class="dg-small" x="20" y="435">slow, with three turrets</text>
-  <text class="dg-small" x="20" y="448">that aim on their own</text>
+  <text class="dg-small" x="20" y="448">that swing to aim</text>
   <text class="dg-small" x="190" y="435">slow, a torpedo fixed to</text>
   <text class="dg-small" x="190" y="448">its nose, for big ships</text>
 

@@ -111,11 +111,11 @@ launch" is when the defender first launched a reserve ship, and "hangar empty" w
 last one left, in seconds from the start. A row such as `hold_quiet` 10 / 30 / 57 gives
 the checkpoints (saved copies of the network) at updates 10, 30 and 57.
 
-<!-- figure-idea: a launch timeline for the citadel's defender: the script empties its hangar by 7 s, hold_late waits until about 57 s, the update-0 habit launches a first ship at 9 s and keeps part of the reserve past a minute, and the trained runs end up launching everything at 2 s, each with its attacker win rate beside it. -->
+<div data-figure="diagram" data-src="figures/defender-launches.svg" data-caption="The rows of the table below as timelines. The untrained start held part of its reserve past a minute and the attacker won 0.158. Every run trained that away, toward launching everything at 2 s. Each cell is good to about 0.03 to 0.04."></div>
 
 | Defender | Attacker wins | First launch, median | Hangar empty, median |
 |---|---|---|---|
-| No orders (the script's launches) | 0.322 ± 0.041 | 3 s | 7 s |
+| No orders (the script's launches) | 0.322 ± 0.041 | not recorded | not recorded |
 | `hold_late` (hand rule) | **0.133** ± 0.029 | 57 s | 59 s |
 | Update 0 (the launch prior alone) | **0.158** ± 0.032 | 9 s | 76 s |
 | `hold_quiet` 10 / 30 / 57 | 0.191 / 0.283 / 0.404 | 5 / 2 / 2 s | 36 / 15 / 5 s |
@@ -124,6 +124,10 @@ the checkpoints (saved copies of the network) at updates 10, 30 and 57.
 | `hold_ent0` 10 / 30 / 108 | 0.213 / 0.277 / 0.381 | 4 / 3 / 2 s | 33 / 18 / 7 s |
 
 ("The launch prior" is the starting habit from the 3% reset, before any training.)
+
+(Corrected 2026-11-28: this table first gave the no-orders row 3 s and 7 s. Those times
+came from an eval that recorded the attacking carrier's launches, not the defender's, so
+the defender's launch times for that row were never measured. Its win rate stands.)
 
 - **The prior was nearly as good as the best hand rule**, and every run moved away from
   it, toward launching the whole hangar at 2 s. By the end each was worse than no orders.
@@ -142,7 +146,7 @@ the checkpoints (saved copies of the network) at updates 10, 30 and 57.
   owner asked to set such measures aside in favour of long runs on the trainer's default
   settings, so neither is scheduled.
 
-<!-- figure-idea: shared: why a late result is a weak signal: one win or loss at the end of a match, spread back over the hundreds of decisions a commander made in it, with the few that mattered (the launches in the first minute) lost among them. -->
+<div data-figure="diagram" data-name="late-signal" data-caption="An update here saw about 25 station matches. Each was won or lost a minute or more after the launches that decided it, and that one result was shared by every decision in the match."></div>
 
 ## What went wrong in the night
 

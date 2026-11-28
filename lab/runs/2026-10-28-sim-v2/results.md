@@ -127,7 +127,7 @@ pilot turned straight back at the other. Because each always faced the other, 93
 hits landed on nose armour. Armour then just halved the damage, and no setting of
 damage, range or hp could create passes. The fix had to be in the pilot.
 
-<!-- figure-idea: an overhead animation of two fighters, before and after the pilot change: before, they meet head-on and hang nose to nose; after, they joust, fly apart to about 1.2 times gun range, turn and come back. It shows what "a pass" means and why one endless pass failed the gate. -->
+<div data-figure="diagram" data-src="figures/joust.svg" data-caption="A sketch, not a recorded duel. With the first script the merge never ended, so every duel counted one pass. The extending script flies out to about 260 m and turns back, and a typical duel has three or four passes."></div>
 
 **The pilot change** (`crates/sim/src/scripted/fighter.rs`, SIM_SPEC §11 step 3). The
 pilot keeps full thrust when its nose is on target. Once both ships have their backs

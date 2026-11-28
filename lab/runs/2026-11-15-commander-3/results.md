@@ -117,7 +117,7 @@ other attacks them:
   [Last phase](../2026-11-10-commander-2/results.md)'s reading holds: the entropy bonus is
   what kept learned commanders ordering.
 
-<!-- figure-idea: a chart from each arm's log.jsonl: share of ship time under an order and win rate against the unseen side, update by update through the night, for the three arms. Shows the two quiet arms' ordering falling as their wins rise, and followers_ent01 staying near half. -->
+<div data-figure="diagram" data-src="figures/arms-curve.svg" data-caption="From each arm's training log, in its training matches, not the morning's measurement. The noisy arm is followers_ent01, trained with the larger entropy bonus. The two quiet arms stopped ordering and rose to about 0.48. The noisy arm kept ordering about half the time and stayed near 0.34."></div>
 
 ## Against the commanders from before
 
@@ -183,6 +183,8 @@ something true about the pilots but shows little of a commander. They still laun
   order cheap to follow: pilots that take the target they are given and still fight the
   ships around them.
 - Only then is there a reason for another commander night.
+
+<div data-figure="diagram" data-name="training-loop" data-caption="This night was the third commander phase. Its finding sends the loop to a pilot phase before the next commander night."></div>
 
 The data, for checking the numbers: `eval/` (`morning.sh` runs it again) and each arm's
 training log, `log.jsonl`.

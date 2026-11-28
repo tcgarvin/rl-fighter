@@ -1,0 +1,54 @@
+<svg class="diagram" viewBox="0 0 360 470" role="img" aria-labelledby="late-signal-title late-signal-desc">
+  <title id="late-signal-title">Why a late result teaches little</title>
+  <desc id="late-signal-desc">A learned commander decides once a second. Training learns mostly from how the match ends, a win or a loss. A sketch, not a recorded match. In the first box, One match, a strip of 120 thin ticks represents about 120 decisions, one a second, from 0 s to 2 min. Six taller, stronger ticks near the start mark a few launch choices early on that decide this match. The strip ends in a box labelled Win +1. Below, the label One result, shared by every decision introduces a second row of 120 equal small marks, aligned with the decisions above. A line from the win runs down the right side and fans back to points across this equal row. The early choices get the same marks as all the others. One match cannot show which choices earned it. A smaller box, The next match, is labelled Different early choices, more chance differences. Its strip has six early tall ticks at different positions and ends in Loss minus 1. Only across many matches, where early choices differ, can training see which ones mattered. Chance differences between matches easily drown them. Small points also come along the way. The two-minute match and its win and loss are illustrative.</desc>
+
+  <defs>
+    <path id="late-signal-decisions" d="M20,0 V10 M22,0 V10 M24,0 V10 M26,0 V10 M28,0 V10 M30,0 V10 M32,0 V10 M34,0 V10 M36,0 V10 M38,0 V10 M40,0 V10 M42,0 V10 M44,0 V10 M46,0 V10 M48,0 V10 M50,0 V10 M52,0 V10 M54,0 V10 M56,0 V10 M58,0 V10 M60,0 V10 M62,0 V10 M64,0 V10 M66,0 V10 M68,0 V10 M70,0 V10 M72,0 V10 M74,0 V10 M76,0 V10 M78,0 V10 M80,0 V10 M82,0 V10 M84,0 V10 M86,0 V10 M88,0 V10 M90,0 V10 M92,0 V10 M94,0 V10 M96,0 V10 M98,0 V10 M100,0 V10 M102,0 V10 M104,0 V10 M106,0 V10 M108,0 V10 M110,0 V10 M112,0 V10 M114,0 V10 M116,0 V10 M118,0 V10 M120,0 V10 M122,0 V10 M124,0 V10 M126,0 V10 M128,0 V10 M130,0 V10 M132,0 V10 M134,0 V10 M136,0 V10 M138,0 V10 M140,0 V10 M142,0 V10 M144,0 V10 M146,0 V10 M148,0 V10 M150,0 V10 M152,0 V10 M154,0 V10 M156,0 V10 M158,0 V10 M160,0 V10 M162,0 V10 M164,0 V10 M166,0 V10 M168,0 V10 M170,0 V10 M172,0 V10 M174,0 V10 M176,0 V10 M178,0 V10 M180,0 V10 M182,0 V10 M184,0 V10 M186,0 V10 M188,0 V10 M190,0 V10 M192,0 V10 M194,0 V10 M196,0 V10 M198,0 V10 M200,0 V10 M202,0 V10 M204,0 V10 M206,0 V10 M208,0 V10 M210,0 V10 M212,0 V10 M214,0 V10 M216,0 V10 M218,0 V10 M220,0 V10 M222,0 V10 M224,0 V10 M226,0 V10 M228,0 V10 M230,0 V10 M232,0 V10 M234,0 V10 M236,0 V10 M238,0 V10 M240,0 V10 M242,0 V10 M244,0 V10 M246,0 V10 M248,0 V10 M250,0 V10 M252,0 V10 M254,0 V10 M256,0 V10 M258,0 V10" />
+  </defs>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">Why a late result teaches little</text>
+  <text class="dg-small" x="20" y="41">A commander decides once a second. Training learns</text>
+  <text class="dg-small" x="20" y="54">mostly from how the match ends, a win or a loss.</text>
+  <text class="dg-small" x="20" y="67">A sketch, not a recorded match.</text>
+
+  <rect class="box" x="8" y="80" width="344" height="214" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="98">One match</text>
+  <text class="dg-small" x="20" y="116">A few launch choices early on</text>
+  <text class="dg-small" x="20" y="129">decide this match.</text>
+  <g aria-hidden="true">
+    <use class="dg-line" href="#late-signal-decisions" transform="translate(0 154)" />
+    <path class="dg-curve" d="M26,142 V164 M40,142 V164 M60,142 V164 M82,142 V164 M104,142 V164 M118,142 V164" />
+    <path class="dg-line" d="M262,159 H270" />
+    <path class="dg-arrow" d="M268,156 L273,159 L268,162 Z" />
+  </g>
+  <rect class="box" x="276" y="144" width="64" height="28" rx="3" />
+  <text class="dg-label dg-label--strong" x="308" y="162" text-anchor="middle">Win +1</text>
+  <text class="dg-small" x="20" y="182">0 s</text>
+  <text class="dg-small" x="258" y="182" text-anchor="end">2 min</text>
+  <text class="dg-small" x="20" y="199">about 120 decisions, one a second</text>
+
+  <text class="dg-label dg-label--strong" x="20" y="219">One result, shared by every decision</text>
+  <g aria-hidden="true">
+    <use class="dg-line" href="#late-signal-decisions" transform="translate(0 234) scale(1 0.4)" />
+    <path class="dg-fan" d="M340,158 H344 V252 Q344,260 336,260 H316 M316,260 C220,260 20,260 20,238 M316,260 C230,260 50,260 50,238 M316,260 C240,260 80,260 80,238 M316,260 C250,260 110,260 110,238 M316,260 C260,260 140,260 140,238 M316,260 C270,260 170,260 170,238 M316,260 C280,260 200,260 200,238 M316,260 C290,260 230,260 230,238 M316,260 C300,260 258,260 258,238" />
+  </g>
+  <text class="dg-small" x="20" y="282">One match cannot show which choices earned it.</text>
+
+  <rect class="box" x="8" y="306" width="344" height="76" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="324">The next match</text>
+  <text class="dg-small" x="20" y="341">Different early choices, more chance differences</text>
+  <g aria-hidden="true">
+    <use class="dg-line" href="#late-signal-decisions" transform="translate(0 358) scale(1 0.8)" />
+    <path class="dg-curve" d="M26,350 V366 M46,350 V366 M68,350 V366 M94,350 V366 M112,350 V366 M130,350 V366" />
+    <path class="dg-line" d="M262,362 H270" />
+    <path class="dg-arrow" d="M268,359 L273,362 L268,365 Z" />
+  </g>
+  <rect class="box" x="276" y="349" width="64" height="26" rx="3" />
+  <text class="dg-label dg-label--strong" x="308" y="366" text-anchor="middle">Loss −1</text>
+
+  <text class="dg-small" x="20" y="400">Only across many matches, where early choices</text>
+  <text class="dg-small" x="20" y="413">differ, can training see which ones mattered.</text>
+  <text class="dg-small" x="20" y="426">Chance differences between matches</text>
+  <text class="dg-small" x="20" y="439">easily drown them.</text>
+  <text class="dg-small" x="20" y="459">Small points also come along the way.</text>
+</svg>

@@ -160,6 +160,8 @@ page. Active now: four `fighters`, five `followers` and the script, which is nev
 but stays as the yardstick. The `followers` are within the cap because only four of them
 were measured this morning: `followers_513`, off the live list, was not.
 
+<div data-figure="diagram" data-name="family-tree" data-caption="The records as they stood on 28 November, so later pilots appear too and faded marks today's status. This morning archived fighters_1338, fighters_fire4_1827 and fighters_pay1_849, all in the fighters line."></div>
+
 The data is `lab/population/2026-11-sim6/war/fourth-night/war.json`; the shooting and
 crash numbers are `lab/runs/2026-11-01-pilot-families/eval/shooting_*.md`. How the night
 was run is in `lab/runs/2026-11-01-pilot-families/plan.md`.
@@ -170,3 +172,5 @@ We alternate a night of training for the commanders with a night for the pilots,
 the commanders' turn, against these pilots. Before the pilots' next night: why the new
 pilots lose carrier battles to their parents, and go-to, which three nights of drills have
 not taught.
+
+<div data-figure="diagram" data-name="training-loop" data-caption="This night was a pilot phase. The commanders' turn comes next, over these pilots."></div>

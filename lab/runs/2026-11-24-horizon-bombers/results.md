@@ -146,6 +146,8 @@ a fixed set of sixteen team deathmatch line-ups, from one ship a side to four a 
 some of them uneven, flown by the pilot under test against the script. "Fleet 4 v 4" is
 its four-a-side part.
 
+<div data-figure="diagram" data-name="fleet-suite" data-caption="The sixteen line-ups behind the fleet suite rows below. None has a bomber, so this is plain fighting in the hulls the parent already flew."></div>
+
 | Win rate | Parent | `h999` | `h995` |
 |---|---|---|---|
 | Station assault | 0.61 | **0.88** | **0.93** |

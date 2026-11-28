@@ -1,0 +1,39 @@
+<svg class="diagram" viewBox="0 0 360 458" role="img" aria-labelledby="training-loop-title training-loop-desc">
+  <title id="training-loop-title">The training loop</title>
+  <desc id="training-loop-desc">The training loop. Commanders and pilots take turns. While one trains, the other stays frozen, unchanged. Each phase is one or more nights. Two boxes form a cycle, read from top to bottom. The upper box is Commander phase, marked by a small square. Commanders train, shown in bold. They see the whole side, launch ships and give orders. Frozen pilots fly every small ship, usually the live pilots. The best new commanders may join the live page. A curved arrow goes down the right side to the lower box, labelled then pilots. The lower box is Pilot phase, marked by a small ship dart. Pilots train, shown in bold. Each pilot flies one ship. Commanders stay frozen: scripted, sometimes learned, or there are no orders. Training also includes short practice drills. The best become the live pilots. A dashed arrow returns up the left side to the commander phase, labelled then commanders again.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">The training loop</text>
+  <text class="dg-small" x="20" y="41">Commanders and pilots take turns. While one</text>
+  <text class="dg-small" x="20" y="54">trains, the other stays frozen, unchanged.</text>
+  <text class="dg-small" x="20" y="67">Each phase is one or more nights.</text>
+
+  <rect class="box" x="36" y="82" width="288" height="160" rx="3" />
+  <rect class="dg-fill-fg" x="48" y="92" width="8" height="8" rx="2" aria-hidden="true" />
+  <text class="dg-label dg-label--strong" x="66" y="100">Commander phase</text>
+  <text class="dg-label dg-label--strong" x="48" y="120">Commanders train.</text>
+  <text class="dg-label" x="48" y="138">They see the whole side, launch</text>
+  <text class="dg-label" x="48" y="152">ships and give orders.</text>
+  <text class="dg-label" x="48" y="174">Frozen pilots fly every small ship,</text>
+  <text class="dg-label" x="48" y="188">usually the live pilots.</text>
+  <text class="dg-label" x="48" y="216">The best new commanders may</text>
+  <text class="dg-label" x="48" y="230">join the live page.</text>
+
+  <path class="dg-line" d="M328,212 H338 Q346,212 346,220 V274 Q346,282 338,282 H306 V286" aria-hidden="true" />
+  <path class="dg-arrow" d="M302,285 L306,292 L310,285 Z" aria-hidden="true" />
+  <text class="dg-label" x="306" y="264" text-anchor="end">then pilots</text>
+
+  <rect class="box" x="36" y="296" width="288" height="150" rx="3" />
+  <path class="dg-fill-fg" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(52 312)" aria-hidden="true" />
+  <text class="dg-label dg-label--strong" x="66" y="316">Pilot phase</text>
+  <text class="dg-label dg-label--strong" x="48" y="336">Pilots train.</text>
+  <text class="dg-label" x="48" y="350">Each pilot flies one ship.</text>
+  <text class="dg-label" x="48" y="372">Commanders stay frozen:</text>
+  <text class="dg-label" x="48" y="386">scripted, sometimes learned,</text>
+  <text class="dg-label" x="48" y="400">or there are no orders.</text>
+  <text class="dg-label" x="48" y="418">Plus short practice drills.</text>
+  <text class="dg-label" x="48" y="436">The best become the live pilots.</text>
+
+  <path class="dg-loop" d="M32,348 H22 Q14,348 14,340 V112 Q14,104 22,104 H26" aria-hidden="true" />
+  <path class="dg-arrow" d="M25,100 L32,104 L25,108 Z" aria-hidden="true" />
+  <text class="dg-label" x="42" y="282">then commanders again</text>
+</svg>

@@ -72,7 +72,7 @@ This section's main test, which we call the cross-pilot measure, is the one from
 order-cost night. Each match is a 3 v 3 (three ships a side) in which all six ships are
 one hull, or ship type: fighter, strafer or gunship. Fighters and strafers have guns
 fixed to the nose, so they must point at a target to shoot. The gunship is slower, with
-turrets that aim on their own. The checkpoint flies one side and `followers_school_1052`
+turrets the pilot swings to aim, so it need not point its nose. The checkpoint flies one side and `followers_school_1052`
 the other. The 1052 side flies free, on its own judgment: the scripted commander runs
 underneath it, as it does for any side without a commander, but its pilots never see its
 orders. The checkpoint's side gets `nearest` (each ship ordered onto its own nearest
@@ -170,6 +170,8 @@ damage dealt.
 | pay0 3494, free 1052 | 0.07 | 0.028 | 0.044 | −1.4 | 20 | 22 | 10 | 12 | 0.48 |
 | pay025 3478, ordered | 0.23 | 0.040 | 0.001 | −0.8 | 33 | 0 | 52 | 6 | 0.99 |
 | pay025 3478, free 1052 | 0.16 | 0.024 | 0.014 | +3.8 | 36 | 21 | 20 | 14 | 0.63 |
+
+<div data-figure="diagram" data-name="gun-arc" data-caption="Target in arc and other in arc in the table above are measured this way, as on the order-cost night."></div>
 
 - **Only the target is ever shot.** Every ordered side, in every arm and at every update,
   puts 0.93 to 1.00 of its damage on its target and 0 to 4 a match on others. The free

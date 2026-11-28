@@ -1,0 +1,93 @@
+<svg class="diagram" viewBox="0 0 360 871" role="img" aria-labelledby="piracy-map-title piracy-map-desc">
+  <title id="piracy-map-title">The piracy map, as planned</title>
+  <desc id="piracy-map-desc">The piracy map, as planned. Azure hauls cargo, ember raids. Nothing here is built. A sketch: the plan sets the distances, not where each piece sits. All facts come from the piracy design plan. Azure is team 0, the haulers, and ember is team 1, the pirates. The map is seen from above. Its circular arena has a radius of 450 m. Three vertical lanes are 260 m apart. The note at the bottom of the map says: Lanes are 260 m apart, further than any gun reaches (230 m), so a ship covers one lane. Each lane leads up to its own dashed jump point. The outer two azure freighters are moving up, with arrows ahead. The middle freighter is outlined and stopped, labelled disabled at 35% hull, it stops. A dashed ember 60 m boarding ring surrounds it. The middle lane line breaks inside the boarding ring so it does not cross the disabled freighter. One pirate is beside it inside the ring, and one azure escort is just entering the ring. Four escorts, two fighters, a strafer and a gunship, face five pirates, three fighters, a strafer and a gunship. The other three chasing pirates follow the right freighter. A dashed ember track leads from the boarding ring down toward one of two dashed exit circles on the bottom edge, labelled pirates' exits on their edge, 40 m. A loaded pirate follows the track, labelled loaded: heavier and slower. The rules, as planned, has four steps. 1. Stop a freighter. At 35% of its hull it is disabled. It brakes to a stop, cannot jump, and takes no more damage. Freighters are never destroyed. 2. Board it. A pirate within 60 m of it for 5 s takes the cargo. The count stops while an escort is inside the same ring and resets if the pirate leaves. 3. Run. The cargo adds half the ship's mass, or 50%, and cuts its top speed to 0.75 of its normal cap. Inside an exit's 40 m circle it charges for 2 s and jumps out. If it is shot down first, the cargo is saved. 4. Win. Pirates win at 2 cargoes stolen. Haulers win at 2 cargoes saved (a freighter jumps out, or a loaded pirate is shot down), when every pirate is dead, or when the 120 s clock runs out. Four escorts face five pirates. A freighter takes about 50 s to cross. The positions and motion shown are a sketch of the design, not a recorded match.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">The piracy map, as planned</text>
+  <text class="dg-small" x="20" y="41">Azure hauls cargo, ember raids.</text>
+  <text class="dg-small" x="20" y="54">Nothing here is built.</text>
+  <text class="dg-small" x="20" y="73">A sketch: the plan sets the distances,</text>
+  <text class="dg-small" x="20" y="86">not where each piece sits.</text>
+
+  <rect class="box" x="8" y="100" width="344" height="410" rx="3"/>
+  <text class="dg-small" x="20" y="117">Arena radius: 450 m</text>
+  <g aria-hidden="true">
+    <circle class="dg-fan dg-faint" cx="180" cy="282" r="162"/>
+    <path class="dg-loop" d="M86 342 V196 M180 362 V314 M180 270 V163 M274 342 V196"/>
+    <circle class="dg-loop" cx="86" cy="187" r="9"/>
+    <circle class="dg-loop" cx="180" cy="154" r="9"/>
+    <circle class="dg-loop" cx="274" cy="187" r="9"/>
+
+    <path class="dg-line" d="M86 209 V217 M86 213 H180 M180 209 V217 M91 210 L86 213 L91 216 M175 210 L180 213 L175 216"/>
+
+    <path class="dg-a" d="M-6 7 L-6 -3 L0 -6 L6 -3 L6 7 Z" transform="translate(86 252)"/>
+    <path class="dg-a" d="M-6 7 L-6 -3 L0 -6 L6 -3 L6 7 Z" transform="translate(274 255)"/>
+    <path class="dg-stroke-a" d="M86 239 V223 M82 228 L86 223 L90 228 M274 242 V223 M270 228 L274 223 L278 228"/>
+
+    <circle class="dg-stroke-b dg-dash" cx="180" cy="292" r="22"/>
+    <path class="dg-stroke-a" d="M-6 7 L-6 -3 L0 -6 L6 -3 L6 7 Z" transform="translate(180 292)"/>
+    <path class="dg-b" d="M-6 -4 L6 0 L-6 4 L-3 0 Z" transform="translate(193 290) rotate(180)"/>
+
+    <path class="dg-a" d="M-6 -4 L6 0 L-6 4 L-3 0 Z" transform="translate(66 251) rotate(-90)"/>
+    <path class="dg-a" d="M-5 -5 L-1 -5 L6 0 L-1 5 L-5 5 L-3 0 Z" transform="translate(107 244) rotate(-90)"/>
+    <path class="dg-a" d="M-6 -4 L6 0 L-6 4 L-3 0 Z" transform="translate(166 307) rotate(-45)"/>
+    <g transform="translate(303 247) rotate(-90)">
+      <path class="dg-a" d="M-8 -6 L3 -6 L8 0 L3 6 L-8 6 L-6 0 Z"/>
+      <circle class="dg-chip" cx="1" cy="-3" r="1.6"/>
+      <circle class="dg-chip" cx="1" cy="3" r="1.6"/>
+    </g>
+
+    <path class="dg-b" d="M-6 -4 L6 0 L-6 4 L-3 0 Z" transform="translate(260 279) rotate(-70)"/>
+    <path class="dg-b" d="M-5 -5 L-1 -5 L6 0 L-1 5 L-5 5 L-3 0 Z" transform="translate(285 285) rotate(-110)"/>
+    <g transform="translate(273 308) rotate(-90)">
+      <path class="dg-b" d="M-8 -6 L3 -6 L8 0 L3 6 L-8 6 L-6 0 Z"/>
+      <circle class="dg-chip" cx="1" cy="-3" r="1.6"/>
+      <circle class="dg-chip" cx="1" cy="3" r="1.6"/>
+    </g>
+
+    <path class="dg-stroke-b dg-dash" d="M190 313 C209 344 173 350 153 370 C140 390 126 402 125 418"/>
+    <path class="dg-b" d="M-6 -4 L6 0 L-6 4 L-3 0 Z" transform="translate(153 370) rotate(125)"/>
+    <path class="dg-stroke-b" d="M123 397 L126 403 L130 398"/>
+    <circle class="dg-stroke-b dg-dash" cx="125" cy="418" r="14"/>
+    <circle class="dg-stroke-b dg-dash" cx="235" cy="418" r="14"/>
+  </g>
+  <text class="dg-small" x="198" y="157">jump point</text>
+  <text class="dg-small" x="133" y="202" text-anchor="middle">260 m apart</text>
+  <text class="dg-small" x="99" y="266">lane</text>
+  <text class="dg-small" x="99" y="290">disabled at</text>
+  <text class="dg-small" x="99" y="303">35% hull,</text>
+  <text class="dg-small" x="99" y="316">it stops</text>
+  <text class="dg-small" x="205" y="328">60 m boarding</text>
+  <text class="dg-small" x="205" y="341">ring</text>
+  <text class="dg-small" x="192" y="371">loaded: heavier</text>
+  <text class="dg-small" x="192" y="384">and slower</text>
+  <text class="dg-small" x="180" y="463" text-anchor="middle">pirates' exits on their edge, 40 m</text>
+  <text class="dg-small" x="20" y="483">Lanes are 260 m apart, further than any gun</text>
+  <text class="dg-small" x="20" y="496">reaches (230 m), so a ship covers one lane.</text>
+
+  <rect class="box" x="8" y="522" width="344" height="341" rx="3"/>
+  <text class="dg-label dg-label--strong" x="20" y="542">The rules, as planned</text>
+  <text class="dg-label" x="20" y="562">1. Stop a freighter.</text>
+  <text class="dg-small" x="20" y="578">At 35% of its hull it is disabled. It brakes to a</text>
+  <text class="dg-small" x="20" y="591">stop, cannot jump, and takes no more damage.</text>
+  <text class="dg-small" x="20" y="604">Freighters are never destroyed.</text>
+
+  <text class="dg-label" x="20" y="624">2. Board it.</text>
+  <text class="dg-small" x="20" y="640">A pirate within 60 m of it for 5 s takes the cargo.</text>
+  <text class="dg-small" x="20" y="653">The count stops while an escort is inside the</text>
+  <text class="dg-small" x="20" y="666">same ring and resets if the pirate leaves.</text>
+
+  <text class="dg-label" x="20" y="686">3. Run.</text>
+  <text class="dg-small" x="20" y="702">The cargo adds half the ship's mass and cuts its</text>
+  <text class="dg-small" x="20" y="715">top speed to 0.75. Inside an exit's 40 m circle</text>
+  <text class="dg-small" x="20" y="728">it charges for 2 s and jumps out. If it is shot</text>
+  <text class="dg-small" x="20" y="741">down first, the cargo is saved.</text>
+
+  <text class="dg-label" x="20" y="761">4. Win.</text>
+  <text class="dg-small" x="20" y="777">Pirates win at 2 cargoes stolen. Haulers win at</text>
+  <text class="dg-small" x="20" y="790">2 cargoes saved (a freighter jumps out, or a</text>
+  <text class="dg-small" x="20" y="803">loaded pirate is shot down), when every pirate</text>
+  <text class="dg-small" x="20" y="816">is dead, or when the 120 s clock runs out.</text>
+
+  <text class="dg-small" x="20" y="838">Four escorts face five pirates.</text>
+  <text class="dg-small" x="20" y="851">A freighter takes about 50 s to cross.</text>
+</svg>

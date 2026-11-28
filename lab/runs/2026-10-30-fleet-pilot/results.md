@@ -89,6 +89,8 @@ times, with the learned pilot on each side half the time. The four gates are:
 - **G4 the duel:** win at least 0.35 of fighter duels against the v3 duel champion,
   and at least 0.80 against the script.
 
+<div data-figure="diagram" data-name="fleet-suite" data-caption="The sixteen rosters of fleet_v1. Here the pilot under test flew each one 64 times against the scripts, 1,024 matches in all."></div>
+
 Every table below is copied by script from `eval/gates.md` (written by `gates.py`) or
 from the eval reports in `eval/`. G3 below is without the waived engine-duty checks.
 In the first table, ✓ or ✗ says whether a candidate met each gate and "all" whether it
@@ -138,7 +140,7 @@ Engine duty per hull (✗ marks the original 0.15–0.95 bound; the script's dut
 - warm_600 is stronger in fleets (0.898) but slips on gunship damage (0.878 of the
   script's) and in the duel (0.291).
 
-<!-- figure-idea: a chart of fighter engine duty against training update for both arms (about 0.35 for every DAgger and update-200 checkpoint, 0.13 to 0.15 by update 400), with the script's 0.39 and the 0.15 gate floor marked. It shows the coasting habit appearing during trial-and-error training. -->
+<div data-figure="diagram" data-src="figures/engine-duty.svg" data-caption="Fighter engine duty at each candidate, from the eval reports in eval/. Both arms fly near the script while copying and at update 200, then coast by update 400. The promoted pilot is warm at update 400."></div>
 
 warm_400 against the scripts, per hull (side a is the pilot), from
 `eval/warm_400_fleet_vs_script.md`. Side b is the scripts. Numbers are per ship per

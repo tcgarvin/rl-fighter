@@ -1,0 +1,104 @@
+<svg class="diagram" viewBox="0 0 360 920" role="img" aria-labelledby="training-night-gates-title training-night-gates-desc">
+  <title id="training-night-gates-title">A training night before wins above replacement</title>
+  <desc id="training-night-gates-desc">The top kicker reads BEFORE WAR, TO 8 NOVEMBER. A vertical flow starts with Parent pilot. One parent is copied into two or three arms, or each family resumes from its latest pilot. Branching lines lead to Arm A, Arm B and an optional dashed Arm C. The side note says two or three arms, each different in the setting the night tests. In the band labelled OVERNIGHT, UNATTENDED, the arms follow long training lines. Trial and error through the night means hundreds of rounds of training. One update is a batch of matches, then one adjustment. Square markers on each arm mean a saved copy every 50 updates. Only some arm lines enter the dashed Quick screen box, labelled On some nights only. A few saved copies play a few hundred matches against the pilot already live. It picks which copies go on. It does not decide what flies live. An arrow leads to MORNING. Each night ran some of these. The first row is Gates on fresh matches. Pass marks are fixed before the night. The matches use a new random setup, so a copy lucky in the screen is not lucky twice. The second row is Order drills, short practice scenarios that check a pilot follows an order. On the family nights, a set of pass marks on these is the order gate. The third row is Round robin, from 2 November. Every pilot plays every other and gets a combat rating that works like a chess rating. Two arrows branch to side by side outcome boxes. The first line inside the left box is TO 1 NOVEMBER. One pilot flew the live page. A copy that passed its gates could replace it. The first line inside the right box is 2 TO 8 NOVEMBER. Ten pilots flew it, the ten highest by combat rating. A pilot that failed the order gate was marked archived in the records, and still flew. A dashed return arrow runs up the right margin to the parent box, labelled the next night's parent. The families trained on from their latest copy whatever the gate said.</desc>
+  <g class="dg-kicker">
+  <text class="dg-small" x="20" y="16">BEFORE WAR, TO 8 NOVEMBER</text>
+  </g>
+  <rect class="box" x="70" y="30" width="220" height="70" rx="3" />
+  <text class="dg-label dg-label--strong" x="180" y="48" text-anchor="middle">Parent pilot</text>
+  <text class="dg-small" x="180" y="64" text-anchor="middle">one parent copied into two or three arms,</text>
+  <text class="dg-small" x="180" y="77" text-anchor="middle">or each family resumed</text>
+  <text class="dg-small" x="180" y="90" text-anchor="middle">from its latest pilot</text>
+  <path class="dg-line" d="M180,100 V112 H84 V128 H36 V142 M84,128 V142" />
+  <path class="dg-line dg-dash" d="M84,128 H132 V142" />
+  <rect class="box" x="15" y="142" width="42" height="26" rx="3" />
+  <text class="dg-label" x="36" y="159" text-anchor="middle">Arm A</text>
+  <rect class="box" x="63" y="142" width="42" height="26" rx="3" />
+  <text class="dg-label" x="84" y="159" text-anchor="middle">Arm B</text>
+  <rect class="box box--sim" x="111" y="142" width="42" height="26" rx="3" />
+  <text class="dg-label" x="132" y="159" text-anchor="middle">Arm C</text>
+  <text class="dg-small" x="162" y="126">two or three arms,</text>
+  <text class="dg-small" x="162" y="139">each different in the setting</text>
+  <text class="dg-small" x="162" y="152">the night tests</text>
+  <rect class="box" x="8" y="184" width="318" height="156" rx="3" />
+  <path class="dg-line" d="M36,168 V358 M84,168 V358" />
+  <path class="dg-line dg-dash" d="M132,168 V340" />
+  <g class="box">
+  <rect x="33" y="211" width="6" height="6" />
+  <rect x="33" y="242" width="6" height="6" />
+  <rect x="33" y="277" width="6" height="6" />
+  <rect x="33" y="315" width="6" height="6" />
+  </g>
+  <g class="box">
+  <rect x="81" y="211" width="6" height="6" />
+  <rect x="81" y="242" width="6" height="6" />
+  <rect x="81" y="277" width="6" height="6" />
+  <rect x="81" y="315" width="6" height="6" />
+  </g>
+  <g class="box box--sim">
+  <rect x="129" y="211" width="6" height="6" />
+  <rect x="129" y="242" width="6" height="6" />
+  <rect x="129" y="277" width="6" height="6" />
+  <rect x="129" y="315" width="6" height="6" />
+  </g>
+  <text class="dg-small dg-label--strong" x="162" y="200">OVERNIGHT, UNATTENDED</text>
+  <text class="dg-small" x="162" y="220">Trial and error through</text>
+  <text class="dg-small" x="162" y="233">the night: hundreds of</text>
+  <text class="dg-small" x="162" y="246">rounds of training.</text>
+  <text class="dg-small" x="162" y="267">One update: a batch of</text>
+  <text class="dg-small" x="162" y="280">matches, then one</text>
+  <text class="dg-small" x="162" y="293">adjustment.</text>
+  <rect class="box" x="165" y="310" width="6" height="6" />
+  <text class="dg-small" x="178" y="316">a saved copy every</text>
+  <text class="dg-small" x="178" y="329">50 updates</text>
+  <path class="dg-arrow" d="M32,357 L36,364 L40,357 Z M80,357 L84,364 L88,357 Z" />
+  <rect class="box box--sim" x="8" y="364" width="318" height="108" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="382">Quick screen</text>
+  <text class="dg-small" x="150" y="382">On some nights only</text>
+  <text class="dg-small" x="20" y="402">A few saved copies play a few hundred</text>
+  <text class="dg-small" x="20" y="415">matches against the pilot already live.</text>
+  <text class="dg-small" x="20" y="437">It picks which copies go on.</text>
+  <text class="dg-small" x="20" y="457">It does not decide what flies live.</text>
+  <path class="dg-line" d="M167,472 V490" />
+  <path class="dg-arrow" d="M163,489 L167,496 L171,489 Z" />
+  <rect class="box" x="8" y="496" width="318" height="238" rx="3" />
+  <text class="dg-small dg-label--strong" x="20" y="512">MORNING</text>
+  <text class="dg-small" x="20" y="529">Each night ran some of these.</text>
+  <text class="dg-label dg-label--strong" x="20" y="551">Gates on fresh matches</text>
+  <text class="dg-small" x="20" y="567">Pass marks fixed before the night.</text>
+  <text class="dg-small" x="20" y="580">The matches use a new random setup, so a copy</text>
+  <text class="dg-small" x="20" y="593">lucky in the screen is not lucky twice.</text>
+  <path class="dg-fan" d="M20,606 H314" />
+  <text class="dg-label dg-label--strong" x="20" y="623">Order drills</text>
+  <text class="dg-small" x="20" y="639">Short practice scenarios that check a pilot</text>
+  <text class="dg-small" x="20" y="652">follows an order. On the family nights, a set</text>
+  <text class="dg-small" x="20" y="665">of pass marks on these: the order gate.</text>
+  <path class="dg-fan" d="M20,678 H314" />
+  <text class="dg-label dg-label--strong" x="20" y="695">Round robin, from 2 November</text>
+  <text class="dg-small" x="20" y="711">Every pilot plays every other and gets a combat</text>
+  <text class="dg-small" x="20" y="724">rating that works like a chess rating.</text>
+  <path class="dg-line" d="M167,734 V746 H86 V760 M167,746 H249 V760" />
+  <path class="dg-arrow" d="M82,759 L86,766 L90,759 Z M245,759 L249,766 L253,759 Z" />
+  <rect class="box" x="8" y="766" width="156" height="142" rx="3" />
+  <rect class="box" x="172" y="766" width="154" height="142" rx="3" />
+  <g class="dg-kicker">
+  <text class="dg-small" x="20" y="784">TO 1 NOVEMBER</text>
+  </g>
+  <g class="dg-kicker">
+  <text class="dg-small" x="184" y="784">2 TO 8 NOVEMBER</text>
+  </g>
+  <text class="dg-small" x="20" y="806">One pilot flew the</text>
+  <text class="dg-small" x="20" y="819">live page.</text>
+  <text class="dg-small" x="20" y="845">A copy that passed its</text>
+  <text class="dg-small" x="20" y="858">gates could replace it.</text>
+  <text class="dg-small" x="184" y="806">Ten pilots flew it,</text>
+  <text class="dg-small" x="184" y="819">the ten highest by</text>
+  <text class="dg-small" x="184" y="832">combat rating.</text>
+  <text class="dg-small" x="184" y="854">A pilot that failed the</text>
+  <text class="dg-small" x="184" y="867">order gate was marked</text>
+  <text class="dg-small" x="184" y="880">archived in the records,</text>
+  <text class="dg-small" x="184" y="893">and still flew.</text>
+  <path class="dg-loop" d="M326,837 H346 Q352,837 352,831 V62 Q352,56 346,56 H296" />
+  <path class="dg-arrow" d="M297,52 L290,56 L297,60 Z" />
+  <text class="dg-small" text-anchor="middle" transform="translate(344 446) rotate(-90)">the next night's parent</text>
+</svg>

@@ -86,6 +86,7 @@ _COMPARE_FIGURE = re.compile(r"<div\b[^>]*\bdata-figure=\"compare\"[^>]*>")
 _DATA_ATTRIBUTE = re.compile(r"\bdata-([a-z]+)=\"([^\"]*)\"")
 _DIAGRAM_FIGURE = re.compile(r"<div\b[^>]*\bdata-figure=\"diagram\"[^>]*>\s*</div>")
 _DIAGRAM_NAME = re.compile(r"^[a-z0-9][a-z0-9-]*$")
+_DIAGRAM_SRC = re.compile(r"^figures/([a-z0-9][a-z0-9-]*)\.svg$")
 _DIAGRAM_SVG = re.compile(r"^\s*<svg\b[^>]*\bclass=\"diagram\"")
 
 
@@ -588,21 +589,49 @@ def build_media(run_dir: Path, results_md: str) -> dict[str, str]:
     return media
 
 
+def _diagram_file(
+    attributes: Mapping[str, str], source: Path, repo_root: Path
+) -> tuple[str, Path]:
+    """``(name, path)`` of the SVG a diagram block names.
+
+    ``data-name="<name>"`` is a shared diagram in ``DIAGRAMS_DIR``.
+    ``data-src="figures/<name>.svg"`` is one entry's own figure, beside its Markdown.
+    """
+    src = attributes.get("src", "")
+    if src:
+        match = _DIAGRAM_SRC.match(src)
+        if match is None:
+            raise NotebookError(
+                f"{source}: diagram data-src must be figures/<name>.svg (got {src!r})"
+            )
+        return match.group(1), source.parent / src
+    name = attributes.get("name", "")
+    if not _DIAGRAM_NAME.match(name):
+        raise NotebookError(
+            f"{source}: diagram figure needs data-name, a file name in "
+            f"{DIAGRAMS_DIR} without .svg, or data-src=\"figures/<name>.svg\" "
+            f"(got {name!r})"
+        )
+    return name, repo_root / DIAGRAMS_DIR / f"{name}.svg"
+
+
 def place_diagrams(body: str, source: Path, repo_root: Path) -> str:
-    """Draw each ``data-figure="diagram"`` block as its shared SVG with a caption.
+    """Draw each ``data-figure="diagram"`` block as its SVG with a caption.
+
+    A block names a shared diagram (``data-name``, in ``DIAGRAMS_DIR``) or the
+    entry's own (``data-src="figures/<name>.svg"``, beside ``source``).
 
     Args:
         body: an entry's rendered HTML.
-        source: the Markdown file it came from, for error messages.
+        source: the Markdown file it came from, for error messages and ``data-src``.
         repo_root: the checkout that holds ``DIAGRAMS_DIR``.
 
     Returns:
         The HTML with every diagram block replaced by a ``<figure>``.
 
     Raises:
-        NotebookError: a block has no valid ``data-name``, names a diagram that
-            ``DIAGRAMS_DIR`` does not have, or the file is not an
-            ``<svg class="diagram">``.
+        NotebookError: a block names no valid diagram, names a file that does not
+            exist, or the file is not an ``<svg class="diagram">``.
     """
 
     def figure(match: re.Match[str]) -> str:
@@ -610,13 +639,7 @@ def place_diagrams(body: str, source: Path, repo_root: Path) -> str:
             key: html.unescape(value)
             for key, value in _DATA_ATTRIBUTE.findall(match.group(0))
         }
-        name = attributes.get("name", "")
-        if not _DIAGRAM_NAME.match(name):
-            raise NotebookError(
-                f"{source}: diagram figure needs data-name, a file name in "
-                f"{DIAGRAMS_DIR} without .svg (got {name!r})"
-            )
-        path = repo_root / DIAGRAMS_DIR / f"{name}.svg"
+        name, path = _diagram_file(attributes, source, repo_root)
         if not path.is_file():
             raise NotebookError(f"{source}: diagram {name!r} has no file {path}")
         svg = path.read_text()

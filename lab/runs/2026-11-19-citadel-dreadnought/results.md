@@ -73,7 +73,7 @@ both rails bear. Its rails aim at the nearest live enemy hardpoint in range, lan
 first. The attacker is repelled only when its carrier, its dreadnought and every strike
 craft are gone. With 19 ships the arena is 550 m (450 for the 16 of v9's roster).
 
-<!-- figure-idea: the citadel from above: core, six modules on spokes with the gaps between them, the twelve turrets marked by kind (lance, flak, gauss) and the four bays; beside it the dreadnought with its armour zones (bow 0.4, flanks 0.7, stern 1.3) and turret positions, and the dreadnought holding the citadel 40° off its bow. It makes "hardpoints" and the armour rules concrete. -->
+<div data-figure="diagram" data-src="figures/citadel-hardpoints.svg" data-caption="The two new ships drawn to one scale from their hull files, with every turret and bay that can be shot off. The dreadnought's script keeps the citadel 40° off its armoured bow, inside the lances' reach."></div>
 
 Capital ships are always flown by the sim's scripts, and both commanders are scripted.
 Two tools measured the mission. The Python evaluation drives the simulation through the

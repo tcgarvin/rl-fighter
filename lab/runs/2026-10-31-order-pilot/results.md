@@ -37,7 +37,7 @@ how a match goes, which the game's design depends on. In the project's plan
 (`docs/M3_PLAN.md`) this is stage B, the step meant to get pilots to follow orders, and
 this was its first run, "run 1".
 
-<!-- figure-idea: shared: what an order is. A commander gives a squad an attack, guard or hold order; the pilot sees it as a few extra numbers (the kind, where the target is, how far outside its radius the ship is); and each kind is scored its own way (attack: damage on the target; guard: time near the ward; hold: time inside the circle). -->
+<div data-figure="diagram" data-name="order-v5" data-caption="This run showed pilots these 18 numbers and paid the order points at weight 1 in the w1 arm and 0.3 in the w03 arm."></div>
 
 ## What ran
 
@@ -188,7 +188,7 @@ pilots moving either.
    updates move them a little. Guard and attack numbers creep up across checkpoints,
    but nowhere near the bounds.
 
-<!-- figure-idea: why following lost to winning: a ship between a random hold point away from the fight and an enemy, with the pay for each path drawn to scale (at most about 0.19 for holding, about 1 for a kill, ±1 for the match). -->
+<div data-figure="diagram" data-src="figures/follow-pay.svg" data-caption="Drawn to scale from this run's pay. The corrections below show that the pay for closing in nets to nothing, so 0.19 is all that following a hold could earn."></div>
 
 ## Next
 

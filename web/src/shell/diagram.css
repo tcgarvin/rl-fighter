@@ -108,3 +108,46 @@
   stroke: var(--fg-soft);
   stroke-width: 1.3;
 }
+
+/* Charts drawn from an entry's data (lab/runs/<id>/figures/): side-coloured curves,
+   soft bands for a margin of error, grid lines, and a faded mark for something retired. */
+.diagram .dg-curve-a {
+  stroke: var(--team-a);
+  stroke-width: 1.8;
+  fill: none;
+}
+
+.diagram .dg-curve-b {
+  stroke: var(--team-b);
+  stroke-width: 1.8;
+  fill: none;
+}
+
+.diagram .dg-band {
+  fill: var(--fg);
+  opacity: 0.12;
+}
+
+.diagram .dg-band-a {
+  fill: var(--team-a);
+  opacity: 0.2;
+}
+
+.diagram .dg-band-b {
+  fill: var(--team-b);
+  opacity: 0.2;
+}
+
+.diagram .dg-grid {
+  stroke: var(--grid);
+  stroke-width: 1;
+  fill: none;
+}
+
+.diagram .dg-faint {
+  opacity: 0.45;
+}
+
+.diagram .dg-fill-fg {
+  fill: var(--fg-soft);
+}

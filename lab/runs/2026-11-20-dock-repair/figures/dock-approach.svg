@@ -1,0 +1,79 @@
+<svg class="diagram" viewBox="0 0 360 700" role="img" aria-labelledby="dock-approach-title dock-approach-desc">
+  <title id="dock-approach-title">Docking, seen from above</title>
+  <desc id="dock-approach-desc">Rules version 11. One carrier, drawn to scale, and two craft flying to its port bay. This is a sketch of motion, not a recorded match. The map uses 3 drawing units per metre. The azure carrier points right. Its upper notch is labelled bay mouth. A cross labelled dock point, 8 m out, sits outward from the mouth along the bay's line, at 60 degrees from the carrier's nose. A dashed azure capture circle has a thin radius line from the dock point to its left edge, labelled 10 m. The bay's line extends outward to 80 m. Four open circles show where the script aims: half its distance out along the line, at most 80 m. This label sits to the left of the upper aim points, with a short leader to the outermost circle. At distances of 160, 80, 40 and 20 m from the dock point, the script aims 80, 40, 20 and 10 m out respectively. A solid curved azure track bends onto the line and ends at the dock point. A filled azure dart sits on the curve just before it joins the line, pointing along the track toward the dock point. It is the script: slows to the carrier's speed along the line, docks. A straight azure track crosses the capture circle and continues above the hull. A second filled azure dart sits on this track before the circle, pointing along it. It is a pilot flying a go-to: inside 10 m, but too fast, it flies through. Short gaps around both darts keep their silhouettes clear of the tracks. An arrow ahead of the carrier says carrier moves, up to 8 m/s. The bay and dock point move with it, including its spin. The bay takes a craft in when it is within 10 m of the dock point of any bay that has not been shot off, and it moves at no more than 15 m/s relative to that point, which moves with the carrier. A station or the citadel takes craft in the same way. Why fast pilots fly through: a go-to order is done once a ship is inside its circle, at any speed. Pilots that read the dock order as a go-to arrive fast. Of those that got inside 10 m and still did not dock, the slowest they went there was 26 m/s or more, median by mission. The bay takes 15 m/s. The script matches the carrier's velocity on the way in, and nearly every scripted craft that survives the trip docks. These rules and the script's aim points come from the simulation specification section 5.11 and the docking approach code. The speed measurements come from the carrier battle and station assault pilot rows in the dock repair entry.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">Docking, seen from above</text>
+  <text class="dg-small" x="20" y="41">Rules version 11. One carrier, drawn to scale,</text>
+  <text class="dg-small" x="20" y="54">and two craft flying to its port bay.</text>
+
+  <rect class="box" x="8" y="66" width="344" height="366" rx="3" />
+  <text class="dg-small" x="88" y="100">Where the script aims:</text>
+  <text class="dg-small" x="88" y="113">half its distance out</text>
+  <text class="dg-small" x="88" y="126">along the line, at most 80 m</text>
+
+  <g aria-hidden="true">
+    <path class="dg-line dg-dash dg-faint" d="M134,322.1 L254,113.3" />
+    <path class="dg-stroke-a dg-dash" d="M122,343 L134,322.1" />
+    <circle class="dg-stroke-a dg-dash" cx="134" cy="322.1" r="30" />
+    <path class="dg-stroke-a" d="M134,322.1 H104" />
+    <path class="dg-line" d="M218,123 H234 L250.8,114.9" />
+
+    <path class="dg-stroke-a" d="M300,180 C275.3,180 242.57,187.61 219.67,198.34 M201.84,209 C198.34,211.83 195.65,214.75 194,217.7 L134,322.1" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(209.86 203.5) rotate(148.8) scale(1.2)" />
+    <g class="dg-line">
+      <circle cx="254" cy="113.3" r="3.2" />
+      <circle cx="194" cy="217.7" r="3.2" />
+      <circle cx="164" cy="269.9" r="3.2" />
+      <circle cx="149" cy="296" r="3.2" />
+    </g>
+
+    <path class="dg-stroke-a" d="M30,257 L71,275.04 M89,282.96 L230,345 M224,338 L230,345 L221,344" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(80 279) rotate(23.75) scale(1.2)" />
+
+    <g class="dg-a" transform="translate(0 40)">
+      <path d="M50.9,339.3 L168.5,339.3 L168.5,320.7 L50.9,320.7 Z" />
+      <path d="M52.4,328.8 L52.4,309.6 L60.5,304.5 L105.8,304.5 L105.8,328.8 Z" />
+      <path d="M138.8,328.8 L138.8,304.6 L157.4,305.9 L169.1,315.3 L169.1,328.8 Z" />
+      <path d="M52.4,331.2 L52.4,350.4 L60.5,355.5 L105.8,355.5 L105.8,331.2 Z" />
+      <path d="M138.8,331.2 L138.8,355.4 L157.4,354.1 L169.1,344.7 L169.1,331.2 Z" />
+    </g>
+    <path class="dg-stroke-a" d="M130,322.1 H138 M134,318.1 V326.1" />
+    <circle class="dg-stroke-a" cx="122" cy="343" r="2" />
+    <path class="dg-line" d="M76,301 H94 L119,340 M78,331 L128,323" />
+    <path class="dg-stroke-a" d="M184,370 H268 M262,366 L268,370 L262,374" />
+  </g>
+
+  <text class="dg-small" x="155" y="159">the bay's line</text>
+  <text class="dg-small dg-label--strong" x="20" y="183">A pilot flying a go-to:</text>
+  <text class="dg-small" x="20" y="196">inside 10 m, but too fast,</text>
+  <text class="dg-small" x="20" y="209">it flies through</text>
+  <text class="dg-small dg-label--strong" x="232" y="209">The script:</text>
+  <text class="dg-small" x="232" y="222">slows to the carrier's</text>
+  <text class="dg-small" x="232" y="235">speed along the line,</text>
+  <text class="dg-small" x="232" y="248">docks</text>
+  <text class="dg-small" x="110" y="315">10 m</text>
+  <text class="dg-small" x="20" y="304">bay mouth</text>
+  <text class="dg-small" x="20" y="325">dock point,</text>
+  <text class="dg-small" x="20" y="338">8 m out</text>
+  <text class="dg-small" x="200" y="390">carrier moves,</text>
+  <text class="dg-small" x="200" y="403">up to 8 m/s</text>
+  <text class="dg-small" x="110" y="414" text-anchor="middle">carrier</text>
+
+  <rect class="box" x="8" y="444" width="344" height="112" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="462">The bay takes a craft in when</text>
+  <text class="dg-label" x="20" y="480">it is within 10 m of the dock point of any</text>
+  <text class="dg-label" x="20" y="493">bay that has not been shot off, and</text>
+  <text class="dg-label" x="20" y="511">it moves at no more than 15 m/s relative</text>
+  <text class="dg-label" x="20" y="524">to that point, which moves with the carrier.</text>
+  <text class="dg-small" x="20" y="544">A station or the citadel takes craft in the same way.</text>
+
+  <rect class="box" x="8" y="568" width="344" height="124" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="586">Why fast pilots fly through</text>
+  <text class="dg-small" x="20" y="602">A go-to order is done inside its circle at any speed.</text>
+  <text class="dg-small" x="20" y="615">Pilots that read dock as a go-to arrive fast.</text>
+  <text class="dg-small" x="20" y="628">Of those inside 10 m that did not dock, the slowest</text>
+  <text class="dg-small" x="20" y="641">they went there was 26 m/s or more (median, by mission).</text>
+  <text class="dg-small" x="20" y="654">The bay takes 15 m/s. The script matches the carrier's</text>
+  <text class="dg-small" x="20" y="667">velocity on the way in, and nearly every scripted</text>
+  <text class="dg-small" x="20" y="680">craft that survives the trip docks.</text>
+</svg>

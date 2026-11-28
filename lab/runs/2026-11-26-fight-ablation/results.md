@@ -68,7 +68,7 @@ changes.
 | `nobomb` | no | yes | 4,198 |
 | `h995` | yes | yes | 5,374 |
 
-<!-- figure-idea: shared: an ablation at a glance. The three changes drawn as switches (bombers, station assault in the mix, live teammates) and which were on in the parent, h995, solo and nobomb, with each arm's fleet score beside it. Many entries compare arms this way, and the picture shows what each arm isolates. -->
+<div data-figure="diagram" data-name="ablation" data-caption="This night's two arms against their parent and last round's h995. Each arm turned off one of h995's changes. Both kept the station assault in their mix."></div>
 
 "Teammates" means live pilots flying about a quarter of the learner's side. All three
 also had the station assault in their mission mix. The new members of the season (the
@@ -96,7 +96,7 @@ attacking and defending.
 | Station assault | 0.61 | **0.91** | 0.62 | **0.93** |
 | 3 v 3, other pilot | 0.59 | 0.38 | 0.22 | **0.11** |
 
-<!-- figure-idea: shared: the fleet suite. The sixteen line-ups drawn as rows of ship icons (fighter, strafer, gunship), 1 v 1 up to 4 v 4, uneven fights included. "Fleet suite" is a headline number in many pilot entries, and the picture shows what it covers. -->
+<div data-figure="diagram" data-name="fleet-suite" data-caption="The fleet suite row above is the share of these sixteen line-ups won against the script. Fleet 3 v 3 and fleet 4 v 4 are its three-a-side and four-a-side rows. None has a bomber."></div>
 
 The first five are against the script, about ± 0.05 (± 0.1 to 0.17 for the rows of one
 fleet size, 3 v 3 and 4 v 4). Convoy escort stayed at 0.97 to 1.00 for all. The last row

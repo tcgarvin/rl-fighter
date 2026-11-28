@@ -42,7 +42,7 @@ pilots see, from one fixed rule (the rules are listed below). The **unseen** sid
 the scripted commander's orders, hidden from its own pilots, so it flies free, on its own
 judgment. In every match all six ships are one hull, or ship type: fighter, strafer or
 gunship. Fighters and strafers have guns fixed to the nose, so they must point at a target
-to shoot. The gunship is slower, with turrets that aim on their own. Each hull's 3 v 3
+to shoot. The gunship is slower, with turrets the pilot swings to aim, so it need not point its nose. Each hull's 3 v 3
 line-up (roster) is repeated 8 times in the rotation, and each is played with the ordered
 side on either team. There are **1,152 matches a row**, on the same starting setups as the
 order-cost night (the 2026-11-17 seeds), so every row pairs match by match with `none`
@@ -170,6 +170,8 @@ share of a defender's damage that lands on its ward's threat set. That set is ap
 as an enemy within its gun range plus 40 m of the ward, or one that hit the ward in the
 last 5 s.
 
+<div data-figure="diagram" data-name="gun-arc" data-caption="Enemy in arc in the table below is measured this way, as on the order-cost night."></div>
+
 | Side | Lost | Advance (m/s) | Under an order | Enemy in arc | Dealt | Taken | Other |
 |---|---|---|---|---|---|---|---|
 | `none`, free | 0.72 | +1.2 | | 0.079 | 112 | 112 | |
@@ -183,8 +185,6 @@ last 5 s.
 Over time (2-s bins starting at t; "toward" is speed toward the other fleet, negative
 when falling back; "lost" is ships lost by the end of the bin):
 
-<!-- figure-idea: the first 30 seconds of a gunship 3 v 3 and a fighter 3 v 3, both under defend_ring, seen from above: the defenders backing off, the free side walking in, and who is left at 30 s. Helps because the hull split (the same passive order wins with gunships and loses with fighters) is the entry's most useful finding and easiest to see in motion. -->
-
 | t (s) | 2 | 4 | 6 | 8 | 12 | 16 | 20 | 28 |
 |---|---|---|---|---|---|---|---|---|
 | `none`: either side toward (m/s) | +18 | −22 | −22 | −3 | +7 | −1 | 0 | +9 |
@@ -196,6 +196,8 @@ when falling back; "lost" is ships lost by the end of the bin):
 | `defend_ring`: ordered toward | +22 | −24 | −21 | −16 | −11 | −6 | −6 | −9 |
 | `defend_ring`: unseen toward | +19 | −20 | −17 | 0 | +11 | +16 | +18 | +20 |
 | `defend_ring`: ordered / unseen lost | | | | | | 0.01 / 0 | 0.04 / 0 | 0.42 / 0.04 |
+
+<div data-figure="diagram" data-src="figures/defend-ring.svg" data-caption="A sketch, with numbers from this entry's match records for the fighter and gunship fights under defend_ring. The 0.42 ships lost in the table above averages all three hulls. Strafers lost the most."></div>
 
 What this says:
 

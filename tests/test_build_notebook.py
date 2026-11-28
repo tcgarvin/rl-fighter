@@ -204,11 +204,40 @@ def test_a_diagram_block_naming_a_missing_or_malformed_file_raises(
         place_diagrams(block.format("bad"), Path("results.md"), tmp_path)
 
 
+def test_a_diagram_block_with_data_src_draws_the_entrys_own_figure(
+    tmp_path: Path,
+) -> None:
+    figures = tmp_path / "lab" / "runs" / "x" / "figures"
+    figures.mkdir(parents=True)
+    (figures / "launches.svg").write_text(
+        '<svg class="diagram" viewBox="0 0 360 120"><title>t</title></svg>\n'
+    )
+    source = figures.parent / "results.md"
+    block = '<div data-figure="diagram" data-src="{}" data-caption="Launches"></div>'
+    body = place_diagrams(block.format("figures/launches.svg"), source, tmp_path)
+    assert '<figure class="figure nb-diagram" data-diagram="launches">' in body
+    assert '<svg class="diagram" viewBox="0 0 360 120">' in body
+    with pytest.raises(NotebookError, match="figures/<name>.svg"):
+        place_diagrams(block.format("../y/figures/launches.svg"), source, tmp_path)
+    with pytest.raises(NotebookError, match="has no file"):
+        place_diagrams(block.format("figures/gone.svg"), source, tmp_path)
+
+
 def test_every_diagram_in_the_repo_is_an_svg_diagram() -> None:
     for path in sorted((REPO_ROOT / DIAGRAMS_DIR).glob("*.svg")):
         body = place_diagrams(
             f'<div data-figure="diagram" data-name="{path.stem}"></div>',
             path,
+            REPO_ROOT,
+        )
+        assert "<svg" in body and "<title" in body and "<desc" in body, path
+
+
+def test_every_entry_figure_in_the_repo_is_an_svg_diagram() -> None:
+    for path in sorted((REPO_ROOT / "lab" / "runs").glob("*/figures/*.svg")):
+        body = place_diagrams(
+            f'<div data-figure="diagram" data-src="figures/{path.name}"></div>',
+            path.parent.parent / "results.md",
             REPO_ROOT,
         )
         assert "<svg" in body and "<title" in body and "<desc" in body, path

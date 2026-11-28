@@ -191,7 +191,7 @@ matplotlib is not installed in the venv, so no PNGs: the per-update curves (roll
 - **There is no second pass, but a brawl.** After the merge both ships slow to 15–30 m/s and fight a close turning fight at 10–70 m. The script keeps trying to extend (short bursts to 60–70 m/s). The learned pilot stays on it at low speed with its nose usually 5–15° off, while the script's is often 20–90° off. That is why the eval counts one "pass" per match: the ships never leave gun range again.
 - **No edge behaviour seen.** Every traced fight stayed near the centre; outside-arena share is 0 in the eval too.<!-- /hand:looked-like -->
 
-<!-- figure-idea: overhead tracks of one champion-vs-script duel: the learned pilot's steady approach with its nose on the enemy against the script's swinging nose, then the close turning brawl after the merge. It would show why the eval counts one pass per duel. -->
+<div data-figure="diagram" data-src="figures/champion-duel.svg" data-caption="A sketch drawn from the trace notes above, not a recorded duel. The champion wins in one approach and one brawl, so the eval counts one pass."></div>
 
 ## What we learned
 

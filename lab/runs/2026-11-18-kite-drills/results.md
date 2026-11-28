@@ -61,14 +61,14 @@ run's arms were compared, was not measured; the time before the next run only co
 game's rules) and were measured under 9. Version 9 added a new mission and left the old
 missions playing bit-identically, so this does not affect the results.
 
-<!-- figure-idea: a kite drill from above: the learner's squad in the middle, two enemy groups on opposite sides, one enemy named as the target, and that target backing away while firing, against a standard drill whose target is busy with a freighter. Helps because "kite drill" is the night's one new idea. -->
+<div data-figure="diagram" data-src="figures/kite-drill.svg" data-caption="A sketch of the two layouts. Both arms made half of their attack drills kite drills."></div>
 
 ## The cost, against a free pilot
 
 The test is the one from the order-cost night: 3 v 3 games (three ships a side) in which
 all six ships are one hull, or ship type: fighter, strafer or gunship. Fighters and
 strafers have guns fixed to the nose, so they must point at a target to shoot. The
-gunship is slower, with turrets that aim on their own. The checkpoint's side is ordered
+gunship is slower, with turrets the pilot swings to aim, so it need not point its nose. The checkpoint's side is ordered
 by `nearest` (each ship onto its nearest enemy, chosen again every 2 s) or by `scripted`
 (the sim's hand-written commander), or it gets no orders (`none`). The other side is a
 free pilot, flying on its own judgment: the scripted commander runs underneath it, as it
@@ -160,6 +160,8 @@ centroid), and "to target" is speed toward the ship's own target. Damage is per 
 | kite_pay025 2200 | 0.46 | 0.082 | +7.5 | +8.3 | 64 | 80 | 14 | 0.98 |
 | kite_pay025 2211 | 0.38 | 0.071 | +6.8 | +7.3 | 56 | 74 | 12 | 0.98 |
 
+<div data-figure="diagram" data-name="gun-arc" data-caption="Target in arc in the table above means this. Kite keeps its target in arc 0.25 of the time, against the parent's 0.11."></div>
+
 - **`kite` still charges, and now wins the duel.** It closes on its target at +16 to
   +17 m/s, the same as the parent. What changed is that it keeps the target in its arc
   more than twice as often (0.25 against 0.11) and deals 146 to 153 to it, against 88.
@@ -225,6 +227,8 @@ squad went to the named side. attack_flip and defend_flip are the swap test: the
 start with the other side named, and the squad chose the named side both times.
 defend_more_on_named: in a defend drill, where two friendly ships (wards) are under attack
 and one is named, the named ward's attackers took more damage than the other ward's.
+
+<div data-figure="diagram" data-name="flip-test" data-caption="attack_flip and defend_flip in the table below count pairs like these. Every kite and kite_pay025 checkpoint flipped at least 0.80 of attack pairs, against a mark of 0.70."></div>
 
 | Bar | Pass mark | 1052 | kite 2200 | kite 2205 | kite_pay025 2200 | kite_pay025 2211 |
 |---|---|---|---|---|---|---|

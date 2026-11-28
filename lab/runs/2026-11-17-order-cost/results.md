@@ -126,7 +126,7 @@ of the enemy and the enemy is inside the gun's range. For the gunship, whose tur
 only has to be inside 230 m. "Retreating" is moving away from the enemy fleet faster than
 5 m/s. "Behind its beam" means from the rear half of the ship, more than 90° off its nose:
 
-<!-- figure-idea: shared: gun arc and beam. Top view of a fighter with its narrow 10° nose arc out to gun range, a gunship with its all-round 230 m circle, and the line across each ship's beam separating front from rear. Makes "in arc" and "behind its beam" readable at a glance in this table and later order entries. -->
+<div data-figure="diagram" data-name="gun-arc" data-caption="The table below measures in arc and behind its beam this way, for every ship over the first 30 seconds of the 3 v 3s."></div>
 
 | | `nearest` ordered | `nearest` unseen | `scripted` ordered | `scripted` unseen | `none`, either side |
 |---|---|---|---|---|---|

@@ -25,7 +25,7 @@ RL Fighter is a space-combat game where every small ship is flown by a neural ne
 the **pilot**, that learned to fly by trial and error. The project's website plays
 matches forever on its front page, the **live page**. The small piloted ships are the
 **fighter** and **strafer**, with guns fixed to the nose, and the slower **gunship**,
-whose turrets aim on their own. Besides team deathmatch (small ships only, 1 to 4 a
+whose turrets the pilot swings to aim without pointing the ship. Besides team deathmatch (small ships only, 1 to 4 a
 side, until one side is destroyed) there are two missions. In a **carrier battle** each
 side has a carrier that launches its small ships, and a side wins by destroying the
 enemy carrier. In a **convoy escort** one side's escorts guard freighters flying to a
@@ -69,7 +69,7 @@ Damage taken, the cost of firing, and the win or loss at the end still count. A 
 anchor", a training term that penalises the pilot for moving its choices far from
 another network's, kept it close to `reward_300` on moments with no order.
 
-<!-- figure-idea: shared: a training night. One parent pilot, three arms trained side by side, a saved copy every 50 updates, a quick screen of a few copies, then the gate on fresh matches deciding what goes live. Helps here because the entry moves from arms to screen to gates. -->
+<div data-figure="diagram" data-name="training-night-gates" data-caption="Here one parent, reward_300, was copied into three arms, f99, f995 and hide. The screen picked copies for the gates, and f995_701 passed gate F and replaced reward_300 on the live page."></div>
 
 ## How the night was judged
 
@@ -168,6 +168,8 @@ one number.
 | hide_644 | 0.382 / 0.344 | 0.375 / 0.345 | 0.538 / 0.367 |
 | reward_300 (B3) | 0.39 / 0.40 | 0.37 / 0.34 | 0.51 / 0.39 |
 | f995_701 | 0.310 / 0.325 | 0.290 / 0.323 | 0.475 / 0.507 |
+
+<div data-figure="diagram" data-name="followed-hidden" data-caption="The shown and hidden columns in the table above come from this paired test, under the random commander."></div>
 
 So 644 updates of order-only pay moved go-to by 0.17 and the others by 0.03-0.04, while the
 win rate vs R fell to 0.109 and the fire rate (the share of moments a pilot pulls a

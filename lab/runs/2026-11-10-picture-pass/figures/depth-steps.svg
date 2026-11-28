@@ -1,0 +1,84 @@
+<svg class="diagram" viewBox="0 0 360 740" role="img" aria-labelledby="depth-steps-title depth-steps-desc">
+  <title id="depth-steps-title">Why the big ships striped on phones</title>
+  <desc id="depth-steps-desc">To put the nearer surface on top, the picture keeps how far each point is from the camera, rounded to one of a fixed number of steps. The first box is titled The steps spread out with distance. Two horizontal rulers run from camera on the left to the ships on the right. Distance from camera is not to scale. Before: near limit 1 m. The ticks spread farther apart with distance, with steps about 1 m apart at the ships. After: near limit 0.3 of the way, about 1.2 km. A dashed stretch says nothing drawn here. Dense ticks begin at that near limit and continue to the ships, under a millimetre apart at the ships. The second box is titled A carrier's plates, side view. Before, phone and After show the same hull layers at the same vertical scale, 60 drawing units per metre, from 0.5 to 2.0 m above the hull middle. The trim is from 1.57 to 1.77 m, the azure paint is from 1.05 to 1.43 m, and the dark layer has its top at 0.9 m. Each view marks the 0.15 m gap between the dark layer and the paint. Before, phone has steps about 0.9 m apart. A shaded step contains both the dark layer's top and the paint's underside. Dark layer and paint in one step: either can win, so the hull stripes. After has steps under a millimetre apart. Every plate is in its own step. The fine steps are drawn far wider than they really are. Depth here is up and down, as seen by a camera above the ships. On a phone held upright the camera sits about 2.5 times as far from the fight as on a laptop, about 3.9 km, to fit the arena on the narrow screen. With the near limit at 1 m that put the steps about a metre apart at the ships, wider than the gap between plates. On a laptop, nearer, the steps were finer. The fix moved the near limit out to 0.3 of the camera's distance: steps about a thousand times finer. This is a schematic of the mechanism. Only the plates are drawn to scale.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">Why the big ships striped on phones</text>
+  <text class="dg-small" x="20" y="41">To put the nearer surface on top, the picture keeps</text>
+  <text class="dg-small" x="20" y="54">how far each point is from the camera, rounded to</text>
+  <text class="dg-small" x="20" y="67">one of a fixed number of steps.</text>
+
+  <rect class="box" x="8" y="80" width="344" height="228" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="100">The steps spread out with distance</text>
+  <text class="dg-small" x="20" y="116">Distance from camera, not to scale</text>
+  <text class="dg-label dg-label--strong" x="20" y="137">Before: near limit 1 m</text>
+  <text class="dg-small" x="24" y="155">camera</text>
+  <text class="dg-small" x="332" y="155" text-anchor="end">the ships</text>
+  <path class="dg-line" d="M30,169 H330 M34,163 V175 M36,163 V175 M39,163 V175 M43,163 V175 M49,163 V175 M57,163 V175 M69,163 V175 M86,163 V175 M109,163 V175 M141,163 V175 M185,163 V175 M245,163 V175 M327,163 V175" />
+  <circle class="dg-fill-fg" cx="30" cy="169" r="2.5" />
+  <path class="dg-fill-fg" d="M328,166 H336 V172 H328 Z" />
+  <text class="dg-small" x="332" y="190" text-anchor="end">steps about 1 m apart at the ships</text>
+
+  <text class="dg-label dg-label--strong" x="20" y="214">After: near limit 0.3 of the way</text>
+  <text class="dg-small" x="20" y="227">(about 1.2 km)</text>
+  <text class="dg-small" x="24" y="246">camera</text>
+  <text class="dg-small" x="332" y="246" text-anchor="end">the ships</text>
+  <path class="dg-line dg-dash" d="M30,260 H120" />
+  <path class="dg-line" d="M120,260 H330 M120,254 V266 M122,254 V266 M124,254 V266 M126,254 V266 M128,254 V266 M130,254 V266 M132,254 V266 M134,254 V266 M136,254 V266 M138,254 V266 M140,254 V266 M142,254 V266 M144,254 V266 M146,254 V266 M148,254 V266 M150,254 V266 M152,254 V266 M154,254 V266 M156,254 V266 M158,254 V266 M160,254 V266 M162,254 V266 M164,254 V266 M166,254 V266 M168,254 V266 M170,254 V266 M172,254 V266 M174,254 V266 M176,254 V266 M178,254 V266 M180,254 V266 M182,254 V266 M184,254 V266 M186,254 V266 M188,254 V266 M190,254 V266 M192,254 V266 M194,254 V266 M196,254 V266 M198,254 V266 M200,254 V266 M202,254 V266 M204,254 V266 M206,254 V266 M208,254 V266 M210,254 V266 M212,254 V266 M214,254 V266 M216,254 V266 M218,254 V266 M220,254 V266 M222,254 V266 M224,254 V266 M226,254 V266 M228,254 V266 M230,254 V266 M232,254 V266 M234,254 V266 M236,254 V266 M238,254 V266 M240,254 V266 M242,254 V266 M244,254 V266 M246,254 V266 M248,254 V266 M250,254 V266 M252,254 V266 M254,254 V266 M256,254 V266 M258,254 V266 M260,254 V266 M262,254 V266 M264,254 V266 M266,254 V266 M268,254 V266 M270,254 V266 M272,254 V266 M274,254 V266 M276,254 V266 M278,254 V266 M280,254 V266 M282,254 V266 M284,254 V266 M286,254 V266 M288,254 V266 M290,254 V266 M292,254 V266 M294,254 V266 M296,254 V266 M298,254 V266 M300,254 V266 M302,254 V266 M304,254 V266 M306,254 V266 M308,254 V266 M310,254 V266 M312,254 V266 M314,254 V266 M316,254 V266 M318,254 V266 M320,254 V266 M322,254 V266 M324,254 V266 M326,254 V266 M328,254 V266 M330,254 V266" />
+  <circle class="dg-fill-fg" cx="30" cy="260" r="2.5" />
+  <path class="dg-fill-fg" d="M328,257 H336 V263 H328 Z" />
+  <text class="dg-small" x="24" y="282">nothing drawn</text>
+  <text class="dg-small" x="24" y="295">here</text>
+  <text class="dg-small" x="332" y="282" text-anchor="end">under a millimetre apart</text>
+  <text class="dg-small" x="332" y="295" text-anchor="end">at the ships</text>
+
+  <rect class="box" x="8" y="320" width="344" height="268" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="340">A carrier's plates, side view</text>
+  <text class="dg-label dg-label--strong" x="20" y="361">Before, phone</text>
+  <text class="dg-label dg-label--strong" x="202" y="361">After</text>
+  <text class="dg-small" x="20" y="378">Steps about 0.9 m apart</text>
+  <text class="dg-small" x="202" y="378">Under a millimetre apart</text>
+
+  <rect class="dg-band" x="22" y="423" width="70" height="54" />
+  <rect class="box" x="32" y="459" width="56" height="24" rx="3" />
+  <rect class="dg-chip" x="33" y="460" width="54" height="22" rx="3" />
+  <rect class="dg-a" x="32" y="427.2" width="56" height="22.8" rx="3" />
+  <rect class="dg-fill-fg" x="32" y="406.8" width="56" height="12" rx="3" />
+  <path class="dg-line dg-dash" d="M22,423 H92 M22,477 H92" />
+  <path class="dg-line" d="M94,450 H102 M98,450 V459 M94,459 H102" />
+  <text class="dg-small" x="108" y="416">trim</text>
+  <text class="dg-small" x="108" y="440">paint</text>
+  <text class="dg-small" x="108" y="460">0.15 m</text>
+  <text class="dg-small" x="108" y="480">dark layer</text>
+
+  <rect class="box" x="212" y="459" width="56" height="24" rx="3" />
+  <rect class="dg-chip" x="213" y="460" width="54" height="22" rx="3" />
+  <rect class="dg-a" x="212" y="427.2" width="56" height="22.8" rx="3" />
+  <rect class="dg-fill-fg" x="212" y="406.8" width="56" height="12" rx="3" />
+  <path class="dg-grid" d="M202,393 H272 M202,396 H272 M202,399 H272 M202,402 H272 M202,405 H272 M202,408 H272 M202,411 H272 M202,414 H272 M202,417 H272 M202,420 H272 M202,423 H272 M202,426 H272 M202,429 H272 M202,432 H272 M202,435 H272 M202,438 H272 M202,441 H272 M202,444 H272 M202,447 H272 M202,450 H272 M202,453 H272 M202,456 H272 M202,459 H272 M202,462 H272 M202,465 H272 M202,468 H272 M202,471 H272 M202,474 H272 M202,477 H272 M202,480 H272 M202,483 H272" />
+  <path class="dg-line" d="M274,450 H282 M278,450 V459 M274,459 H282" />
+  <text class="dg-small" x="288" y="416">trim</text>
+  <text class="dg-small" x="288" y="440">paint</text>
+  <text class="dg-small" x="288" y="460">0.15 m</text>
+  <text class="dg-small" x="288" y="480">dark layer</text>
+
+  <text class="dg-small" x="20" y="501">dark layer and paint in</text>
+  <text class="dg-small" x="20" y="514">one step: either can win,</text>
+  <text class="dg-small" x="20" y="527">so the hull stripes</text>
+  <text class="dg-small" x="202" y="501">every plate in its own step</text>
+  <text class="dg-small" x="202" y="514">drawn far wider than</text>
+  <text class="dg-small" x="202" y="527">they really are</text>
+  <text class="dg-small" x="20" y="547">Heights 0.5 to 2.0 m above hull middle.</text>
+  <text class="dg-small" x="20" y="562">Depth here is up and down, as seen by a camera</text>
+  <text class="dg-small" x="20" y="575">above the ships.</text>
+
+  <rect class="box" x="8" y="600" width="344" height="132" rx="3" />
+  <text class="dg-small" x="20" y="616">On a phone held upright the camera sits about 2.5</text>
+  <text class="dg-small" x="20" y="629">times as far from the fight as on a laptop, about</text>
+  <text class="dg-small" x="20" y="642">3.9 km, to fit the arena on the narrow screen.</text>
+  <text class="dg-small" x="20" y="655">With the near limit at 1 m that put the steps</text>
+  <text class="dg-small" x="20" y="668">about a metre apart at the ships, wider than the</text>
+  <text class="dg-small" x="20" y="681">gap between plates. On a laptop, nearer, the</text>
+  <text class="dg-small" x="20" y="694">steps were finer. The fix moved the near limit</text>
+  <text class="dg-small" x="20" y="707">out to 0.3 of the camera's distance: steps about</text>
+  <text class="dg-small" x="20" y="720">a thousand times finer.</text>
+</svg>

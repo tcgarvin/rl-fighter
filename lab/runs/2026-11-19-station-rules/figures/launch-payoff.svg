@@ -1,0 +1,38 @@
+<svg class="diagram" viewBox="0 0 360 392" role="img" aria-labelledby="launch-payoff-title launch-payoff-desc">
+  <title id="launch-payoff-title">When the station launches its reserve</title>
+  <desc id="launch-payoff-desc">Four horizontal bars, one for each hand rule that chooses when, or whether, the station's defender launches its four reserve ships, with no orders, ordered from earliest to never. Each bar is the share of 1,024 matches the station's side won, with a margin of error, on a scale from 0 to 1 with a dashed mark at 0.5 on each bar. At once, as the script does, into the first three attackers, at 2 to 4 s: 0.564, plus or minus 0.030. On the main wave, once 4 attackers are within 320 m: 0.704, plus or minus 0.028. At 60% hull, once the station's hull falls below 60%: 0.749, plus or minus 0.027. Never, the two picket ships and the turrets fight alone: 0.075, plus or minus 0.016. Of these four, waiting for 60% hull won the most, and never launching is by far the worst. Notes under the axis: capped lines are the margin of error, dashed marks are half the matches won.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">When the station launches its reserve</text>
+  <text class="dg-small" x="20" y="41">Four hand rules choose when, or whether, the station</text>
+  <text class="dg-small" x="20" y="54">launches its four reserve ships. No orders, 1,024</text>
+  <text class="dg-small" x="20" y="67">matches each. Waiting for 60% hull won the most.</text>
+
+  <text class="dg-label dg-label--strong" x="20.0" y="92.0">At once, as the script does</text>
+  <text class="dg-small" x="20.0" y="106.0">into the first three attackers, at 2 to 4 s</text>
+  <rect class="box dg-curve-soft" x="20.0" y="114.0" width="158.0" height="12" rx="3" />
+  <path class="dg-curve dg-curve-soft" d="M169.5,120.0 H186.6 M169.5,117.0 V123.0 M186.6,117.0 V123.0" />
+  <text class="dg-num" x="192.6" y="124.0">0.564</text>
+  <text class="dg-label dg-label--strong" x="20.0" y="150.0">On the main wave</text>
+  <text class="dg-small" x="20.0" y="164.0">once 4 attackers are within 320 m</text>
+  <rect class="box dg-curve-soft" x="20.0" y="172.0" width="197.1" height="12" rx="3" />
+  <path class="dg-curve dg-curve-soft" d="M209.3,178.0 H225.0 M209.3,175.0 V181.0 M225.0,175.0 V181.0" />
+  <text class="dg-num" x="231.0" y="182.0">0.704</text>
+  <text class="dg-label dg-label--strong" x="20.0" y="208.0">At 60% hull</text>
+  <text class="dg-small" x="20.0" y="222.0">once the station's hull falls below 60%</text>
+  <rect class="box dg-curve-soft" x="20.0" y="230.0" width="209.7" height="12" rx="3" />
+  <path class="dg-curve dg-curve-soft" d="M222.3,236.0 H237.2 M222.3,233.0 V239.0 M237.2,233.0 V239.0" />
+  <text class="dg-num" x="243.2" y="240.0">0.749</text>
+  <text class="dg-label dg-label--strong" x="20.0" y="266.0">Never</text>
+  <text class="dg-small" x="20.0" y="280.0">the two picket ships and the turrets fight alone</text>
+  <rect class="box dg-curve-soft" x="20.0" y="288.0" width="21.1" height="12" rx="3" />
+  <path class="dg-curve dg-curve-soft" d="M36.5,294.0 H45.6 M36.5,291.0 V297.0 M45.6,291.0 V297.0" />
+  <text class="dg-num" x="51.6" y="298.0">0.075</text>
+  <path class="dg-line" d="M20.0,312.0 H300.0 M20.0,312.0 V317.0 M160.0,312.0 V317.0 M300.0,312.0 V317.0" />
+  <path class="dg-line dg-dash" d="M160.0,111.0 V129.0 M160.0,169.0 V187.0 M160.0,227.0 V245.0 M160.0,285.0 V303.0" />
+  <text class="dg-small" x="20.0" y="330.0" text-anchor="middle">0</text>
+  <text class="dg-small" x="160.0" y="330.0" text-anchor="middle">0.5</text>
+  <text class="dg-small" x="300.0" y="330.0" text-anchor="middle">1</text>
+  <text class="dg-small" x="160.0" y="346.0" text-anchor="middle">share of matches the station's side won</text>
+  <text class="dg-small" x="20" y="368.0">Capped lines: the margin of error.</text>
+  <text class="dg-small" x="20" y="381.0">Dashed marks: half the matches won.</text>
+</svg>

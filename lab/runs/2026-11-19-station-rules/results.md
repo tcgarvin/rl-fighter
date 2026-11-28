@@ -47,7 +47,7 @@ drawn at random for each ship in each match, as on the live page. Capital ships 
 flown by the sim's scripts. The roster is the default "strike of 8". The station has 2
 picket ships already out guarding it and 4 in reserve inside: fighters, strafers and one
 gunship (fighters and strafers aim their guns by pointing the ship; the slower gunship
-has turrets that aim themselves). The attacker's carrier brings 3 strike craft that jump
+has turrets that swing to aim). The attacker's carrier brings 3 strike craft that jump
 in, appearing at speed early in the match (the jump-in trio: fighter, bomber, fighter),
 and 5 docked, 3 of them bombers (slow strike craft with a torpedo fixed to the nose).
 
@@ -211,7 +211,7 @@ What this says:
    defending gunship survives 0.75 of matches under `hold_late` against 0.32. Most of
    those wins are assaults repelled (0.67 against 0.43), not the clock (0.08).
 
-<!-- figure-idea: the defender's launch timing as a timeline with its payoff: never launch (0.075), launch at once into the jump-in trio (0.56), on the main wave (0.70), at 60% hull (0.75); makes the "late is best, never is worst" shape visible at a glance. -->
+<div data-figure="diagram" data-src="figures/launch-payoff.svg" data-caption="The four defender launch rules on the carrier reading, the same 1,024 matches each. The bars are the defender's share of wins, 1 minus the attacker win in the table. Each later launch rule wins more, up to waiting for 60% hull. Never launching loses almost every match."></div>
 
 ## What we learned
 

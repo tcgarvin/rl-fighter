@@ -61,15 +61,17 @@ Drills at the final checkpoint (the saved network at the end of training), 128 a
 The parents flew the same drills. A calm drill is a damaged craft alone, ordered home
 from 150 to 350 m out. In a drill under fire, one or two script-flown craft start behind
 it with orders to attack it. The home base is a carrier under way, a station, or the
-citadel (a much bigger station). Each number is a share of drills, except the last two
+citadel (a much bigger station).
+
+<div data-figure="diagram" data-src="figures/dock-drills.svg" data-caption="How the two drills are laid out, roughly to scale. This is a sketch, not a recorded match. The table plays each 128 times."></div>
+
+Each number is a share of drills, except the last two
 rows, which are the share of recalls that ended in a dock in real matches under the
 scripted commander: carrier battles (each side has a carrier, and a side wins by
 destroying the other's) and station assaults (one side defends a station, the other
 attacks it with a carrier and bombers).
 
 <div data-figure="diagram" data-name="dock-loop" data-caption="A dock drill starts with a craft already ordered home, and practises the trip and the landing. The match rows below count the whole loop under the scripted commander."></div>
-
-<!-- figure-idea: the two dock drills side by side: a damaged craft 150 to 350 m from its carrier, station or citadel, alone (calm) or with one or two script craft starting 90 to 200 m behind it (under fire), and the 10 m, 15 m/s capture rule at the bay. -->
 
 | | `followers_school_600` | `dock600` 2624 | `followers_v8_352` | `dock352` 2676 |
 |---|---|---|---|---|

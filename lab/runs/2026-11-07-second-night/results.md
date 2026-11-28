@@ -35,6 +35,8 @@ Attack and defend use a swap test: each drill is flown twice from the same start
 enemy to attack (or friend to defend) on opposite sides, and we count how often the pilot
 changes target when the order changes. The order gate is a set of pass marks on these.
 
+<div data-figure="diagram" data-name="flip-test" data-caption="The swap test behind the attack and defend columns below. fighters_959 flipped half its attack pairs, up from about a third for fighters_506."></div>
+
 A pilot's name is its training line followed by the training update (one round of
 training: play a batch of matches, then adjust the network once) it was saved at.
 
@@ -53,6 +55,8 @@ Three training lines ran from 01:17 to 07:30, about 450 updates each.
 
 Both continuing lines also gained the first night's two new pilots as enemies to train
 against.
+
+<div data-figure="diagram" data-name="training-night-gates" data-caption="This night ran in this shape. Two lines resumed and fighters_pay1 started again from f995_701. The morning ran drills and the round robin, and the ten highest rated went live."></div>
 
 ## The ten
 
@@ -150,7 +154,7 @@ went is in [the families plan](../2026-11-01-pilot-families/plan.md).
 
 ## What's next
 
-<!-- figure-idea: shared: the trade between fighting and following as a scatter, each pilot placed by combat rating and by drill following, with arrows from parent to child; it would show at a glance that no pilot yet sits in the "fights and follows" corner, and could be redrawn for later nights -->
+<div data-figure="diagram" data-src="figures/fight-follow.svg" data-caption="This night's field from the member records. The fighters' line moved up as it trained with more drills, and the followers' line moved right as it gained combat. Nobody reached the top right."></div>
 
 Still the same goal: a top-tier fighter that also follows orders. Drills help, and order
 pay helps a little, but each costs some combat. The plan's next step for `fighters` is

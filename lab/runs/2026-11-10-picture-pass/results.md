@@ -111,11 +111,12 @@ a fixed number of steps between the nearest and farthest distance it allows. Fro
 it could only tell depths apart to about a metre, and a hull is built of plates stacked
 closer than that.
 
-<!-- figure-idea: a side view of a big ship's stacked hull plates with the depth steps drawn as horizontal lines: coarse steps a metre apart from the far phone camera, where paint and the dark layer under it fall in the same step and stripe, and fine steps once depth is measured only across the ships. Helps a reader see why the bands appeared only on phones and why narrowing the range fixed them. -->
- So a darker layer of the hull, built just under the painted plates, showed through in
+So a darker layer of the hull, built just under the painted plates, showed through in
 stripes. The camera now
-measures depth only across the stretch where the ships are, which makes it about a
-thousand times finer. The bands are gone in our phone-size test.
+starts measuring depth about a third of the way out to the ships, not 1 m in front of itself,
+which makes its steps at the ships about a thousand times finer. The bands are gone in our phone-size test.
+
+<div data-figure="diagram" data-src="figures/depth-steps.svg" data-caption="A sketch of the fault and the fix. Only the plates are to scale. In the code, the fix moved the camera's near limit, the nearest distance it draws, from 1 m to 0.3 of its distance from the battle."></div>
 
 ## What we don't know yet
 

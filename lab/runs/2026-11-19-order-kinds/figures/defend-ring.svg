@@ -1,0 +1,136 @@
+<svg class="diagram" viewBox="0 0 360 768" role="img" aria-labelledby="defend-ring-title defend-ring-desc">
+  <title id="defend-ring-title">Defending each other: fighters and gunships</title>
+  <desc id="defend-ring-desc">Defending each other: fighters and gunships. Three ships a side, all one hull, the first 30 s. Azure: each ship ordered to defend the next ship in its side. Ember: free, flying on its own judgment. A sketch. The numbers are measured. The key shows three azure fighter darts, each in a dashed ward ring, joined in a cycle by curved dashed azure arrows and labelled each defends the next. Every ship is also a ward. The Fighters panel has two frames labelled start and 30 s. At the start, three azure fighters on the left face three ember fighters on the right across a gap. At 30 s, all three azure fighters remain in the sketch, farther left, with a leftward arrow labelled falling back. Three ember fighters are farther left within the same-sized frame and closer to the azure trio, with a leftward arrow labelled walking in. Each motion label sits beside its own arrow. A narrow dashed gun arc extends from an ember fighter's nose to an azure fighter. Defenders fall back and rarely have an enemy in their guns. The free side walks in and picks them off. Ships lost by 30 s, a match: defenders 0.19, free side 0.02. Defenders win 0.03 of matches. The Gunships panel repeats the start and 30 s frames with three gunships on each side. Each gunship has two small turret chips. At the start, azure gunships on the left face ember gunships on the right across a gap. At 30 s, both trios are farther left within the same-sized frame. The azure gunships hold back with a short leftward arrow while the ember gunships approach, closer to the azure trio, with a leftward arrow. A faint wide dashed circle surrounds the azure group, labelled turrets reach nearly all round. Gunships are slow. The pilot swings their turrets to aim, so they need not point their nose. Holding back while the enemy comes to them suits them. Ships lost by 30 s: none on either side, in all 384 matches. Defenders win 0.83 of matches. The same order loses fighter fights and wins gunship fights. 384 matches of each hull, the same pilot on both sides. The ship positions and motion are illustrative. The measured numbers come from the order kinds entry, its tables and its defend ring match records.</desc>
+  <defs>
+    <g id="defend-ring-fighter"><path d="M-6,-4 L6,0 L-6,4 L-3,0 Z" /></g>
+  </defs>
+  <text class="dg-label dg-label--strong" x="20" y="22">Defending each other</text>
+  <text class="dg-small" x="20" y="40">Three ships a side, all one hull, the first 30 s.</text>
+  <text class="dg-small" x="20" y="53">Azure: each ship ordered to defend the next ship in</text>
+  <text class="dg-small" x="20" y="66">its side. Ember: free, flying on its own judgment.</text>
+  <text class="dg-small" x="20" y="84">A sketch. The numbers are measured.</text>
+  <g aria-hidden="true">
+    <circle class="dg-stroke-a dg-dash" cx="38" cy="119" r="9" />
+    <use href="#defend-ring-fighter" class="dg-a" transform="translate(38 119) rotate(0)" />
+    <circle class="dg-stroke-a dg-dash" cx="106" cy="119" r="9" />
+    <use href="#defend-ring-fighter" class="dg-a" transform="translate(106 119) rotate(0)" />
+    <circle class="dg-stroke-a dg-dash" cx="72" cy="154" r="9" />
+    <use href="#defend-ring-fighter" class="dg-a" transform="translate(72 154) rotate(0)" />
+    <path class="dg-stroke-a dg-dash" d="M 48 112 Q 72 98 96 112 M 105 130 Q 103 148 84 153 M 60 153 Q 37 151 36 131" />
+    <path class="dg-stroke-a" d="M 90 107 L 96 112 L 90 113 M 88 148 L 84 153 L 90 155 M 32 136 L 36 131 L 40 136" />
+  </g>
+  <text class="dg-small" x="146" y="136">each defends the next</text>
+  <rect class="box" x="8" y="174" width="344" height="242" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="192">Fighters</text>
+  <rect class="box" x="20" y="204" width="154" height="112" rx="3" />
+  <rect class="box" x="186" y="204" width="154" height="112" rx="3" />
+  <text class="dg-small" x="30" y="220">start</text>
+  <text class="dg-small" x="196" y="220">30 s</text>
+  <g aria-hidden="true">
+    <use href="#defend-ring-fighter" class="dg-a" transform="translate(78 255) rotate(0)" />
+    <use href="#defend-ring-fighter" class="dg-b" transform="translate(150 255) rotate(180)" />
+    <use href="#defend-ring-fighter" class="dg-a" transform="translate(78 275) rotate(0)" />
+    <use href="#defend-ring-fighter" class="dg-b" transform="translate(150 275) rotate(180)" />
+    <use href="#defend-ring-fighter" class="dg-a" transform="translate(78 295) rotate(0)" />
+    <use href="#defend-ring-fighter" class="dg-b" transform="translate(150 295) rotate(180)" />
+    <path class="dg-stroke-b dg-dash" d="M 246 255 L 204 248 Q 202 255 204 262 Z" />
+    <use href="#defend-ring-fighter" class="dg-a" transform="translate(210 255) rotate(0)" />
+    <use href="#defend-ring-fighter" class="dg-b" transform="translate(252 255) rotate(180)" />
+    <use href="#defend-ring-fighter" class="dg-a" transform="translate(210 275) rotate(0)" />
+    <use href="#defend-ring-fighter" class="dg-b" transform="translate(252 275) rotate(180)" />
+    <use href="#defend-ring-fighter" class="dg-a" transform="translate(210 295) rotate(0)" />
+    <use href="#defend-ring-fighter" class="dg-b" transform="translate(252 295) rotate(180)" />
+    <path class="dg-stroke-a" d="M 234 241 H 202 M 207 237 L 202 241 L 207 245" />
+    <path class="dg-stroke-b" d="M 328 285 H 270 M 275 281 L 270 285 L 275 289" />
+  </g>
+  <text class="dg-small" x="202" y="232">falling back</text>
+  <text class="dg-small" x="299" y="276" text-anchor="middle">walking in</text>
+  <text class="dg-small" x="20" y="334">Defenders fall back and rarely have an enemy in</text>
+  <text class="dg-small" x="20" y="347">their guns. The free side walks in and picks</text>
+  <text class="dg-small" x="20" y="360">them off.</text>
+  <text class="dg-small" x="20" y="378">Ships lost by 30 s, a match: defenders 0.19,</text>
+  <text class="dg-small" x="20" y="391">free side 0.02</text>
+  <text class="dg-label dg-label--strong" x="20" y="407">Defenders win 0.03 of matches.</text>
+  <rect class="box" x="8" y="428" width="344" height="280" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="446">Gunships</text>
+  <rect class="box" x="20" y="458" width="154" height="134" rx="3" />
+  <rect class="box" x="186" y="458" width="154" height="134" rx="3" />
+  <text class="dg-small" x="30" y="474">start</text>
+  <text class="dg-small" x="196" y="474">30 s</text>
+  <g aria-hidden="true">
+    <g transform="translate(78 504) rotate(0)">
+      <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" />
+      <circle class="dg-chip" cx="-3" cy="-3" r="1.6" />
+      <circle class="dg-chip" cx="-3" cy="3" r="1.6" />
+    </g>
+    <g transform="translate(150 504) rotate(180)">
+      <path class="dg-b" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" />
+      <circle class="dg-chip" cx="-3" cy="-3" r="1.6" />
+      <circle class="dg-chip" cx="-3" cy="3" r="1.6" />
+    </g>
+    <g transform="translate(78 524) rotate(0)">
+      <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" />
+      <circle class="dg-chip" cx="-3" cy="-3" r="1.6" />
+      <circle class="dg-chip" cx="-3" cy="3" r="1.6" />
+    </g>
+    <g transform="translate(150 524) rotate(180)">
+      <path class="dg-b" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" />
+      <circle class="dg-chip" cx="-3" cy="-3" r="1.6" />
+      <circle class="dg-chip" cx="-3" cy="3" r="1.6" />
+    </g>
+    <g transform="translate(78 544) rotate(0)">
+      <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" />
+      <circle class="dg-chip" cx="-3" cy="-3" r="1.6" />
+      <circle class="dg-chip" cx="-3" cy="3" r="1.6" />
+    </g>
+    <g transform="translate(150 544) rotate(180)">
+      <path class="dg-b" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" />
+      <circle class="dg-chip" cx="-3" cy="-3" r="1.6" />
+      <circle class="dg-chip" cx="-3" cy="3" r="1.6" />
+    </g>
+    <circle class="dg-stroke-a dg-dash dg-faint" cx="219" cy="524" r="28" />
+    <g transform="translate(210 504) rotate(0)">
+      <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" />
+      <circle class="dg-chip" cx="-3" cy="-3" r="1.6" />
+      <circle class="dg-chip" cx="-3" cy="3" r="1.6" />
+    </g>
+    <g transform="translate(260 504) rotate(180)">
+      <path class="dg-b" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" />
+      <circle class="dg-chip" cx="-3" cy="-3" r="1.6" />
+      <circle class="dg-chip" cx="-3" cy="3" r="1.6" />
+    </g>
+    <g transform="translate(210 524) rotate(0)">
+      <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" />
+      <circle class="dg-chip" cx="-3" cy="-3" r="1.6" />
+      <circle class="dg-chip" cx="-3" cy="3" r="1.6" />
+    </g>
+    <g transform="translate(260 524) rotate(180)">
+      <path class="dg-b" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" />
+      <circle class="dg-chip" cx="-3" cy="-3" r="1.6" />
+      <circle class="dg-chip" cx="-3" cy="3" r="1.6" />
+    </g>
+    <g transform="translate(210 544) rotate(0)">
+      <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" />
+      <circle class="dg-chip" cx="-3" cy="-3" r="1.6" />
+      <circle class="dg-chip" cx="-3" cy="3" r="1.6" />
+    </g>
+    <g transform="translate(260 544) rotate(180)">
+      <path class="dg-b" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" />
+      <circle class="dg-chip" cx="-3" cy="-3" r="1.6" />
+      <circle class="dg-chip" cx="-3" cy="3" r="1.6" />
+    </g>
+    <path class="dg-stroke-a" d="M 230 487 H 208 M 212 484 L 208 487 L 212 490" />
+    <path class="dg-stroke-b" d="M 312 524 H 276 M 281 520 L 276 524 L 281 528" />
+  </g>
+  <text class="dg-small" x="198" y="574">turrets reach nearly all round</text>
+  <text class="dg-small" x="20" y="609">Gunships are slow. The pilot swings their turrets</text>
+  <text class="dg-small" x="20" y="622">to aim, so they need not point their nose.</text>
+  <text class="dg-small" x="20" y="635">Holding back while the enemy comes to them</text>
+  <text class="dg-small" x="20" y="648">suits them.</text>
+  <text class="dg-small" x="20" y="666">Ships lost by 30 s: none on either side,</text>
+  <text class="dg-small" x="20" y="679">in all 384 matches</text>
+  <text class="dg-label dg-label--strong" x="20" y="695">Defenders win 0.83 of matches.</text>
+  <text class="dg-small" x="20" y="728">The same order loses fighter fights and wins gunship</text>
+  <text class="dg-small" x="20" y="741">fights. 384 matches of each hull, the same pilot</text>
+  <text class="dg-small" x="20" y="754">on both sides.</text>
+</svg>

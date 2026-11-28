@@ -1,0 +1,65 @@
+<svg class="diagram" viewBox="0 0 360 668" role="img" aria-labelledby="champion-duel-title champion-duel-desc">
+  <title id="champion-duel-title">One approach, then a brawl</title>
+  <desc id="champion-duel-desc">The learned pilot in azure fights the script in ember under rules version 2. This is a sketch drawn from the entry's trace notes for six duels, not a recording. Fighter darts are seen from above. The approach, 450 m down to about 100 m, shows two tracks closing head on along nearly the same horizontal line. The straight azure track heads right. The gently weaving ember track has every dart pointing roughly left toward azure, with its noses swung alternately above and below the closing line. Five darts along each track show successive headings. The learned pilot keeps its nose within 1 to 2° of the enemy at about 50 m/s. The script's nose swings 10 to 27° off, at up to 60 to 70 m/s. The learned pilot is already 10 to 20 hp up before the ships meet. After the merge, a close turning fight shows intertwined azure and ember loops inside a dashed circle labelled 10 to 70 m apart. Azure noses stay near the ember ships while ember noses often point away. A short straight ember track leaves the tangle and curls back. The script keeps trying to extend, with short bursts to 60 to 70 m/s. Both slow to 15 to 30 m/s. The azure nose is usually 5 to 15° off and the ember nose often 20 to 90° off. The note under the drawing says gun range is 220 m, far wider than this whole picture. They never leave it after the merge. Why the eval counts one pass: a pass starts when the ships come into gun range. After the merge they never leave it again, so the whole fight is one pass. The learned pilot wins in a median 12 s. Script against script, a duel lasts 44 s. No arena edge is involved.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">One approach, then a brawl</text>
+  <text class="dg-small" x="20" y="41">The learned pilot (azure) against the script (ember).</text>
+  <text class="dg-small" x="20" y="54">A sketch drawn from traced duels, not a recording.</text>
+
+  <rect class="box" x="8" y="68" width="344" height="172" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="88">The approach, 450 m down to about 100 m</text>
+  <text class="dg-small" x="20" y="110">nose within 1 to 2° of the enemy,</text>
+  <text class="dg-small" x="20" y="123">about 50 m/s</text>
+  <g aria-hidden="true">
+    <path class="dg-stroke-a" d="M34,146 H183" />
+    <path class="dg-stroke-b" d="M326,148 C310,154 304,142 292,144 S274,154 264,150 S247,142 236,144 S218,152 208,147" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(40 146)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(74 146)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(108 146) rotate(1)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(142 146) rotate(1)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(176 146) rotate(2)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(320 148) rotate(160)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(292 144) rotate(203)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(264 150) rotate(165)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(236 144) rotate(197)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(208 147) rotate(170)" />
+  </g>
+  <text class="dg-small" x="172" y="174">nose swings 10 to 27° off,</text>
+  <text class="dg-small" x="172" y="187">up to 60 to 70 m/s</text>
+  <text class="dg-small" x="20" y="211">The learned pilot is already 10 to 20 hp up</text>
+  <text class="dg-small" x="20" y="224">before the ships meet.</text>
+
+  <rect class="box" x="8" y="252" width="344" height="270" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="270">After the merge: a close turning fight</text>
+  <text class="dg-small" x="126" y="293" text-anchor="middle">10 to 70 m apart</text>
+  <g aria-hidden="true">
+    <circle class="dg-loop" cx="126" cy="369" r="64" />
+    <path class="dg-stroke-a" d="M88,359 C94,325 139,314 166,335 C186,353 165,383 137,383 C100,383 94,411 118,418 C140,426 150,398 160,379 C170,358 136,339 114,355 C91,371 77,390 91,406" />
+    <path class="dg-stroke-b" d="M127,347 C105,329 83,351 94,376 C107,402 143,410 163,381 C177,362 156,350 136,366 C115,382 128,411 151,406 C176,401 174,366 165,354" />
+    <path class="dg-stroke-b" d="M165,354 H246 C271,354 275,384 247,389 C225,393 207,376 177,379" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(90 358) rotate(10)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(142 409) rotate(-65)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(166 335) rotate(154)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(128 359) rotate(130)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(163 381) rotate(70)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(127 347) rotate(-65)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(230 354)" />
+  </g>
+  <text class="dg-small" x="208" y="318">the script keeps</text>
+  <text class="dg-small" x="208" y="331">trying to extend</text>
+  <text class="dg-small" x="208" y="413">short bursts to</text>
+  <text class="dg-small" x="208" y="426">60 to 70 m/s</text>
+  <text class="dg-small" x="20" y="450">Gun range is 220 m, far wider than this whole</text>
+  <text class="dg-small" x="20" y="463">picture. They never leave it after the merge.</text>
+  <text class="dg-small" x="20" y="485">both slow to 15 to 30 m/s</text>
+  <text class="dg-small" x="20" y="498">azure nose usually 5 to 15° off</text>
+  <text class="dg-small" x="20" y="511">ember nose often 20 to 90° off</text>
+
+  <rect class="box" x="8" y="534" width="344" height="126" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="554">Why the eval counts one pass</text>
+  <text class="dg-small" x="20" y="572">A pass starts when the ships come into gun range.</text>
+  <text class="dg-small" x="20" y="585">After the merge they never leave it again, so the</text>
+  <text class="dg-small" x="20" y="598">whole fight is one pass.</text>
+  <text class="dg-label" x="20" y="621">The learned pilot wins in a median 12 s.</text>
+  <text class="dg-small" x="20" y="643">Script against script, a duel lasts 44 s.</text>
+</svg>

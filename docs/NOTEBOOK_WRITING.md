@@ -48,7 +48,11 @@ may land on any entry first, so every entry stands on its own.
   reader can skip them, or move them under `## Details` near the end.
 - **Figures.** Shared explainer diagrams live in `web/notebook/diagrams/<name>.svg`
   and go in with `<div data-figure="diagram" data-name="<name>" data-caption="..."></div>`
-  (optional `data-title`). Check the ones there before drawing a new one. Films go in
+  (optional `data-title`). Check the ones there before drawing a new one. A figure that
+  belongs to one entry lives beside it in `lab/runs/<id>/figures/<name>.svg` and goes in
+  with `data-src="figures/<name>.svg"` in place of `data-name`. A chart of measured
+  numbers is computed by `figures/make_<name>.py` from the entry's data, never drawn by
+  hand, and a sketch of motion is captioned as a sketch, not a recorded match. Films go in
   with `<div data-figure="compare" ...>` (see `CLAUDE.md`). Where a picture would help
   but none exists, leave `<!-- figure-idea: ... -->` (dropped on render; start it with
   `shared:` if many entries could use it).
@@ -84,7 +88,8 @@ until 2026-11-02 and ten after, WAR began 2026-11-09).
   current pilots and commanders.
 - **Strike craft**: the small piloted ships. The **fighter** and **strafer** have guns
   fixed to the nose, so they must point at a target to shoot. The **gunship** is slower,
-  with turrets that aim on their own. The **bomber** (v9 on) is slow, with a torpedo
+  with turrets the pilot swings to aim, so it need not point its nose (nothing aims
+  itself: the pilot turns each turret). The **bomber** (v9 on) is slow, with a torpedo
   fixed to its nose for hitting big ships.
 - **Capital ships**, flown by scripts: **carrier** (launches strike craft and takes them
   back), **freighter** (the convoy's cargo ship), **station** (a static base),

@@ -1,0 +1,119 @@
+<svg class="diagram" viewBox="0 0 360 458" role="img" aria-labelledby="hold-odds-title hold-odds-desc">
+  <title id="hold-odds-title">Why holding is hard to stumble on</title>
+  <desc id="hold-odds-desc">Computed, with the same launch chance at every choice. A strip of 30 cells for each case, one cell a second, one decision a second. At each decision the commander makes 3 launch choices, one for each kind of ship in the station's reserve of 4: launch one, or don't. A cell is solid while the chance that the whole reserve is still docked is at least 50%, faint from 1% to 50%, and outlined below 1%. Each choice launches 30% of the time, so nothing launches in a decision 34% of the time. The reserve is still all docked after 1 s: 34%, 5 s: 1 in 210, 10 s: 1 in 44,400, 30 s: 1 in 87 trillion. Each choice launches 10% of the time, so nothing launches in a decision 73% of the time. The reserve is still all docked after 1 s: 73%, 5 s: 21%, 10 s: 4%, 30 s: 1 in 13,100. What the hand rule does: don't launch at every choice until the hull is below 60%, about 30 s here, about 90 choices in a row, drawn as a strip of solid cells. A box at the bottom: or one choice, hold until the hull is below 60%. With two equally likely options, a choice made once holds half the time. These commanders had no such choice.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">Why holding is hard to stumble on</text>
+  <text class="dg-small" x="20" y="41">Every second the commander chooses, for each of the</text>
+  <text class="dg-small" x="20" y="54">3 kinds of ship in reserve, launch one or don't.</text>
+  <text class="dg-small" x="20" y="67">Computed, with the same launch chance at every choice.</text>
+  <text class="dg-small" x="20" y="80">Each cell is one second, shaded by the chance the whole</text>
+  <text class="dg-small" x="20" y="93">reserve is still docked: solid at least 50%, faint 1% to</text>
+  <text class="dg-small" x="20" y="106">50%, outlined below 1%.</text>
+
+  <text class="dg-label dg-label--strong" x="20" y="136.0">Each choice launches 30% of the time</text>
+  <text class="dg-small" x="20" y="150.0">nothing launches in a decision 34% of the time</text>
+  <rect class="dg-fill-fg dg-faint" x="31.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg dg-faint" x="41.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg dg-faint" x="51.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg dg-faint" x="61.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="71.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="81.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="91.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="101.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="111.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="121.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="131.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="141.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="151.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="161.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="171.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="181.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="191.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="201.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="211.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="221.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="231.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="241.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="251.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="261.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="271.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="281.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="291.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="301.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="311.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="321.0" y="158.0" width="8.0" height="14" rx="1.5" />
+  <text class="dg-small" x="20" y="188.0">Still all docked: 34% after 1 s, 1 in 210 after 5 s,</text>
+  <text class="dg-small" x="20" y="201.0">1 in 44,400 after 10 s, 1 in 87 trillion after 30 s</text>
+  <text class="dg-label dg-label--strong" x="20" y="222.0">Each choice launches 10% of the time</text>
+  <text class="dg-small" x="20" y="236.0">nothing launches in a decision 73% of the time</text>
+  <rect class="dg-fill-fg" x="31.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="41.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg dg-faint" x="51.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg dg-faint" x="61.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg dg-faint" x="71.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg dg-faint" x="81.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg dg-faint" x="91.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg dg-faint" x="101.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg dg-faint" x="111.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg dg-faint" x="121.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg dg-faint" x="131.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg dg-faint" x="141.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg dg-faint" x="151.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg dg-faint" x="161.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="171.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="181.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="191.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="201.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="211.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="221.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="231.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="241.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="251.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="261.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="271.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="281.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="291.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="301.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="311.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="321.0" y="244.0" width="8.0" height="14" rx="1.5" />
+  <text class="dg-small" x="20" y="274.0">Still all docked: 73% after 1 s, 21% after 5 s,</text>
+  <text class="dg-small" x="20" y="287.0">4% after 10 s, 1 in 13,100 after 30 s</text>
+  <text class="dg-label dg-label--strong" x="20" y="308.0">What the hand rule does</text>
+  <text class="dg-small" x="20" y="322.0">"don't launch" at every choice until the hull is below</text>
+  <text class="dg-small" x="20" y="335.0">60%, about 30 s here: about 90 choices in a row</text>
+  <rect class="dg-fill-fg" x="31.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="41.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="51.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="61.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="71.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="81.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="91.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="101.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="111.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="121.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="131.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="141.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="151.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="161.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="171.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="181.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="191.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="201.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="211.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="221.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="231.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="241.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="251.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="261.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="271.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="281.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="291.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="301.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="311.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="dg-fill-fg" x="321.0" y="343.0" width="8.0" height="14" rx="1.5" />
+  <rect class="box" x="8" y="377.0" width="344" height="73" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="395.0">Or one choice: hold until the hull is below 60%?</text>
+  <text class="dg-small" x="20" y="411.0">With two equally likely options, a choice made</text>
+  <text class="dg-small" x="20" y="424.0">once holds half the time. These commanders had</text>
+  <text class="dg-small" x="20" y="437.0">no such choice.</text>
+</svg>

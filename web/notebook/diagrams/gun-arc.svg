@@ -1,0 +1,69 @@
+<svg class="diagram" viewBox="0 0 360 760" role="img" aria-labelledby="gun-arc-title gun-arc-desc">
+  <title id="gun-arc-title">In arc, and behind the beam</title>
+  <desc id="gun-arc-desc">What the order tables mean by a ship having an enemy in arc, and by a hit from behind its beam. Ranges are to scale at 0.55 drawing units per metre. Ships are not. Fighter and strafer: guns fixed to the nose. An azure fighter points right into a narrow wedge reaching 220 m, labelled fighter 220 m. The wedge extends 10° either side of the nose. The angle label sits above the apex, with two azure angle arcs marking 10° above and below a dashed nose line along the centre. A dashed inner arc is labelled strafer 180 m. One ember enemy inside the wedge is labelled in arc. Another within range but outside the wedge is labelled not in arc. In arc: the nose points within 10° of the enemy and the enemy is inside the gun's range. Gunship: turrets the pilot swings to aim. An azure gunship with three turret dots sits at the centre of a lightly azure shaded dashed circle labelled 230 m all round. Two ember enemies inside the circle, one ahead and one behind the gunship, are each labelled in arc. The pilot swings its three turrets, and between them they reach nearly all round. In arc: the enemy is inside 230 m, at any bearing. Behind its beam. A larger azure fighter points right. A vertical line through its middle is labelled beam. The rear half to the left is shaded and labelled behind its beam. The right half is labelled in front. Two ember shooters aim toward the fighter. A leader from the label a hit from behind its beam reaches the rear shooter. A square angle mark labelled 90° lies between the nose direction and the beam. Behind its beam: the shooter is more than 90° off the ship's nose, in the rear half.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="20">In arc, and behind the beam</text>
+  <text class="dg-small" x="20" y="37">What the order tables mean by a ship having an enemy</text>
+  <text class="dg-small" x="20" y="50">in arc, and by a hit from behind its beam.</text>
+  <text class="dg-small" x="20" y="63">Ranges are to scale. Ships are not.</text>
+
+  <rect class="box" x="8" y="76" width="344" height="146" rx="3"/>
+  <text class="dg-label dg-label--strong" x="20" y="94">Fighter and strafer: guns fixed to the nose</text>
+  <text class="dg-small" x="32" y="123">10° either side of the nose</text>
+  <g aria-hidden="true">
+    <path class="dg-band-a" d="M60 154 L179.162 132.989 A121 121 0 0 1 179.162 175.011 Z"/>
+    <path class="dg-stroke-a dg-dash" d="M60 154 L179.162 132.989 A121 121 0 0 1 179.162 175.011 Z"/>
+    <path class="dg-stroke-a dg-dash" d="M157.496 136.809 A99 99 0 0 1 157.496 171.191"/>
+    <path class="dg-line dg-dash" d="M60 154 H131"/>
+    <path class="dg-stroke-a" d="M107.271 145.665 A48 48 0 0 1 108 154 A48 48 0 0 1 107.271 162.335"/>
+    <path class="dg-line" d="M97 128 L104 140"/>
+    <path class="dg-a" transform="translate(54 154)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z"/>
+    <path class="dg-b" transform="translate(143 154) rotate(180)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z"/>
+    <path class="dg-b" transform="translate(170 113) rotate(156)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z"/>
+    <path class="dg-line" d="M186 154 H190 M157.496 171.191 V183 H190 M143 161 V173 H114"/>
+  </g>
+  <text class="dg-small" x="187" y="116">not in arc</text>
+  <text class="dg-small" x="198" y="157">fighter 220 m</text>
+  <text class="dg-small" x="198" y="186">strafer 180 m</text>
+  <text class="dg-small" x="88" y="187">in arc</text>
+  <text class="dg-small" x="20" y="201">In arc: the nose points within 10° of the enemy</text>
+  <text class="dg-small" x="20" y="214">and the enemy is inside the gun's range.</text>
+
+  <rect class="box" x="8" y="234" width="344" height="327" rx="3"/>
+  <text class="dg-label dg-label--strong" x="20" y="251">Gunship: turrets the pilot swings to aim</text>
+  <g aria-hidden="true">
+    <circle class="dg-band-a" cx="180" cy="384.5" r="126.5"/>
+    <circle class="dg-stroke-a dg-dash" cx="180" cy="384.5" r="126.5"/>
+    <path class="dg-a" transform="translate(180 384.5)" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z"/>
+    <circle class="dg-chip" cx="176" cy="381.5" r="1.6"/>
+    <circle class="dg-chip" cx="176" cy="387.5" r="1.6"/>
+    <circle class="dg-chip" cx="182" cy="384.5" r="1.6"/>
+    <path class="dg-b" transform="translate(102 384.5)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z"/>
+    <path class="dg-b" transform="translate(258 384.5) rotate(180)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z"/>
+  </g>
+  <text class="dg-small" x="180" y="284" text-anchor="middle">230 m all round</text>
+  <text class="dg-small" x="102" y="406" text-anchor="middle">in arc</text>
+  <text class="dg-small" x="258" y="406" text-anchor="middle">in arc</text>
+  <text class="dg-small" x="20" y="525">The pilot swings its three turrets, and between</text>
+  <text class="dg-small" x="20" y="538">them they reach nearly all round. In arc: the enemy</text>
+  <text class="dg-small" x="20" y="551">is inside 230 m, at any bearing.</text>
+
+  <rect class="box" x="8" y="573" width="344" height="179" rx="3"/>
+  <text class="dg-label dg-label--strong" x="20" y="591">Behind its beam</text>
+  <g aria-hidden="true">
+    <path class="dg-band" d="M180 601 A60 60 0 0 0 180 721 Z"/>
+    <path class="dg-line" d="M180 601 V721 M201 661 H243 M210 661 V631 H180"/>
+    <path class="dg-a" transform="translate(180 661) scale(2.5)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z"/>
+    <path class="dg-b" transform="translate(139 661)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z"/>
+    <path class="dg-b" transform="translate(270 661) rotate(180)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z"/>
+    <path class="dg-line" d="M135 664 L122 676 H112"/>
+  </g>
+  <text class="dg-small" x="186" y="612">beam</text>
+  <text class="dg-small" x="42" y="621">behind its beam</text>
+  <text class="dg-small" x="264" y="621">in front</text>
+  <text class="dg-small" x="218" y="648">90°</text>
+  <text class="dg-small" x="20" y="683">a hit from behind</text>
+  <text class="dg-small" x="20" y="696">its beam</text>
+  <text class="dg-small" x="20" y="730">Behind its beam: the shooter is more than 90° off</text>
+  <text class="dg-small" x="20" y="743">the ship's nose, in the rear half.</text>
+</svg>

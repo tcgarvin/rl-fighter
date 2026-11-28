@@ -1,0 +1,102 @@
+<svg class="diagram" viewBox="0 0 360 681" role="img" aria-labelledby="followed-hidden-title followed-hidden-desc">
+  <title id="followed-hidden-title">Shown and hidden: how following is measured</title>
+  <desc id="followed-hidden-desc">Shown and hidden. The same start is flown twice by the same pilot. The commander gives the same order both times, and it is scored the same way both times. These are illustrative flight paths, not a recorded match. In the box Pass 1: order shown, an azure dart starts at lower left, an azure go-to circle with a centre dot is at upper right, and two ember enemy darts are at lower right. A thin solid straight azure line labelled order joins the starting ship to the circle. A bold solid azure curve labelled its path arcs above the order line into the circle. A small input strip near the ship ends with three azure cells labelled its order, appended after the empty cells for other inputs. The pilot sees the order and flies to the circle. A down arrow says The same start again: same ships, same places, same opponents, same order. In the box Pass 2: order hidden, the ship, circle and two enemies repeat in exactly the same starting positions. The thin straight line labelled order and the circle are now dashed, meaning the order still stands and is still scored. The order cells at the end of the input strip are empty and labelled blanked by the sim. The first pass's curved flight path is drawn faintly and labelled pass 1's path. The hidden pass's bold dashed azure curve, labelled its path, heads toward the enemies instead. A light band highlights the gap between the two flight paths. A thin leader connects the band to the label what seeing the order changed, placed outside it on the right. The pilot gets no order inputs, as if it had none. The order still stands, and is scored as before. Here the ship goes for the enemy instead. Hidden shows what it does by chance or habit. The measure box says Seeing the order adds = shown minus hidden, compared start by start, on many starts. For example: the share of go-to orders reached in time, or of an attacker's damage that lands on its target. Near zero: the pilot does about the same with or without the order. It is not reading it. Once the pilot flies differently the two matches part ways, so only the start is the same.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="22">Shown and hidden</text>
+  <text class="dg-small" x="20" y="39">The same start flown twice by the same pilot. The</text>
+  <text class="dg-small" x="20" y="52">commander gives the same order both times, and it</text>
+  <text class="dg-small" x="20" y="65">is scored the same way both times.</text>
+
+  <rect class="box" x="8" y="78" width="344" height="156" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="96">Pass 1: order shown</text>
+  <g transform="translate(0 104)">
+    <g aria-hidden="true">
+    <path class="dg-stroke-a" d="M70,54 L255,24" />
+    <path class="dg-curve-a" d="M70,54 C115,27 177,-7 270,22 M264,18 L270,22 L264,26" />
+    <circle class="dg-stroke-a" cx="270" cy="22" r="15" />
+    <circle class="dg-a" cx="270" cy="22" r="2" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(62 56)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(272 64) rotate(180)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(304 80) rotate(180)" />
+    <g class="box">
+      <rect x="32" y="78" width="9" height="11" rx="1" />
+      <rect x="44" y="78" width="9" height="11" rx="1" />
+      <rect x="56" y="78" width="9" height="11" rx="1" />
+      <rect x="68" y="78" width="9" height="11" rx="1" />
+      <rect x="80" y="78" width="9" height="11" rx="1" />
+      <rect x="92" y="78" width="9" height="11" rx="1" />
+      <rect x="104" y="78" width="9" height="11" rx="1" />
+    </g>
+    <g class="dg-a">
+      <rect x="116" y="78" width="9" height="11" rx="1" />
+      <rect x="128" y="78" width="9" height="11" rx="1" />
+      <rect x="140" y="78" width="9" height="11" rx="1" />
+    </g>
+    <path class="dg-stroke-a" d="M116,92 V96 H149 V92" />
+    </g>
+    <text class="dg-small" x="139" y="8">its path</text>
+    <text class="dg-small" x="170" y="55">order</text>
+    <text class="dg-small" x="132.5" y="107" text-anchor="middle">its order</text>
+  </g>
+  <text class="dg-small" x="20" y="225">The pilot sees the order and flies to the circle.</text>
+
+  <path class="dg-line" d="M36,234 V277" aria-hidden="true" />
+  <path class="dg-arrow" d="M32,277 L36,284 L40,277 Z" aria-hidden="true" />
+  <text class="dg-small" x="52" y="250">The same start again: same ships,</text>
+  <text class="dg-small" x="52" y="263">same places, same opponents,</text>
+  <text class="dg-small" x="52" y="276">same order</text>
+
+  <rect class="box" x="8" y="284" width="344" height="199" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="302">Pass 2: order hidden</text>
+  <g transform="translate(0 310)">
+    <g aria-hidden="true">
+    <path class="dg-band" d="M70,54 C115,27 177,-7 270,22 L258,68 C190,79 115,81 70,54 Z" />
+    <path class="dg-stroke-a dg-dash" d="M70,54 L255,24" />
+    <path class="dg-curve-a dg-faint" d="M70,54 C115,27 177,-7 270,22 M264,18 L270,22 L264,26" />
+    <circle class="dg-stroke-a dg-dash" cx="270" cy="22" r="15" />
+    <circle class="dg-a" cx="270" cy="22" r="2" />
+    <path class="dg-curve-a dg-dash" d="M70,54 C115,81 190,79 258,68" />
+    <path class="dg-stroke-a" d="M252,65 L258,68 L253,73" />
+    <path class="dg-fan" d="M285,48 L240,45" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(62 56)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(272 64) rotate(180)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(304 80) rotate(180)" />
+    <g class="box">
+      <rect x="32" y="78" width="9" height="11" rx="1" />
+      <rect x="44" y="78" width="9" height="11" rx="1" />
+      <rect x="56" y="78" width="9" height="11" rx="1" />
+      <rect x="68" y="78" width="9" height="11" rx="1" />
+      <rect x="80" y="78" width="9" height="11" rx="1" />
+      <rect x="92" y="78" width="9" height="11" rx="1" />
+      <rect x="104" y="78" width="9" height="11" rx="1" />
+      <rect x="116" y="78" width="9" height="11" rx="1" />
+      <rect x="128" y="78" width="9" height="11" rx="1" />
+      <rect x="140" y="78" width="9" height="11" rx="1" />
+    </g>
+    <path class="dg-line" d="M116,92 V96 H149 V92" />
+    </g>
+    <text class="dg-small" x="120" y="8">pass 1's path</text>
+    <text class="dg-small" x="170" y="55">order</text>
+    <text class="dg-small" x="197" y="93">its path</text>
+    <text class="dg-small" x="290" y="25">what seeing</text>
+    <text class="dg-small" x="290" y="38">the order</text>
+    <text class="dg-small" x="290" y="51">changed</text>
+    <text class="dg-small" x="132.5" y="107" text-anchor="middle">blanked by the sim</text>
+  </g>
+  <text class="dg-small" x="20" y="435">The pilot gets no order inputs, as if it had none.</text>
+  <text class="dg-small" x="20" y="448">The order still stands, and is scored as before.</text>
+  <text class="dg-small" x="20" y="461">Here the ship goes for the enemy instead.</text>
+  <text class="dg-small" x="20" y="474">Hidden shows what it does by chance or habit.</text>
+
+  <rect class="box" x="8" y="495" width="344" height="178" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="513">The measure</text>
+  <text class="dg-label dg-label--strong" x="20" y="531">Seeing the order adds = shown minus hidden</text>
+  <text class="dg-small" x="20" y="549">compared start by start, on many starts</text>
+  <text class="dg-small" x="20" y="568">For example: the share of go-to orders reached in</text>
+  <text class="dg-small" x="20" y="581">time, or of an attacker's damage that lands on</text>
+  <text class="dg-small" x="20" y="594">its target</text>
+  <text class="dg-small" x="20" y="613">Near zero: the pilot does about the same with or</text>
+  <text class="dg-small" x="20" y="626">without the order. It is not reading it.</text>
+  <text class="dg-small" x="20" y="645">Once the pilot flies differently the two matches</text>
+  <text class="dg-small" x="20" y="658">part ways, so only the start is the same.</text>
+</svg>

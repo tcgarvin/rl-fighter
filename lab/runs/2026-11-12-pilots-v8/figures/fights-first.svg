@@ -1,0 +1,61 @@
+<svg class="diagram" viewBox="0 0 360 594" role="img" aria-labelledby="fights-first-title fights-first-desc">
+  <title id="fights-first-title">Fights first, arrives late</title>
+  <desc id="fights-first-desc">Fights first, arrives late. One fighter alone is ordered to a circle 300 m away. A straight flight at top speed, 60 m/s, takes 5 s. At an allowance of 2 the deadline is 2 × 5 s + 3 s = 13 s. This is a sketch, with example times, based on the deadline rule rather than a recorded match. A boxed map from above shows one azure fighter at the lower left and a dashed azure go-to circle with a centre dot at the right, labelled circle. A solid thin azure arrow leads straight from the fighter to the circle, labelled the script: straight there. A clock beside the start reads 0 s. A clock at the end of the solid path sits inside the left side of the circle. A short connector links it to the label the script: about 7 s, inside in time. A dashed azure curve takes the other route up to an ember fighter well above the straight route, labelled harmless parked enemy. This route is labelled many trained pilots: the enemy first. A small cross on the enemy is labelled destroyed. A dashed straight arrow then runs down to the circle. A clock on this route just past the enemy, far from the circle, has the label 13 s: deadline passes immediately beside it. A separate clock at the end of the dashed run sits inside the top of the circle. A short connector links it to the label the trained pilot: later, in but late. The next box is headed What each path pays, under the new rule. Its first row reads Straight there: in time, +1. Its second row says Fight first: the kill pays about 0.8, the miss costs 1, and the order is over at 13 s. Nothing is charged for time used before the deadline, so with time to spare a pilot can fight on the way. The closing note says that paths were traced before the change, in 256 go-to drills per pilot. A lone pilot flew to a harmless enemy, destroyed it, and only then flew straight to the point. The deadline was meant to make it go first when time is short.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">Fights first, arrives late</text>
+  <text class="dg-small" x="20" y="41">One fighter alone, ordered to a circle 300 m away.</text>
+  <text class="dg-small" x="20" y="54">A straight flight at top speed (60 m/s) takes 5 s.</text>
+  <text class="dg-small" x="20" y="67">At an allowance of 2 the deadline is</text>
+  <text class="dg-num" x="20" y="83">2 × 5 s + 3 s = 13 s.</text>
+  <text class="dg-small" x="20" y="101">A sketch, with example times.</text>
+
+  <rect class="box" x="8" y="112" width="344" height="250" rx="3" />
+  <g aria-hidden="true">
+    <path class="dg-stroke-a dg-dash" d="M50,294 C65,212 150,143 230,152" />
+    <path class="dg-stroke-a dg-dash" d="M246,162 L284,278" />
+    <path class="dg-stroke-a" d="M273,256 L278,260 L280,254" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(50 301)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(242 152) rotate(180)" />
+    <path class="dg-stroke-b" d="M235,145 L249,159 M249,145 L235,159" />
+    <path class="dg-fan" d="M167,132 L228,148" />
+    <path class="dg-stroke-a" d="M62,301 H264 M259,297 L264,301 L259,305" />
+    <circle class="dg-stroke-a dg-dash" cx="285" cy="294" r="24" />
+    <circle class="dg-a" cx="285" cy="294" r="2" />
+    <circle class="box" cx="250" cy="173" r="8" />
+    <path class="dg-line" d="M250,168 V173 L254,175" />
+    <circle class="dg-line" cx="50" cy="327" r="7" />
+    <path class="dg-line" d="M50,322 V327 L54,329" />
+    <path class="dg-fan" d="M249,316 L267,306 M264,254 L279,272" />
+    <circle class="box" cx="272" cy="301" r="7" />
+    <path class="dg-line" d="M272,296 V301 L276,303" />
+    <circle class="box" cx="284" cy="278" r="7" />
+    <path class="dg-line" d="M284,273 V278 L288,280" />
+  </g>
+  <text class="dg-small" x="20" y="135">harmless parked enemy</text>
+  <text class="dg-small" x="268" y="155">destroyed</text>
+  <text class="dg-small" x="20" y="169">many trained pilots:</text>
+  <text class="dg-small" x="20" y="182">the enemy first</text>
+  <text class="dg-num" x="265" y="178">13 s:</text>
+  <text class="dg-num" x="265" y="191">deadline passes</text>
+  <text class="dg-small" x="95" y="279">the script: straight there</text>
+  <text class="dg-small" x="313" y="298">circle</text>
+  <text class="dg-num" x="64" y="331">0 s</text>
+  <text class="dg-num" x="130" y="329">the script: about 7 s,</text>
+  <text class="dg-num" x="130" y="342">inside in time</text>
+  <text class="dg-num" x="166" y="246">the trained pilot:</text>
+  <text class="dg-num" x="166" y="259">later, in but late</text>
+
+  <rect class="box" x="8" y="374" width="344" height="136" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="393">What each path pays, under the new rule</text>
+  <text class="dg-label dg-label--strong" x="20" y="417">Straight there: in time, +1</text>
+  <path class="dg-fan" d="M20,428 H340" aria-hidden="true" />
+  <text class="dg-label" x="20" y="446">Fight first: the kill pays about 0.8, the miss</text>
+  <text class="dg-label" x="20" y="460">costs 1, and the order is over at 13 s.</text>
+  <text class="dg-small" x="20" y="485">Nothing is charged for time used before the deadline,</text>
+  <text class="dg-small" x="20" y="498">so with time to spare a pilot can fight on the way.</text>
+
+  <text class="dg-small" x="20" y="532">Traced before the change, in 256 go-to drills per pilot:</text>
+  <text class="dg-small" x="20" y="545">a lone pilot flew to a harmless enemy, destroyed it,</text>
+  <text class="dg-small" x="20" y="558">and only then flew straight to the point. The deadline</text>
+  <text class="dg-small" x="20" y="571">was meant to make it go first when time is short.</text>
+</svg>

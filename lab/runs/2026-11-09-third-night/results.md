@@ -160,6 +160,8 @@ archived. Nobody scored below the script, so nobody else goes. Archived pilots s
 the page if they score well enough, and these two do. Training goes on from `fighters_1338` and
 `fighters_pay1_849`.
 
+<div data-figure="diagram" data-name="family-tree" data-caption="The records as they stood on 28 November, so later pilots appear too and faded marks today's status. fighters_506 and fighters_959, archived this morning, sit near the top of the fighters line."></div>
+
 Nine stay active: four `fighters`, four `followers` and the script, which is never trained
 but stays on the list as the yardstick. `transit_300`, the followers' founder, scores the same as the script but stays. It is a good follower and a
 useful opponent.
@@ -182,3 +184,5 @@ The loop is commanders, then pilots, then commanders: we alternate a night of tr
 one with a night for the other, each against the latest of the other. The pilots now follow
 attack and defend orders a little better, and the commanders already gain from them. The
 next commander phase trains against these pilots.
+
+<div data-figure="diagram" data-name="training-loop" data-caption="This night was a pilot phase, the first after the first commander night. The next commander phase trains over these pilots."></div>

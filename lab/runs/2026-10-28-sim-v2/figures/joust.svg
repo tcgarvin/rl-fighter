@@ -1,0 +1,82 @@
+<svg class="diagram" viewBox="0 0 360 707" role="img" aria-labelledby="joust-title joust-desc">
+  <title id="joust-title">One endless pass, then real passes</title>
+  <desc id="joust-desc">Two fighters, both flown by the script, seen from above. Azure and ember are the two sides. A pass is one attacking run: they come into gun range, fire and go past each other. The gun reaches 220 m. A sketch, not a recorded duel, drawn from the description in the rules version 2 entry. Before: the first script. Arrows show two tracks closing from opposite sides. They bump at the merge, then hang nose to nose. Small wobbling tracks surround the two fighters, with their noses facing each other, 10 to 60 m apart. They never leave gun range again: one pass for the whole duel, 30 to 50 s of trading shots into each other's nose armour, which takes half damage. 93 % of hits on the nose. After: the script extends. Four small frames read from top to bottom. 1 close and fire: an azure dart on the left points right and an ember dart on the right points left, with short shot dashes between their noses. 2 pass: the azure dart is just right of centre and above the ember dart, which is just left of centre. Both still face their original directions. 3 fly out: the ember dart at the left and the azure dart at the right face away from each other. A dashed measure between them reads about 260 m apart, 1.2 times gun range. 4 turn and come back: curved arrows at the ends show both darts turning to face inward again. A pass starts each time they come back into range. When one turns late, the other gets flank or tail shots. A results strip compares Before and After. Passes a duel (median): 1 before, 3 after. Hull one pass takes: about all before, about a third after. The gate asked for at least 3 passes. Before, every duel was one endless pass, so it failed. Before: 3 damage a shot. After: 5, the setting chosen.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">One endless pass, then real passes</text>
+  <text class="dg-small" x="20" y="41">Two fighters, both flown by the script. A pass is one</text>
+  <text class="dg-small" x="20" y="54">attacking run: they come into gun range, fire and go</text>
+  <text class="dg-small" x="20" y="67">past each other. The gun reaches 220 m.</text>
+  <text class="dg-small" x="20" y="80">A sketch, not a recorded duel.</text>
+
+  <rect class="box" x="8" y="94" width="344" height="195" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="113">Before: the first script</text>
+  <text class="dg-small" x="180" y="130" text-anchor="middle">they bump at the merge</text>
+  <text class="dg-small" x="180" y="143" text-anchor="middle">then hang nose to nose</text>
+  <g aria-hidden="true">
+    <path class="dg-stroke-a" d="M40 163 H155 M91 159 L97 163 L91 167 M145 163 Q153 152 160 156 Q169 160 158 169 Q151 176 164 174" />
+    <path class="dg-stroke-b" d="M320 163 H205 M269 159 L263 163 L269 167 M215 163 Q207 152 200 156 Q191 160 202 169 Q209 176 196 174" />
+    <path class="dg-a" transform="translate(167 163)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-b" transform="translate(193 163) rotate(180)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-line" d="M178 150 L180 156 M182 170 L184 176 M173 190 H187 M173 186 V194 M187 186 V194" />
+  </g>
+  <text class="dg-small" x="180" y="210" text-anchor="middle">10 to 60 m</text>
+  <text class="dg-small" x="20" y="231">They never leave gun range again: one pass for the</text>
+  <text class="dg-small" x="20" y="244">whole duel, 30 to 50 s of trading shots into each</text>
+  <text class="dg-small" x="20" y="257">other's nose armour, which takes half damage.</text>
+  <text class="dg-small" x="20" y="276">93 % of hits on the nose</text>
+
+  <rect class="box" x="8" y="301" width="344" height="248" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="320">After: the script extends</text>
+
+  <rect class="box" x="16" y="330" width="328" height="38" rx="3" />
+  <text class="dg-small" x="20" y="353">1 close and fire</text>
+  <g aria-hidden="true">
+    <path class="dg-a" transform="translate(195 349)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-b" transform="translate(255 349) rotate(180)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-stroke-a" d="M207 349 H214 M220 349 H227" />
+    <path class="dg-stroke-b" d="M243 349 H236 M230 349 H223" />
+  </g>
+
+  <rect class="box" x="16" y="374" width="328" height="38" rx="3" />
+  <text class="dg-small" x="20" y="397">2 pass</text>
+  <g aria-hidden="true">
+    <path class="dg-a" transform="translate(237 388)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-b" transform="translate(213 398) rotate(180)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+  </g>
+
+  <rect class="box" x="16" y="418" width="328" height="40" rx="3" />
+  <text class="dg-small" x="20" y="438">3 fly out</text>
+  <g aria-hidden="true">
+    <path class="dg-b" transform="translate(124 430) rotate(180)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-a" transform="translate(326 430)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-line dg-dash" d="M138 430 H312" />
+    <path class="dg-line" d="M138 427 V433 M312 427 V433" />
+  </g>
+  <text class="dg-small" x="225" y="449" text-anchor="middle">about 260 m apart, 1.2 times gun range</text>
+
+  <rect class="box" x="16" y="464" width="328" height="38" rx="3" />
+  <text class="dg-small" x="20" y="488">4 turn and come back</text>
+  <g aria-hidden="true">
+    <path class="dg-stroke-b" d="M140 475 H134 C120 475 120 489 134 489 M130 486 L134 489 L130 492" />
+    <path class="dg-b" transform="translate(145 489)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-stroke-a" d="M314 475 H320 C334 475 334 489 320 489 M324 486 L320 489 L324 492" />
+    <path class="dg-a" transform="translate(309 489) rotate(180)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+  </g>
+
+  <text class="dg-small" x="20" y="523">A pass starts each time they come back into range.</text>
+  <text class="dg-small" x="20" y="536">When one turns late, the other gets flank or tail shots.</text>
+
+  <rect class="box" x="8" y="561" width="344" height="76" rx="3" />
+  <text class="dg-small" x="236" y="579" text-anchor="end">Before</text>
+  <text class="dg-small" x="340" y="579" text-anchor="end">After</text>
+  <path class="dg-line" d="M20 587 H340" aria-hidden="true" />
+  <text class="dg-small" x="20" y="605">Passes a duel (median)</text>
+  <text class="dg-num" x="236" y="605" text-anchor="end">1</text>
+  <text class="dg-num" x="340" y="605" text-anchor="end">3</text>
+  <text class="dg-small" x="20" y="626">Hull one pass takes</text>
+  <text class="dg-num" x="236" y="626" text-anchor="end">about all</text>
+  <text class="dg-num" x="340" y="626" text-anchor="end">about a third</text>
+  <text class="dg-label" x="20" y="656">The gate asked for at least 3 passes.</text>
+  <text class="dg-small" x="20" y="673">Before, every duel was one endless pass, so it failed.</text>
+  <text class="dg-small" x="20" y="693">Before: 3 damage a shot. After: 5, the setting chosen.</text>
+</svg>

@@ -1,0 +1,111 @@
+<svg class="diagram" viewBox="0 0 360 721" role="img" aria-labelledby="order-v5-title order-v5-desc">
+  <title id="order-v5-title">What an order was in rules version 5</title>
+  <desc id="order-v5-desc">What an order was in rules version 5. A commander gives each squad one of three orders. The pilot sees it, and training scores it. Three rows show the orders from above. Attack means go after one named enemy. Three azure darts form a squad, with an azure order arrow pointing to one ember dart in a target ring labelled target. Guard means stay within 90 m of a friendly ship, the ward. Three azure darts sit near an azure carrier inside a dashed azure ring. The carrier is labelled ward. Hold means fly to a point and stay inside its circle. Three azure darts have an order arrow pointing into a solid azure ring with a centre dot. A box titled What the pilot sees contains a strip representing its input numbers. The final six cells are azure, with the label its order: 18 more numbers centred in two lines directly under their bracket. Four items marked by small azure squares describe those numbers. They say whether it has an order, and which kind. They say where the target, ward or point is, and how fast it moves. They say how far outside the order's circle the ship is. They also say the target's health, how long since the order, and which mission. It still flies every control itself. It can follow or ignore. A second box is titled How training scores it. These are points the pilot gets in training for doing what the order asks, on top of its points for fighting and winning. Attack gives points for damage on the named target. Guard gives points for damage to enemies near the ward, and for time near the ward. Hold gives points for time inside the circle. Guard and hold also pay once on arriving, and a little for closing in. The pay for closing in is taken back if the ship moves away again. The next line says time inside pays only for a set stretch of each order. No pay amounts are shown.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">What an order was in rules version 5</text>
+  <text class="dg-small" x="20" y="41">A commander gives each squad one of three orders.</text>
+  <text class="dg-small" x="20" y="54">The pilot sees it, and training scores it.</text>
+
+  <g aria-hidden="true">
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(34 87)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(34 101)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(49 94)" />
+    <path class="dg-stroke-a" d="M60,94 H99 M94,90 L99,94 L94,98" />
+    <circle class="dg-stroke-a" cx="115" cy="94" r="11" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(115 94) rotate(180)" />
+  </g>
+  <text class="dg-small" x="115" y="118" text-anchor="middle">target</text>
+  <text class="dg-label dg-label--strong" x="144" y="80">Attack</text>
+  <text class="dg-small" x="144" y="97">go after one named enemy</text>
+
+  <g aria-hidden="true">
+    <circle class="dg-stroke-a dg-dash" cx="83" cy="163" r="30" />
+    <path class="dg-a" d="M-12,-7 L6,-7 L11,-3 L11,3 L6,7 L-12,7 Z" transform="translate(87 163)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(64 151)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(64 175)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(92 183)" />
+  </g>
+  <text class="dg-small" x="83" y="207" text-anchor="middle">ward</text>
+  <text class="dg-label dg-label--strong" x="144" y="143">Guard</text>
+  <text class="dg-small" x="144" y="160">stay within 90 m of a friendly ship,</text>
+  <text class="dg-small" x="144" y="173">the ward</text>
+
+  <g aria-hidden="true">
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(34 222)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(34 236)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(49 229)" />
+    <path class="dg-stroke-a" d="M60,229 H100 M95,225 L100,229 L95,233" />
+    <circle class="dg-stroke-a" cx="115" cy="229" r="13" />
+    <circle class="dg-a" cx="115" cy="229" r="2" />
+  </g>
+  <text class="dg-label dg-label--strong" x="144" y="220">Hold</text>
+  <text class="dg-small" x="144" y="237">fly to a point and stay</text>
+  <text class="dg-small" x="144" y="250">inside its circle</text>
+
+  <rect class="box" x="8" y="268" width="344" height="224" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="286">What the pilot sees</text>
+  <g class="box" aria-hidden="true">
+    <rect x="20" y="298" width="9" height="11" rx="1" />
+    <rect x="32" y="298" width="9" height="11" rx="1" />
+    <rect x="44" y="298" width="9" height="11" rx="1" />
+    <rect x="56" y="298" width="9" height="11" rx="1" />
+    <rect x="68" y="298" width="9" height="11" rx="1" />
+    <rect x="80" y="298" width="9" height="11" rx="1" />
+    <rect x="92" y="298" width="9" height="11" rx="1" />
+    <rect x="104" y="298" width="9" height="11" rx="1" />
+    <rect x="116" y="298" width="9" height="11" rx="1" />
+    <rect x="128" y="298" width="9" height="11" rx="1" />
+    <rect x="140" y="298" width="9" height="11" rx="1" />
+    <rect x="152" y="298" width="9" height="11" rx="1" />
+    <rect x="164" y="298" width="9" height="11" rx="1" />
+    <rect x="176" y="298" width="9" height="11" rx="1" />
+    <rect x="188" y="298" width="9" height="11" rx="1" />
+    <rect x="200" y="298" width="9" height="11" rx="1" />
+    <rect x="212" y="298" width="9" height="11" rx="1" />
+    <rect x="224" y="298" width="9" height="11" rx="1" />
+    <rect x="236" y="298" width="9" height="11" rx="1" />
+    <rect x="248" y="298" width="9" height="11" rx="1" />
+  </g>
+  <g class="dg-a" aria-hidden="true">
+    <rect x="260" y="298" width="9" height="11" rx="1" />
+    <rect x="272" y="298" width="9" height="11" rx="1" />
+    <rect x="284" y="298" width="9" height="11" rx="1" />
+    <rect x="296" y="298" width="9" height="11" rx="1" />
+    <rect x="308" y="298" width="9" height="11" rx="1" />
+    <rect x="320" y="298" width="9" height="11" rx="1" />
+  </g>
+  <path class="dg-stroke-a" d="M260,313 V317 H329 V313" />
+  <text class="dg-small" x="294.5" y="329" text-anchor="middle">its order:</text>
+  <text class="dg-small" x="294.5" y="342" text-anchor="middle">18 more numbers</text>
+  <g class="dg-a" aria-hidden="true">
+    <rect x="20" y="354" width="3" height="3" />
+    <rect x="20" y="373" width="3" height="3" />
+    <rect x="20" y="405" width="3" height="3" />
+    <rect x="20" y="424" width="3" height="3" />
+  </g>
+  <text class="dg-small" x="30" y="360">whether it has an order, and which kind</text>
+  <text class="dg-small" x="30" y="379">where the target, ward or point is, and how</text>
+  <text class="dg-small" x="30" y="392">fast it moves</text>
+  <text class="dg-small" x="30" y="411">how far outside the order's circle the ship is</text>
+  <text class="dg-small" x="30" y="430">the target's health, how long since the order,</text>
+  <text class="dg-small" x="30" y="443">which mission</text>
+  <text class="dg-label" x="20" y="465">It still flies every control itself.</text>
+  <text class="dg-label" x="20" y="478">It can follow or ignore.</text>
+
+  <rect class="box" x="8" y="504" width="344" height="209" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="522">How training scores it</text>
+  <text class="dg-small" x="20" y="539">Points the pilot gets in training for doing what the</text>
+  <text class="dg-small" x="20" y="552">order asks, on top of its points for fighting</text>
+  <text class="dg-small" x="20" y="565">and winning.</text>
+  <text class="dg-label dg-label--strong" x="20" y="585">Attack</text>
+  <text class="dg-small" x="76" y="585">points for damage on the named target</text>
+  <text class="dg-label dg-label--strong" x="20" y="608">Guard</text>
+  <text class="dg-small" x="76" y="608">points for damage to enemies near the ward,</text>
+  <text class="dg-small" x="76" y="621">and for time near the ward</text>
+  <text class="dg-label dg-label--strong" x="20" y="643">Hold</text>
+  <text class="dg-small" x="76" y="643">points for time inside the circle</text>
+  <text class="dg-small" x="20" y="664">Guard and hold also pay once on arriving, and a</text>
+  <text class="dg-small" x="20" y="677">little for closing in. The pay for closing in is</text>
+  <text class="dg-small" x="20" y="690">taken back if the ship moves away again.</text>
+  <text class="dg-small" x="20" y="703">Time inside pays only for a set stretch of each order.</text>
+</svg>

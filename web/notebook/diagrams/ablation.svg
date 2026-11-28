@@ -1,0 +1,94 @@
+<svg class="diagram" viewBox="0 0 360 690" role="img" aria-labelledby="ablation-title ablation-desc">
+  <title id="ablation-title">An ablation: one change out at a time</title>
+  <desc id="ablation-desc">Several things changed at once and the result got worse. Train again from the same parent pilot, leaving one change out each time. The arm that holds up points at the change it left out. The worked example is the fight ablation, 26 November. All runs began with the same parent pilot. A table has columns Run, Bombers, Station assault, Live teammates and Fleet suite. Parent, before the changes, has all three switches off and a fleet suite score of 0.88. h995, all three, last round, has all three switches on and scores 0.74. solo, no teammates, has bombers and station assault on, live teammates off, and scores 0.68. nobomb, no bombers outside the station, has bombers off, station assault and live teammates on, and scores 0.77. An on switch has a filled knob at the right. An off switch has an outlined knob at the left and a faded track. Dashed outlines mark the change left out relative to h995: live teammates for solo and bombers for nobomb. Bombers means a fifth of the small ships' places outside the station assault. Station assault means that mission is in the training mix. It always gives the attackers three bombers, even in nobomb. Live teammates means live pilots fly about a quarter of the learner's own side. solo kept the bombers and fell furthest. nobomb left them out and held up better. Most of the fall was the bombers'. Both arms kept the station assault, so this night cannot say what it cost. Fleet suite is the share won across 16 fixed fleet fights against the script, the hand-written pilot. 0.5 is even. About ± 0.05 is the margin of error. Scores and switch settings come from the fight ablation results and plan.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="20">An ablation: one change out at a time</text>
+  <text class="dg-small" x="20" y="37">Several things changed and the result got worse.</text>
+  <text class="dg-small" x="20" y="50">Train again from the same parent pilot, each time</text>
+  <text class="dg-small" x="20" y="63">leaving one change out. The arm that holds up</text>
+  <text class="dg-small" x="20" y="76">points at the change it left out.</text>
+
+  <text class="dg-label dg-label--strong" x="20" y="101">Example: the fight ablation, 26 November</text>
+  <text class="dg-small" x="20" y="118">All runs began with the same parent pilot.</text>
+
+  <text class="dg-small" x="20" y="137">Fleet suite: share of 16 fixed fleet fights won</text>
+  <text class="dg-small" x="20" y="150">against the script, the hand-written pilot.</text>
+  <text class="dg-small" x="20" y="163">0.5 is even. About ± 0.05 is the margin of error.</text>
+
+  <rect class="box" x="8" y="177" width="344" height="303" rx="3" />
+  <text class="dg-label" x="20" y="199">Run</text>
+  <text class="dg-label" x="121" y="199" text-anchor="middle">Bombers</text>
+  <text class="dg-label" x="190" y="199" text-anchor="middle">Station</text>
+  <text class="dg-label" x="190" y="212" text-anchor="middle">assault</text>
+  <text class="dg-label" x="259" y="199" text-anchor="middle">Live</text>
+  <text class="dg-label" x="259" y="212" text-anchor="middle">teammates</text>
+  <text class="dg-label" x="338" y="199" text-anchor="end">Fleet</text>
+  <text class="dg-label" x="338" y="212" text-anchor="end">suite</text>
+  <path class="dg-line" d="M20,224 H340 M20,281 H340 M20,338 H340 M20,395 H340" />
+
+  <text class="dg-label" x="20" y="250">Parent</text>
+  <text class="dg-small" x="20" y="272">before the changes</text>
+  <g aria-hidden="true">
+    <rect class="box dg-faint" x="107" y="239" width="28" height="14" rx="7" />
+    <circle class="box" cx="114" cy="246" r="4.5" />
+    <rect class="box dg-faint" x="176" y="239" width="28" height="14" rx="7" />
+    <circle class="box" cx="183" cy="246" r="4.5" />
+    <rect class="box dg-faint" x="245" y="239" width="28" height="14" rx="7" />
+    <circle class="box" cx="252" cy="246" r="4.5" />
+  </g>
+  <text class="dg-num" x="338" y="250" text-anchor="end">0.88</text>
+
+  <text class="dg-label" x="20" y="307">h995</text>
+  <text class="dg-small" x="20" y="329">all three, last round</text>
+  <g aria-hidden="true">
+    <rect class="box" x="107" y="296" width="28" height="14" rx="7" />
+    <circle class="dg-fill-fg" cx="128" cy="303" r="4.5" />
+    <rect class="box" x="176" y="296" width="28" height="14" rx="7" />
+    <circle class="dg-fill-fg" cx="197" cy="303" r="4.5" />
+    <rect class="box" x="245" y="296" width="28" height="14" rx="7" />
+    <circle class="dg-fill-fg" cx="266" cy="303" r="4.5" />
+  </g>
+  <text class="dg-num" x="338" y="307" text-anchor="end">0.74</text>
+
+  <text class="dg-label" x="20" y="364">solo</text>
+  <text class="dg-small" x="20" y="386">no teammates</text>
+  <g aria-hidden="true">
+    <rect class="box" x="107" y="353" width="28" height="14" rx="7" />
+    <circle class="dg-fill-fg" cx="128" cy="360" r="4.5" />
+    <rect class="box" x="176" y="353" width="28" height="14" rx="7" />
+    <circle class="dg-fill-fg" cx="197" cy="360" r="4.5" />
+    <rect class="dg-line dg-dash" x="237" y="346" width="44" height="28" rx="3" />
+    <rect class="box dg-faint" x="245" y="353" width="28" height="14" rx="7" />
+    <circle class="box" cx="252" cy="360" r="4.5" />
+  </g>
+  <text class="dg-num" x="338" y="364" text-anchor="end">0.68</text>
+
+  <text class="dg-label" x="20" y="421">nobomb</text>
+  <text class="dg-small" x="20" y="443">no bombers outside the station</text>
+  <g aria-hidden="true">
+    <rect class="dg-line dg-dash" x="99" y="403" width="44" height="28" rx="3" />
+    <rect class="box dg-faint" x="107" y="410" width="28" height="14" rx="7" />
+    <circle class="box" cx="114" cy="417" r="4.5" />
+    <rect class="box" x="176" y="410" width="28" height="14" rx="7" />
+    <circle class="dg-fill-fg" cx="197" cy="417" r="4.5" />
+    <rect class="box" x="245" y="410" width="28" height="14" rx="7" />
+    <circle class="dg-fill-fg" cx="266" cy="417" r="4.5" />
+  </g>
+  <text class="dg-num" x="338" y="421" text-anchor="end">0.77</text>
+  <path class="dg-line" d="M20,452 H340" />
+  <text class="dg-small" x="20" y="468">Dashed outline: the change left out.</text>
+
+  <text class="dg-small" x="20" y="500"><tspan class="dg-label--strong">Bombers:</tspan> a fifth of the small ships' places</text>
+  <text class="dg-small" x="20" y="513">outside the station assault.</text>
+  <text class="dg-small" x="20" y="532"><tspan class="dg-label--strong">Station assault:</tspan> that mission is in the training mix.</text>
+  <text class="dg-small" x="20" y="545">It gives attackers three bombers, even in nobomb.</text>
+  <text class="dg-small" x="20" y="564"><tspan class="dg-label--strong">Live teammates:</tspan> live pilots fly about a quarter</text>
+  <text class="dg-small" x="20" y="577">of the learner's own side.</text>
+
+  <path class="dg-line" d="M20,591 H340" />
+  <text class="dg-label" x="20" y="611">solo kept the bombers and fell furthest.</text>
+  <text class="dg-label" x="20" y="625">nobomb left them out and held up better.</text>
+  <text class="dg-label dg-label--strong" x="20" y="639">Most of the fall was the bombers'.</text>
+  <text class="dg-small" x="20" y="661">Both arms kept the station assault, so this night</text>
+  <text class="dg-small" x="20" y="674">cannot say what it cost.</text>
+</svg>

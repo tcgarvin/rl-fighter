@@ -40,6 +40,8 @@ Best first. Ratings come from a **round robin**, in which every pilot played eve
 one pilot flying a whole side with no commander. They work like chess ratings, in points
 in this field only: a gap of 100 means roughly 64 wins to 36.
 
+<div data-figure="diagram" data-name="family-tree" data-caption="Where the ten come from, in the records as they stood on 28 November, so later pilots appear too and faded marks today's status. The first night added fighters_506, followers_513 and scratch_417. The rest of the list are older pilots, from before the families."></div>
+
 1. **`fighters_506`, +314.** Strongest in the field. Trained on from `f995_701` with order
    pay (extra reward for following an order) and drills (short practice scenarios for one
    order). It gained combat but follows orders only a little.
@@ -119,6 +121,8 @@ the order changes: each drill is flown twice from the same start, with the enemy
 (or the friend to defend) on opposite sides, and the pilot should switch with it. The two
 founders of the families, `f995_701` and `transit_300`, are exempt: the plan's rule judges
 only the pilots trained from them.
+
+<div data-figure="diagram" data-name="flip-test" data-caption="The attack and defend columns below count pairs like these. fighters_506 switched with the order in 32 of 100 attack pairs, transit_300 in 87."></div>
 
 | Pilot | Go-to | Attack | Defend | Gate |
 |---|---|---|---|---|

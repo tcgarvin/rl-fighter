@@ -79,7 +79,7 @@ second.
 - Hit rate rose from 0.57 to 0.76 for A-600, and only 4 % of the hull damage it deals
   or takes comes from crashes (21 % for the old champion).
 
-<!-- figure-idea: a diagram of a crash under the new rules: two fighters closing head-on, with the damage curve against closing speed (nothing below 10 m/s, about 55 of 80 hp at 96 m/s) and the fighter's nose marked as the 1.5x arc. It would make "damage grows with the square of the closing speed" concrete. -->
+<div data-figure="diagram" data-src="figures/crash-damage.svg" data-caption="Computed from the rule, not measured. Two fighters meeting nose first at 96 m/s, the typical closing speed in the old champion's duels against the script, each lose about 55 of their 80 hp."></div>
 
 ## What did not change
 

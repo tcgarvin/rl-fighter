@@ -1,0 +1,99 @@
+<svg class="diagram" viewBox="0 0 360 702" role="img" aria-labelledby="flip-test-title flip-test-desc">
+  <title id="flip-test-title">The swap test: does the pilot flip?</title>
+  <desc id="flip-test-desc">The swap test: does the pilot flip? The same start and match are played twice. Our azure squad starts between two ember enemy groups. The second run names the target on the other side. These are sketches of an attack drill, not recorded flights. Two blocks each hold two panels with identical starting positions. Each panel shows two azure strike craft near the centre, two ember darts at the left pointing right and two at the right pointing left. The left group is nearer. A thin dashed azure ring and the label named identify one enemy as the attack target. The first block is labelled A pilot that reads the order. Run 1: left target named shows a curved flight arrow toward the left group. Run 2: right target named shows a curved flight arrow toward the right group. Its result is Went to the named side both times: a flip. The second block is labelled A pilot that ignores it. Run 1: left target named and Run 2: right target named both show the squad flying left. The second panel is marked not the named side. Its result is Same side both times: no flip. Flip rate is the share of pairs that flip, from 0 to 1. A pilot's choice is read when it first flies 80 m toward a side along the line between the groups. The squad chooses the side most of those pilots took. Each enemy group starts 240 to 320 m away, with each distance drawn separately. The nearer side is not always named. Defend drills work the same way, with two friendly ships under attack and one named to defend. Measured on 1 November, rules version 6, the hand-written script flipped 0.97 of attack pairs, and a strong fighter that ignores orders flipped 0.14.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">The swap test: does the pilot flip?</text>
+  <text class="dg-small" x="20" y="41">The same start and match played twice.</text>
+  <text class="dg-small" x="20" y="54">Our azure squad starts between ember enemies.</text>
+  <text class="dg-small" x="20" y="67">Run 2 names the target on the other side.</text>
+  <text class="dg-small" x="20" y="80">Attack drill sketches, not recorded flights.</text>
+
+  <rect class="box" x="8" y="94" width="344" height="174" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="114">A pilot that reads the order</text>
+  <text class="dg-small" x="20" y="140">Run 1: left target named</text>
+  <text class="dg-small" x="188" y="140">Run 2: right target named</text>
+  <rect class="box" x="20" y="152" width="152" height="78" rx="3" />
+  <rect class="box" x="188" y="152" width="152" height="78" rx="3" />
+
+  <g transform="translate(20 152)">
+    <g aria-hidden="true">
+      <circle class="dg-stroke-a dg-dash" cx="16" cy="42" r="10" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(16 42)" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(16 62)" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(136 42) rotate(180)" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(136 62) rotate(180)" />
+      <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(68 45) rotate(-90)" />
+      <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(80 59) rotate(-90)" />
+      <path class="dg-line" d="M68,35 C68,14 45,23 32,38" />
+      <path class="dg-arrow" d="M33,34 L28,40 L36,39 Z" />
+    </g>
+  </g>
+  <text class="dg-small" x="28" y="174">named</text>
+  <g transform="translate(188 152)">
+    <g aria-hidden="true">
+      <circle class="dg-stroke-a dg-dash" cx="136" cy="42" r="10" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(16 42)" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(16 62)" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(136 42) rotate(180)" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(136 62) rotate(180)" />
+      <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(68 45) rotate(-90)" />
+      <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(80 59) rotate(-90)" />
+      <path class="dg-line" d="M68,35 C68,14 99,23 120,38" />
+      <path class="dg-arrow" d="M119,34 L124,40 L116,39 Z" />
+    </g>
+  </g>
+  <text class="dg-small" x="301" y="174">named</text>
+  <text class="dg-label dg-label--strong" x="20" y="252">Went to the named side both times: a flip</text>
+
+  <rect class="box" x="8" y="280" width="344" height="189" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="300">A pilot that ignores it</text>
+  <text class="dg-small" x="20" y="326">Run 1: left target named</text>
+  <text class="dg-small" x="188" y="326">Run 2: right target named</text>
+  <rect class="box" x="20" y="338" width="152" height="78" rx="3" />
+  <rect class="box" x="188" y="338" width="152" height="78" rx="3" />
+
+  <g transform="translate(20 338)">
+    <g aria-hidden="true">
+      <circle class="dg-stroke-a dg-dash" cx="16" cy="42" r="10" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(16 42)" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(16 62)" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(136 42) rotate(180)" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(136 62) rotate(180)" />
+      <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(68 45) rotate(-90)" />
+      <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(80 59) rotate(-90)" />
+      <path class="dg-line" d="M68,35 C68,14 45,23 32,38" />
+      <path class="dg-arrow" d="M33,34 L28,40 L36,39 Z" />
+    </g>
+  </g>
+  <text class="dg-small" x="28" y="360">named</text>
+  <g transform="translate(188 338)">
+    <g aria-hidden="true">
+      <circle class="dg-stroke-a dg-dash" cx="136" cy="42" r="10" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(16 42)" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(16 62)" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(136 42) rotate(180)" />
+      <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(136 62) rotate(180)" />
+      <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(68 45) rotate(-90)" />
+      <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(80 59) rotate(-90)" />
+      <path class="dg-line" d="M68,35 C68,14 45,23 32,38" />
+      <path class="dg-arrow" d="M33,34 L28,40 L36,39 Z" />
+    </g>
+  </g>
+  <text class="dg-small" x="301" y="360">named</text>
+  <text class="dg-small" x="188" y="432">not the named side</text>
+  <text class="dg-label dg-label--strong" x="20" y="454">Same side both times: no flip</text>
+
+  <rect class="box box--sim" x="8" y="481" width="344" height="213" rx="3" />
+  <text class="dg-small dg-label--strong" x="20" y="501">Flip rate: the share of pairs that flip, from 0 to 1.</text>
+  <text class="dg-small" x="20" y="523">A pilot chooses a side when it first flies 80 m</text>
+  <text class="dg-small" x="20" y="536">toward it along the line between the groups.</text>
+  <text class="dg-small" x="20" y="549">The squad chooses the side most of those pilots took.</text>
+  <text class="dg-small" x="20" y="571">Each enemy group starts 240 to 320 m away.</text>
+  <text class="dg-small" x="20" y="584">Each distance is drawn separately. The nearer side</text>
+  <text class="dg-small" x="20" y="597">is not always named.</text>
+  <text class="dg-small" x="20" y="619">Defend drills work the same way: two friendly ships</text>
+  <text class="dg-small" x="20" y="632">under attack, one named to defend.</text>
+  <text class="dg-small" x="20" y="654">Measured on 1 November (rules version 6):</text>
+  <text class="dg-small" x="20" y="667">the hand-written script flipped 0.97 of attack pairs,</text>
+  <text class="dg-small" x="20" y="680">a strong fighter that ignores orders 0.14.</text>
+</svg>

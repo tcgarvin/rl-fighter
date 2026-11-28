@@ -1,0 +1,159 @@
+<svg class="diagram" viewBox="0 0 360 819" role="img" aria-labelledby="fleet-suite-title fleet-suite-desc">
+  <title id="fleet-suite-title">The fleet suite</title>
+  <desc id="fleet-suite-desc">The fleet suite: sixteen fixed fleet fights, small ships only, from one a side to four a side, some of them uneven. The pilot under test flies one side, usually against the script, the hand-written pilot. Each line-up is played many times, the pilot on the left in half and on the right in half. Its score is the share of matches won, a draw counting half. A key shows the three hulls seen from above: fighter, strafer and gunship. Each row is one line-up, the left side in azure facing right and the right side in ember facing left. One a side, a mirror of each hull. A fighter against a fighter. A strafer against a strafer. A gunship against a gunship. Two a side. A fighter and a strafer against a fighter and a strafer. A fighter and a gunship against two strafers. A strafer and a gunship against two fighters. Three a side. A fighter, a strafer and a gunship against a fighter, a strafer and a gunship. Two fighters and a strafer against a fighter and two strafers. Two fighters and a gunship against two strafers and a gunship. Uneven: two against three. A fighter and a gunship against two fighters and a strafer. Two strafers against three fighters. Drafts, each side bought ships with the same budget. A gunship against three fighters, costs 30 against 30. A gunship against three strafers, costs 30 against 30. A fighter and a gunship against two fighters and two strafers, costs 40 against 40. Four a side. Two fighters and two strafers against two fighters and two strafers. Two fighters, a strafer and a gunship against a fighter, two strafers and a gunship. Drafts are marked with each side's total cost: a fighter or a strafer costs 10 and a gunship 30. No line-up has a bomber, a carrier or any capital ship.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">The fleet suite: sixteen fixed fights</text>
+  <text class="dg-small" x="20" y="41">Fleet fights of small ships, 1 to 4 a side. The pilot</text>
+  <text class="dg-small" x="20" y="54">under test flies one side, usually against the script,</text>
+  <text class="dg-small" x="20" y="67">the hand-written pilot. Each line-up is played many</text>
+  <text class="dg-small" x="20" y="80">times, the pilot on the left in half and on the right</text>
+  <text class="dg-small" x="20" y="93">in half. Its score is the share of matches it wins,</text>
+  <text class="dg-small" x="20" y="106">a draw counting half.</text>
+
+  <rect class="box" x="8" y="120" width="344" height="40" rx="3" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(60 140) scale(1.3)" />
+  <text class="dg-small" x="76" y="143.5">fighter</text>
+    <path class="dg-a" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(160 140) scale(1.3)" />
+  <text class="dg-small" x="176" y="143.5">strafer</text>
+    <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" transform="translate(260 140) scale(1.3)" />
+    <circle class="dg-chip" cx="256.1" cy="136.8" r="2" />
+    <circle class="dg-chip" cx="256.1" cy="143.2" r="2" />
+  <text class="dg-small" x="276" y="143.5">gunship</text>
+
+  <text class="dg-label dg-label--strong" x="20" y="184">One a side</text>
+  <text class="dg-small" x="20" y="197">a mirror of each hull</text>
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(159 215) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(201 215) rotate(180) scale(1.3)" />
+  <text class="dg-small" x="180" y="218.5" text-anchor="middle">v</text>
+    <path class="dg-a" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(159 240) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(201 240) rotate(180) scale(1.3)" />
+  <text class="dg-small" x="180" y="243.5" text-anchor="middle">v</text>
+    <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" transform="translate(159 265) scale(1.3)" />
+    <circle class="dg-chip" cx="155.1" cy="261.8" r="2" />
+    <circle class="dg-chip" cx="155.1" cy="268.2" r="2" />
+    <path class="dg-b" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" transform="translate(201 265) rotate(180) scale(1.3)" />
+    <circle class="dg-chip" cx="204.9" cy="261.8" r="2" />
+    <circle class="dg-chip" cx="204.9" cy="268.2" r="2" />
+  <text class="dg-small" x="180" y="268.5" text-anchor="middle">v</text>
+  <text class="dg-label dg-label--strong" x="20" y="298">Two a side</text>
+    <path class="dg-a" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(159 316) scale(1.3)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(132 316) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(201 316) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(228 316) rotate(180) scale(1.3)" />
+  <text class="dg-small" x="180" y="319.5" text-anchor="middle">v</text>
+    <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" transform="translate(159 341) scale(1.3)" />
+    <circle class="dg-chip" cx="155.1" cy="337.8" r="2" />
+    <circle class="dg-chip" cx="155.1" cy="344.2" r="2" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(132 341) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(201 341) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(228 341) rotate(180) scale(1.3)" />
+  <text class="dg-small" x="180" y="344.5" text-anchor="middle">v</text>
+    <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" transform="translate(159 366) scale(1.3)" />
+    <circle class="dg-chip" cx="155.1" cy="362.8" r="2" />
+    <circle class="dg-chip" cx="155.1" cy="369.2" r="2" />
+    <path class="dg-a" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(132 366) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(201 366) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(228 366) rotate(180) scale(1.3)" />
+  <text class="dg-small" x="180" y="369.5" text-anchor="middle">v</text>
+  <text class="dg-label dg-label--strong" x="20" y="399">Three a side</text>
+    <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" transform="translate(159 417) scale(1.3)" />
+    <circle class="dg-chip" cx="155.1" cy="413.8" r="2" />
+    <circle class="dg-chip" cx="155.1" cy="420.2" r="2" />
+    <path class="dg-a" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(132 417) scale(1.3)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(105 417) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(201 417) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(228 417) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" transform="translate(255 417) rotate(180) scale(1.3)" />
+    <circle class="dg-chip" cx="258.9" cy="413.8" r="2" />
+    <circle class="dg-chip" cx="258.9" cy="420.2" r="2" />
+  <text class="dg-small" x="180" y="420.5" text-anchor="middle">v</text>
+    <path class="dg-a" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(159 442) scale(1.3)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(132 442) scale(1.3)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(105 442) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(201 442) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(228 442) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(255 442) rotate(180) scale(1.3)" />
+  <text class="dg-small" x="180" y="445.5" text-anchor="middle">v</text>
+    <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" transform="translate(159 467) scale(1.3)" />
+    <circle class="dg-chip" cx="155.1" cy="463.8" r="2" />
+    <circle class="dg-chip" cx="155.1" cy="470.2" r="2" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(132 467) scale(1.3)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(105 467) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(201 467) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(228 467) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" transform="translate(255 467) rotate(180) scale(1.3)" />
+    <circle class="dg-chip" cx="258.9" cy="463.8" r="2" />
+    <circle class="dg-chip" cx="258.9" cy="470.2" r="2" />
+  <text class="dg-small" x="180" y="470.5" text-anchor="middle">v</text>
+  <text class="dg-label dg-label--strong" x="20" y="500">Uneven: two against three</text>
+    <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" transform="translate(159 518) scale(1.3)" />
+    <circle class="dg-chip" cx="155.1" cy="514.8" r="2" />
+    <circle class="dg-chip" cx="155.1" cy="521.2" r="2" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(132 518) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(201 518) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(228 518) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(255 518) rotate(180) scale(1.3)" />
+  <text class="dg-small" x="180" y="521.5" text-anchor="middle">v</text>
+    <path class="dg-a" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(159 543) scale(1.3)" />
+    <path class="dg-a" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(132 543) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(201 543) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(228 543) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(255 543) rotate(180) scale(1.3)" />
+  <text class="dg-small" x="180" y="546.5" text-anchor="middle">v</text>
+  <text class="dg-label dg-label--strong" x="20" y="576">Drafts</text>
+  <text class="dg-small" x="340" y="576" text-anchor="end">cost a side</text>
+  <text class="dg-small" x="20" y="589">each side bought ships with the same budget</text>
+    <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" transform="translate(159 607) scale(1.3)" />
+    <circle class="dg-chip" cx="155.1" cy="603.8" r="2" />
+    <circle class="dg-chip" cx="155.1" cy="610.2" r="2" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(201 607) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(228 607) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(255 607) rotate(180) scale(1.3)" />
+  <text class="dg-small" x="180" y="610.5" text-anchor="middle">v</text>
+  <text class="dg-small" x="340" y="610.5" text-anchor="end">30 v 30</text>
+    <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" transform="translate(159 632) scale(1.3)" />
+    <circle class="dg-chip" cx="155.1" cy="628.8" r="2" />
+    <circle class="dg-chip" cx="155.1" cy="635.2" r="2" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(201 632) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(228 632) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(255 632) rotate(180) scale(1.3)" />
+  <text class="dg-small" x="180" y="635.5" text-anchor="middle">v</text>
+  <text class="dg-small" x="340" y="635.5" text-anchor="end">30 v 30</text>
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(159 657) scale(1.3)" />
+    <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" transform="translate(132 657) scale(1.3)" />
+    <circle class="dg-chip" cx="128.1" cy="653.8" r="2" />
+    <circle class="dg-chip" cx="128.1" cy="660.2" r="2" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(201 657) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(228 657) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(255 657) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(282 657) rotate(180) scale(1.3)" />
+  <text class="dg-small" x="180" y="660.5" text-anchor="middle">v</text>
+  <text class="dg-small" x="340" y="660.5" text-anchor="end">40 v 40</text>
+  <text class="dg-label dg-label--strong" x="20" y="690">Four a side</text>
+    <path class="dg-a" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(159 708) scale(1.3)" />
+    <path class="dg-a" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(132 708) scale(1.3)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(105 708) scale(1.3)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(78 708) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(201 708) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(228 708) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(255 708) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(282 708) rotate(180) scale(1.3)" />
+  <text class="dg-small" x="180" y="711.5" text-anchor="middle">v</text>
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(159 733) scale(1.3)" />
+    <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" transform="translate(132 733) scale(1.3)" />
+    <circle class="dg-chip" cx="128.1" cy="729.8" r="2" />
+    <circle class="dg-chip" cx="128.1" cy="736.2" r="2" />
+    <path class="dg-a" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(105 733) scale(1.3)" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(78 733) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(201 733) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-5,-5 L-1,-5 L6,0 L-1,5 L-5,5 L-3,0 Z" transform="translate(228 733) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(255 733) rotate(180) scale(1.3)" />
+    <path class="dg-b" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" transform="translate(282 733) rotate(180) scale(1.3)" />
+    <circle class="dg-chip" cx="285.9" cy="729.8" r="2" />
+    <circle class="dg-chip" cx="285.9" cy="736.2" r="2" />
+  <text class="dg-small" x="180" y="736.5" text-anchor="middle">v</text>
+  <path class="dg-line" d="M20,758 H340" />
+  <text class="dg-small" x="20" y="774">Drafts show each side's cost: a fighter or strafer</text>
+  <text class="dg-small" x="20" y="787">costs 10, a gunship 30. No line-up has a bomber</text>
+  <text class="dg-small" x="20" y="800">or a capital ship.</text>
+</svg>

@@ -60,7 +60,7 @@ The full night-1 settings are in "Arms (night 1)", after the steps.
 A pilot's name is its line followed by the training update it was saved at: `fighters_506`
 is the `fighters` line after 506 updates.
 
-<!-- figure-idea: shared: a family tree of pilots, founders at the top (the script, f995_701, transit_300, random weights) and each night's children below, with archived members greyed out; it would let a reader follow which pilot descends from which across these nights -->
+<div data-figure="diagram" data-name="family-tree" data-caption="Every pilot in the records on 28 November, long after this plan. The fighters line starts at f995_701 and the followers line at transit_300. scratch_417, from random weights, has no children."></div>
 
 ## Terms used below
 
@@ -112,7 +112,7 @@ The rest of this file is the working record and uses these terms throughout:
 - **Threads, `SMOKE=1`**: threads are how many processor cores a job uses. `SMOKE=1` runs
   a script at tiny sizes as a rehearsal.
 
-<!-- figure-idea: shared: the swap test in an order drill, two panels from the same start with the named enemy (or friend) on opposite sides, and a pilot that turns toward the named side in both (a flip) beside one that goes the same way both times; "flip" is the measure most of these tables report -->
+<div data-figure="diagram" data-name="flip-test" data-caption="The swap test behind every flip column in this plan. On 1 November f995_701 flipped 0.14 of attack pairs and transit_300 0.87."></div>
 
 ## Steps
 
@@ -260,7 +260,7 @@ now puts the config's seeds first and moves the weighted-sampling results (each 
 record against the learner, which sets how often it is drawn) with their entries. On the real checkpoints all 14 and 15 results carry over and the new seeds
 start even.
 
-<!-- figure-idea: shared: a training night as a timeline, parents resumed into arms in the evening, checkpoints through the night, then the unattended morning (drills, new members, round robin or WAR, report) and the live list; every night section below follows this shape -->
+<div data-figure="diagram" data-name="training-night-gates" data-caption="Nights 1 and 2 of this plan ran in this shape: drills and a round robin in the morning, and the ten highest rated on the live page. From night 3, WAR replaced the round robin."></div>
 
 **Morning, unattended:** `morning.sh` runs drills on each arm's latest checkpoint, adds
 the three as members with their drill records, plays the round robin seeded with

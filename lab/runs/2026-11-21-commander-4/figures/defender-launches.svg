@@ -1,0 +1,74 @@
+<svg class="diagram" viewBox="0 0 360 566" role="img" aria-labelledby="defender-launches-title defender-launches-desc">
+  <title id="defender-launches-title">When the citadel launched its reserve</title>
+  <desc id="defender-launches-desc">A timeline for each defender of the citadel, 512 matches a row on the same starts. A dot marks the median time of the defender's first launch, and a bar runs to a stroke at the median time its hangar was empty, among the matches where it emptied. Short bars also carry their times as text. The horizontal axis runs from 0 to 80 seconds into the match. The right column gives the share of matches the attacker won, so lower is better for the defender. Rows: No orders: the script's launches: launch times not recorded for the defender, attacker wins 0.322. Hand rule: wait until the hull is below 60%: first launch 57 s, hangar empty 59 s, attacker wins 0.133. Start: the launch habit, untrained: first launch 9 s, hangar empty 76 s, empty in 66% of matches, attacker wins 0.158. After 10 updates: first launch 5 s, hangar empty 36 s, attacker wins 0.191. After 30 updates: first launch 2 s, hangar empty 15 s, attacker wins 0.283. After 57 updates: first launch 2 s, hangar empty 5 s, attacker wins 0.404. Second run, after 56 updates: first launch 2 s, hangar empty 7 s, attacker wins 0.422. First run, after 68 updates: first launch 2 s, hangar empty 9 s, attacker wins 0.383. No push to explore, after 108 updates: first launch 2 s, hangar empty 7 s, attacker wins 0.381. The untrained start held its reserve almost as well as the hand rule. Every run trained that away, toward launching everything at 2 s, and ended with the attacker winning more often than against no orders.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">When the citadel launched its reserve</text>
+  <text class="dg-small" x="20" y="41">Dot: the first ship out. Bar end: the hangar empty.</text>
+  <text class="dg-small" x="20" y="54">Medians over 512 matches a row, on the same starts.</text>
+  <text class="dg-small" x="20" y="67">The empty time counts only matches where it emptied.</text>
+  <text class="dg-small" x="336.0" y="93.0" text-anchor="end">attacker wins,</text>
+  <text class="dg-small" x="336.0" y="106.0" text-anchor="end">share of matches</text>
+  <text class="dg-small" x="20" y="80">Fewer attacker wins is better for the defender.</text>
+
+  <text class="dg-small dg-label--strong" x="20.0" y="117.0">Before training</text>
+  <text class="dg-small" x="20.0" y="135.0">No orders: the script's launches</text>
+  <text class="dg-num" x="336.0" y="149.0" text-anchor="end">0.322</text>
+  <text class="dg-small" x="20.0" y="149.0">launch times not recorded for this side</text>
+  <text class="dg-small" x="20.0" y="169.0">Hand rule: wait until the hull is below 60%</text>
+  <text class="dg-num" x="336.0" y="183.0" text-anchor="end">0.133</text>
+  <rect class="box dg-curve-soft" x="199.6" y="175.0" width="6.3" height="8" rx="2" />
+  <circle class="dg-arrow" cx="199.6" cy="179.0" r="3" />
+  <path class="dg-curve dg-curve-soft" d="M205.8,173.0 V185.0" />
+  <text class="dg-small" x="211.8" y="183.0">57 to 59 s</text>
+  <text class="dg-small" x="20.0" y="203.0">Start: the launch habit, untrained</text>
+  <text class="dg-num" x="336.0" y="217.0" text-anchor="end">0.158</text>
+  <rect class="box dg-curve-soft" x="48.4" y="209.0" width="211.0" height="8" rx="2" />
+  <circle class="dg-arrow" cx="48.4" cy="213.0" r="3" />
+  <path class="dg-curve dg-curve-soft" d="M259.4,207.0 V219.0" />
+  <text class="dg-small" x="48.4" y="233.0">9 to 76 s, empty in only 66% of matches</text>
+  <text class="dg-small dg-label--strong" x="20.0" y="260.0">One run as it trained, launches only</text>
+  <text class="dg-small" x="20.0" y="278.0">After 10 updates</text>
+  <text class="dg-num" x="336.0" y="292.0" text-anchor="end">0.191</text>
+  <rect class="box dg-curve-soft" x="35.8" y="284.0" width="97.7" height="8" rx="2" />
+  <circle class="dg-arrow" cx="35.8" cy="288.0" r="3" />
+  <path class="dg-curve dg-curve-soft" d="M133.4,282.0 V294.0" />
+  <text class="dg-small" x="139.4" y="292.0">5 to 36 s</text>
+  <text class="dg-small" x="20.0" y="312.0">After 30 updates</text>
+  <text class="dg-num" x="336.0" y="326.0" text-anchor="end">0.283</text>
+  <rect class="box dg-curve-soft" x="26.3" y="318.0" width="41.0" height="8" rx="2" />
+  <circle class="dg-arrow" cx="26.3" cy="322.0" r="3" />
+  <path class="dg-curve dg-curve-soft" d="M67.2,316.0 V328.0" />
+  <text class="dg-small" x="73.2" y="326.0">2 to 15 s</text>
+  <text class="dg-small" x="20.0" y="346.0">After 57 updates</text>
+  <text class="dg-num" x="336.0" y="360.0" text-anchor="end">0.404</text>
+  <rect class="box dg-curve-soft" x="26.3" y="352.0" width="9.4" height="8" rx="2" />
+  <circle class="dg-arrow" cx="26.3" cy="356.0" r="3" />
+  <path class="dg-curve dg-curve-soft" d="M35.8,350.0 V362.0" />
+  <text class="dg-small" x="41.8" y="360.0">2 to 5 s</text>
+  <text class="dg-small dg-label--strong" x="20.0" y="390.0">Where the other runs ended</text>
+  <text class="dg-small" x="20.0" y="408.0">Second run, after 56 updates</text>
+  <text class="dg-num" x="336.0" y="422.0" text-anchor="end">0.422</text>
+  <rect class="box dg-curve-soft" x="26.3" y="414.0" width="15.7" height="8" rx="2" />
+  <circle class="dg-arrow" cx="26.3" cy="418.0" r="3" />
+  <path class="dg-curve dg-curve-soft" d="M42.0,412.0 V424.0" />
+  <text class="dg-small" x="48.0" y="422.0">2 to 7 s</text>
+  <text class="dg-small" x="20.0" y="442.0">First run, after 68 updates</text>
+  <text class="dg-num" x="336.0" y="456.0" text-anchor="end">0.383</text>
+  <rect class="box dg-curve-soft" x="26.3" y="448.0" width="22.1" height="8" rx="2" />
+  <circle class="dg-arrow" cx="26.3" cy="452.0" r="3" />
+  <path class="dg-curve dg-curve-soft" d="M48.4,446.0 V458.0" />
+  <text class="dg-small" x="54.4" y="456.0">2 to 9 s</text>
+  <text class="dg-small" x="20.0" y="476.0">No push to explore, after 108 updates</text>
+  <text class="dg-num" x="336.0" y="490.0" text-anchor="end">0.381</text>
+  <rect class="box dg-curve-soft" x="26.3" y="482.0" width="15.7" height="8" rx="2" />
+  <circle class="dg-arrow" cx="26.3" cy="486.0" r="3" />
+  <path class="dg-curve dg-curve-soft" d="M42.0,480.0 V492.0" />
+  <text class="dg-small" x="48.0" y="490.0">2 to 7 s</text>
+  <path class="dg-line" d="M20.0,518.0 H272.0 M20.0,518.0 V523.0 M83.0,518.0 V523.0 M146.0,518.0 V523.0 M209.0,518.0 V523.0 M272.0,518.0 V523.0" />
+  <text class="dg-small" x="20.0" y="536.0" text-anchor="middle">0 s</text>
+  <text class="dg-small" x="83.0" y="536.0" text-anchor="middle">20 s</text>
+  <text class="dg-small" x="146.0" y="536.0" text-anchor="middle">40 s</text>
+  <text class="dg-small" x="209.0" y="536.0" text-anchor="middle">60 s</text>
+  <text class="dg-small" x="272.0" y="536.0" text-anchor="middle">80 s</text>
+  <text class="dg-small" x="146.0" y="552.0" text-anchor="middle">seconds into the match</text>
+</svg>

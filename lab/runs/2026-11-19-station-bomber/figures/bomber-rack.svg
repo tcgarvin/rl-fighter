@@ -1,0 +1,62 @@
+<svg class="diagram" viewBox="0 0 360 692" role="img" aria-labelledby="bomber-rack-title bomber-rack-desc">
+  <title id="bomber-rack-title">Turrets against a fixed rack</title>
+  <desc id="bomber-rack-desc">Rules version 9. Our pilots read a bomber as a gunship. They are both slow, but they aim in different ways. Gunship: three turrets. An azure gunship points right, with three turret mounts. Two shots travel sideways to an ember capital ship above it. The pilot turns the turrets to shoot to the side. The hull can point anywhere. The pilot swings the turrets to aim. Bomber: one torpedo rack fixed to the nose. In the upper row, an azure bomber points right into a shaded cone with a dashed outline and a faint solid centre line. Above the nose, a label says locks a target within 15° of the nose. A small angle arc marks the angle between the upper cone edge and the centre line. Reach 240 m sits just above the cone's far arc. The reach is to scale. Ships are not. The scale is 0.9 drawing units per metre, so the cone radius is 216 units. A curved dashed track reaches an ember capital ship inside the cone. Above the cone, the label says locked: the torpedo steers in. The lower row shows a second azure bomber and a faint capital ship above its nose line, outside the cone, labelled out of the cone. A straight dashed track leaves this bomber's nose and passes the capital ship. It uses the same 240 m reach as the upper row. Just under the far end of that track, the label says no lock: it flies straight. These are sketches, not recorded shots. To strike, the pilot has to point the whole ship. The torpedo turns only 30° a second, does 150 damage, and the rack fires once every 4.5 s. Damage to capital ships, per bomber: flown by the script, 305. Flown by our pilots, 36. Station assault, the pilots untrained on bombers. They barely fire the torpedo. These figures come from the station bomber entry's carrier reading results.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">Turrets against a fixed rack</text>
+  <text class="dg-small" x="20" y="41">Our pilots read a bomber as a gunship. They are</text>
+  <text class="dg-small" x="20" y="54">both slow, but they aim in different ways.</text>
+
+  <rect class="box" x="8" y="68" width="344" height="158" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="86">Gunship: three turrets</text>
+  <g aria-hidden="true">
+    <path class="dg-stroke-a" d="M77 165 L78 125 M89 171 L94 125" />
+    <path class="dg-b" transform="translate(85 113) scale(1.6)" d="M-12,-7 L6,-7 L11,-3 L11,3 L6,7 L-12,7 Z" />
+    <g transform="translate(85 171) scale(2)">
+      <path class="dg-a" d="M-8,-6 L3,-6 L8,0 L3,6 L-8,6 L-6,0 Z" />
+      <circle class="dg-chip" cx="-4" cy="-3" r="1.6" />
+      <circle class="dg-chip" cx="-4" cy="3" r="1.6" />
+      <circle class="dg-chip" cx="2" cy="0" r="1.6" />
+    </g>
+  </g>
+  <text class="dg-small" x="125" y="116">capital ship</text>
+  <text class="dg-small" x="125" y="146">the pilot turns the turrets</text>
+  <text class="dg-small" x="125" y="159">to shoot to the side</text>
+  <text class="dg-small" x="20" y="201">The hull can point anywhere.</text>
+  <text class="dg-small" x="20" y="214">The pilot swings the turrets to aim.</text>
+
+  <rect class="box" x="8" y="238" width="344" height="324" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="256">Bomber: one torpedo rack fixed to the nose</text>
+  <text class="dg-small" x="64" y="307">locks a target within 15°</text>
+  <text class="dg-small" x="64" y="320">of the nose</text>
+  <text class="dg-small" x="334" y="287" text-anchor="end">reach 240 m</text>
+  <g aria-hidden="true">
+    <path class="dg-band-a" d="M76 350 L284.64 294.10 A216 216 0 0 1 284.64 405.90 Z" />
+    <path class="dg-stroke-a dg-dash" d="M76 350 L284.64 294.10 A216 216 0 0 1 284.64 405.90 Z" />
+    <path class="dg-line dg-faint" d="M76 350 H292" />
+    <path class="dg-line" d="M118.50 338.61 A44 44 0 0 1 120 350" />
+    <path class="dg-stroke-a dg-dash" d="M76 350 C132 350 184 350 224 362" />
+    <path class="dg-b" transform="translate(244 365) scale(1.6)" d="M-12,-7 L6,-7 L11,-3 L11,3 L6,7 L-12,7 Z" />
+    <path class="dg-a" transform="translate(64 350) scale(2)" d="M-6,-6 L-2,-6 L6,-2 L6,2 L-2,6 L-6,6 L-3,0 Z" />
+    <path class="dg-b dg-faint" transform="translate(166 420) scale(1.6)" d="M-12,-7 L6,-7 L11,-3 L11,3 L6,7 L-12,7 Z" />
+    <path class="dg-stroke-a dg-dash" d="M76 457 H292" />
+    <path class="dg-stroke-a" d="M287 454 L292 457 L287 460" />
+    <path class="dg-a" transform="translate(64 457) scale(2)" d="M-6,-6 L-2,-6 L6,-2 L6,2 L-2,6 L-6,6 L-3,0 Z" />
+  </g>
+  <text class="dg-small" x="164" y="280">locked: the torpedo</text>
+  <text class="dg-small" x="164" y="293">steers in</text>
+  <text class="dg-small" x="166" y="443" text-anchor="middle">out of the cone</text>
+  <text class="dg-small" x="292" y="478" text-anchor="end">no lock: it flies straight</text>
+  <text class="dg-small" x="20" y="505">To strike, the pilot has to point the whole ship.</text>
+  <text class="dg-small" x="20" y="518">The torpedo turns only 30° a second, does 150</text>
+  <text class="dg-small" x="20" y="531">damage, and the rack fires once every 4.5 s.</text>
+  <text class="dg-small" x="20" y="550">The reach is to scale. Ships are not.</text>
+
+  <rect class="box" x="8" y="574" width="344" height="110" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="592">Damage to capital ships, per bomber</text>
+  <text class="dg-label" x="20" y="615">flown by the script</text>
+  <text class="dg-num" x="332" y="615" text-anchor="end">305</text>
+  <text class="dg-label" x="20" y="635">flown by our pilots</text>
+  <text class="dg-num" x="332" y="635" text-anchor="end">36</text>
+  <text class="dg-small" x="20" y="657">Station assault, the pilots untrained on bombers.</text>
+  <text class="dg-small" x="20" y="670">They barely fire the torpedo.</text>
+</svg>

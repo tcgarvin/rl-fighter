@@ -1,0 +1,144 @@
+<svg class="diagram" viewBox="0 0 360 690" role="img" aria-labelledby="command-layer-title command-layer-desc">
+  <title id="command-layer-title">The command layer, rules versions 4 and 5</title>
+  <desc id="command-layer-desc">The command layer, rules versions 4 and 5. Each side has a commander above its ships. Every 2 s it looks at the whole side and sends three kinds of command. The Commander box describes the hand-written scripted commander. It sees every ship on both sides. It decides when to launch, where its big ships go, and what each squad does. Thin lines fan from the box to Launch, Waypoint and Squad order. Ships are seen from above. Azure marks friendly ships and ember marks an enemy. Launch shows an enlarged azure carrier with a visible dark bay opening and a short arrow starting inside the bay and pointing to a departing azure strike craft. It sends a strike craft out of the carrier's hangar in carrier battle. Waypoint shows an enlarged azure carrier with a dashed route to a cross marking where the carrier or a freighter flies next. Scripts fly the big ships there. Squad order splits the commander's strike craft into up to four squads, each with one order. Each of the three order examples shows a squad of three azure darts. Attack has an order arrow to one ember dart inside a solid target ring. It means go after one named enemy. Guard shows the squad beside an enlarged azure carrier inside a dashed azure ring labelled ward. It means stay near a friendly ship, the ward. Hold has an order arrow into a solid azure circle with a centre dot. It means fly to a point and stay inside its circle. A divider leads to the box Who carries the orders out. Big ships are flown by scripts to their waypoints. Hand-written pilots follow their squad's order. Two strips represent numbers a learned pilot reads. The first has no azure cells and is labelled Version 4: a learned pilot sees none of this. The second ends with six azure cells, grouped by a bracket below the strip, showing the order block appended to what the pilot sees. It is labelled Version 5: its squad's order, 18 more numbers. The strips are schematic, each cell does not stand for one number. In version 4 the learned pilot could not see orders, so the commander acted only through launches and the big ships. From version 5 it sees its order and can follow it or ignore it.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="20">The command layer, rules versions 4 and 5</text>
+  <text class="dg-small" x="20" y="37">Each side has a commander above its ships. Every 2 s</text>
+  <text class="dg-small" x="20" y="50">it looks at the whole side and sends three kinds</text>
+  <text class="dg-small" x="20" y="63">of command.</text>
+
+  <rect class="box" x="8" y="74" width="344" height="81" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="92">Commander</text>
+  <text class="dg-small" x="20" y="108">The hand-written scripted commander.</text>
+  <text class="dg-small" x="20" y="121">Sees every ship on both sides.</text>
+  <text class="dg-small" x="20" y="134">Decides when to launch, where its big ships go,</text>
+  <text class="dg-small" x="20" y="147">and what each squad does.</text>
+
+  <path class="dg-fan" d="M30,155 Q12,163 12,177 V272 M12,192 H26 M12,241 H26 M12,272 H24" aria-hidden="true" />
+
+  <g aria-hidden="true">
+    <path class="dg-a" d="M-12,-7 L6,-7 L11,-3 L11,3 L6,7 L-12,7 Z" transform="translate(45 192) scale(1.4)" />
+    <path class="dg-chip" d="M51,189 H61 V195 H51 Z" />
+    <path class="dg-stroke-a" d="M52,192 H78 M74,188 L78,192 L74,196" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(90 192)" />
+  </g>
+  <text class="dg-label dg-label--strong" x="150" y="179">Launch</text>
+  <text class="dg-small" x="150" y="196">send a strike craft out of the</text>
+  <text class="dg-small" x="150" y="209">carrier's hangar (carrier battle)</text>
+
+  <g aria-hidden="true">
+    <path class="dg-a" d="M-12,-7 L6,-7 L11,-3 L11,3 L6,7 L-12,7 Z" transform="translate(45 241) scale(1.4)" />
+    <path class="dg-stroke-a dg-dash" d="M64,241H108" />
+    <path class="dg-stroke-a" d="M114,236V246M109,241H119" />
+  </g>
+  <text class="dg-label dg-label--strong" x="150" y="225">Waypoint</text>
+  <text class="dg-small" x="150" y="242">where a carrier or freighter flies next.</text>
+  <text class="dg-small" x="150" y="255">Scripts fly the big ships there.</text>
+
+  <text class="dg-label dg-label--strong" x="28" y="276">Squad order</text>
+  <text class="dg-small" x="28" y="292">Splits its strike craft into up to four squads,</text>
+  <text class="dg-small" x="28" y="305">each with one order.</text>
+
+  <g aria-hidden="true">
+    <path class="dg-a" d="M45,328L34,324L37,328L34,332Z M45,341L34,337L37,341L34,345Z M58,334L47,330L50,334L47,338Z" />
+    <path class="dg-stroke-a" d="M62,334H102 M97,330L102,334L97,338" />
+    <circle class="dg-stroke-a" cx="119" cy="334" r="11" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(119 334) rotate(180)" />
+  </g>
+  <text class="dg-label dg-label--strong" x="150" y="321">Attack</text>
+  <text class="dg-small" x="150" y="338">go after one named enemy</text>
+
+  <g aria-hidden="true">
+    <path class="dg-a" d="M45,374L34,370L37,374L34,378Z M45,387L34,383L37,387L34,391Z M58,380L47,376L50,380L47,384Z" />
+    <circle class="dg-stroke-a dg-dash" cx="96" cy="380" r="21" />
+    <path class="dg-a" d="M-12,-7 L6,-7 L11,-3 L11,3 L6,7 L-12,7 Z" transform="translate(96 380) scale(1.4)" />
+  </g>
+  <text class="dg-small" x="96" y="414" text-anchor="middle">ward</text>
+  <text class="dg-label dg-label--strong" x="150" y="366">Guard</text>
+  <text class="dg-small" x="150" y="383">stay near a friendly ship,</text>
+  <text class="dg-small" x="150" y="396">the ward</text>
+
+  <g aria-hidden="true">
+    <path class="dg-a" d="M45,426L34,422L37,426L34,430Z M45,439L34,435L37,439L34,443Z M58,432L47,428L50,432L47,436Z" />
+    <path class="dg-stroke-a" d="M62,432H103 M98,428L103,432L98,436" />
+    <circle class="dg-stroke-a" cx="119" cy="432" r="13" />
+    <circle class="dg-a" cx="119" cy="432" r="2" />
+  </g>
+  <text class="dg-label dg-label--strong" x="150" y="422">Hold</text>
+  <text class="dg-small" x="150" y="439">fly to a point and stay inside</text>
+  <text class="dg-small" x="150" y="452">its circle</text>
+
+  <path class="dg-line" d="M20,462H340" aria-hidden="true" />
+  <rect class="box" x="8" y="472" width="344" height="210" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="490">Who carries the orders out</text>
+  <text class="dg-small" x="20" y="508">Big ships: flown by scripts to their waypoints.</text>
+  <text class="dg-small" x="20" y="521">Hand-written pilots: follow their squad's order.</text>
+
+  <text class="dg-small" x="20" y="542">Version 4: a learned pilot sees none of this</text>
+  <g class="box" aria-hidden="true">
+    <rect x="20" y="550" width="9" height="11" rx="1" />
+    <rect x="32" y="550" width="9" height="11" rx="1" />
+    <rect x="44" y="550" width="9" height="11" rx="1" />
+    <rect x="56" y="550" width="9" height="11" rx="1" />
+    <rect x="68" y="550" width="9" height="11" rx="1" />
+    <rect x="80" y="550" width="9" height="11" rx="1" />
+    <rect x="92" y="550" width="9" height="11" rx="1" />
+    <rect x="104" y="550" width="9" height="11" rx="1" />
+    <rect x="116" y="550" width="9" height="11" rx="1" />
+    <rect x="128" y="550" width="9" height="11" rx="1" />
+    <rect x="140" y="550" width="9" height="11" rx="1" />
+    <rect x="152" y="550" width="9" height="11" rx="1" />
+    <rect x="164" y="550" width="9" height="11" rx="1" />
+    <rect x="176" y="550" width="9" height="11" rx="1" />
+    <rect x="188" y="550" width="9" height="11" rx="1" />
+    <rect x="200" y="550" width="9" height="11" rx="1" />
+    <rect x="212" y="550" width="9" height="11" rx="1" />
+    <rect x="224" y="550" width="9" height="11" rx="1" />
+    <rect x="236" y="550" width="9" height="11" rx="1" />
+    <rect x="248" y="550" width="9" height="11" rx="1" />
+    <rect x="260" y="550" width="9" height="11" rx="1" />
+    <rect x="272" y="550" width="9" height="11" rx="1" />
+    <rect x="284" y="550" width="9" height="11" rx="1" />
+    <rect x="296" y="550" width="9" height="11" rx="1" />
+    <rect x="308" y="550" width="9" height="11" rx="1" />
+    <rect x="320" y="550" width="9" height="11" rx="1" />
+  </g>
+  <text class="dg-small" x="20" y="578">Version 5: its squad's order, 18 more numbers</text>
+  <g class="box" aria-hidden="true">
+    <rect x="20" y="586" width="9" height="11" rx="1" />
+    <rect x="32" y="586" width="9" height="11" rx="1" />
+    <rect x="44" y="586" width="9" height="11" rx="1" />
+    <rect x="56" y="586" width="9" height="11" rx="1" />
+    <rect x="68" y="586" width="9" height="11" rx="1" />
+    <rect x="80" y="586" width="9" height="11" rx="1" />
+    <rect x="92" y="586" width="9" height="11" rx="1" />
+    <rect x="104" y="586" width="9" height="11" rx="1" />
+    <rect x="116" y="586" width="9" height="11" rx="1" />
+    <rect x="128" y="586" width="9" height="11" rx="1" />
+    <rect x="140" y="586" width="9" height="11" rx="1" />
+    <rect x="152" y="586" width="9" height="11" rx="1" />
+    <rect x="164" y="586" width="9" height="11" rx="1" />
+    <rect x="176" y="586" width="9" height="11" rx="1" />
+    <rect x="188" y="586" width="9" height="11" rx="1" />
+    <rect x="200" y="586" width="9" height="11" rx="1" />
+    <rect x="212" y="586" width="9" height="11" rx="1" />
+    <rect x="224" y="586" width="9" height="11" rx="1" />
+    <rect x="236" y="586" width="9" height="11" rx="1" />
+    <rect x="248" y="586" width="9" height="11" rx="1" />
+  </g>
+  <g class="dg-a" aria-hidden="true">
+    <rect x="260" y="586" width="9" height="11" rx="1" />
+    <rect x="272" y="586" width="9" height="11" rx="1" />
+    <rect x="284" y="586" width="9" height="11" rx="1" />
+    <rect x="296" y="586" width="9" height="11" rx="1" />
+    <rect x="308" y="586" width="9" height="11" rx="1" />
+    <rect x="320" y="586" width="9" height="11" rx="1" />
+  </g>
+  <path class="dg-stroke-a" d="M259,600 V603 H330 V600" aria-hidden="true" />
+
+  <text class="dg-label" x="20" y="616">In version 4 the learned pilot could not see</text>
+  <text class="dg-label" x="20" y="629">orders, so the commander acted only through</text>
+  <text class="dg-label" x="20" y="642">launches and the big ships.</text>
+  <text class="dg-label" x="20" y="660">From version 5 it sees its order and can</text>
+  <text class="dg-label" x="20" y="673">follow it or ignore it.</text>
+</svg>

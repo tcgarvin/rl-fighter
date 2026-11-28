@@ -1,0 +1,72 @@
+<svg class="diagram" viewBox="0 0 360 676" role="img" aria-labelledby="kite-drill-title kite-drill-desc">
+  <title id="kite-drill-title">A standard attack drill and a kite drill</title>
+  <desc id="kite-drill-desc">Two attack drills are shown in stacked boxes, seen from above. A drill is a short practice scenario. In both, the learner's squad starts between two enemy groups and is ordered to attack one named enemy. These are sketches, not recorded matches. The Standard attack drill box shows three azure darts in the middle, labelled learner's squad. Two ember enemy darts on the left face a friendly azure freighter on the left, and two on the right face another friendly azure freighter on the right. Each cargo ship uses the full size convoy freighter silhouette, with its freighter label directly below the hull. Short ember arrows point from each enemy toward its freighter. A straight azure order line from the squad ends at an azure ring around one right hand enemy, labelled named target. Usually each enemy group is busy attacking a freighter on its side. The enemies are the script, which never backs away. The clock is 30 s. The Kite drill box repeats the three azure darts in the middle, labelled learner's squad, and two ember darts on each side, without freighters. A dimension line from the left group toward the middle is labelled 260 to 340 m, the starting distance of each enemy group from the squad. The sketch is not to scale. A straight azure order line again points to an azure ring around the named target on the right. That target faces the squad while an ember motion arrow points outward to the right. Short dashed ember shot marks and arrowheads point back toward the squad. Directly below the named target and its motion arrow, a two line label says backs away and shoots back. This illustrates kiting, which a learned target may or may not do. No freighters means nothing holds the target. The whole enemy team is flown by an earlier learned pilot, frozen so it no longer learns. Its orders are hidden from it. The clock is 60 s, room for a chase. The final box, The same in both, lists the attack order on the named target, passed by any damage on it, and the same pay. In this run, half of all attack drills were kite drills. To kite is to fall back while shooting.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="20">Two attack drills</text>
+  <text class="dg-small" x="20" y="37">A drill is a short practice scenario. In both, the</text>
+  <text class="dg-small" x="20" y="50">learner's squad starts between two enemy groups,</text>
+  <text class="dg-small" x="20" y="63">ordered to attack one named enemy.</text>
+  <text class="dg-small" x="20" y="80">Seen from above. A sketch.</text>
+
+  <rect class="box" x="8" y="94" width="344" height="194" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="114">Standard attack drill</text>
+  <text class="dg-small" x="280" y="137" text-anchor="middle">named target</text>
+  <g aria-hidden="true">
+    <path class="dg-a" transform="translate(166 171)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-a" transform="translate(166 189)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-a" transform="translate(185 180)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-a" transform="translate(-48 -265)" d="M84 447 L84 437 L90 434 L96 437 L96 447 Z" />
+    <path class="dg-a" transform="translate(228 -265)" d="M84 447 L84 437 L90 434 L96 437 L96 447 Z" />
+    <path class="dg-b" transform="translate(80 160) rotate(156)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-b" transform="translate(80 192) rotate(204)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-b" transform="translate(280 160) rotate(24)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-b" transform="translate(280 192) rotate(-24)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-stroke-b" d="M72,164 L53,172 M57,167 L53,172 L59,172 M72,188 L53,180 M59,180 L53,180 L57,185 M292,165 L307,172 M301,172 L307,172 L303,167 M288,188 L307,180 M303,185 L307,180 L301,180" />
+    <path class="dg-stroke-a" d="M197,180 L266.4,163.3 M260.6,160.6 L266.4,163.3 L262.5,168.4" />
+    <circle class="dg-stroke-a" cx="280" cy="160" r="11" />
+  </g>
+  <text class="dg-small" x="42" y="199" text-anchor="middle">freighter</text>
+  <text class="dg-small" x="318" y="199" text-anchor="middle">freighter</text>
+  <text class="dg-small" x="180" y="211" text-anchor="middle">learner's squad</text>
+  <text class="dg-small" x="20" y="229">Usually each enemy group is busy attacking</text>
+  <text class="dg-small" x="20" y="242">a freighter on its side. The enemies are the</text>
+  <text class="dg-small" x="20" y="255">script, which never backs away.</text>
+  <text class="dg-small" x="20" y="276">Clock: 30 s</text>
+
+  <rect class="box" x="8" y="300" width="344" height="224" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="320">Kite drill</text>
+  <g aria-hidden="true">
+    <path class="dg-line" d="M70,339 H174 M70,335 V343 M174,335 V343" />
+    <path class="dg-a" transform="translate(166 373)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-a" transform="translate(166 391)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-a" transform="translate(185 382)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-b" transform="translate(70 373)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-b" transform="translate(70 391)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-b" transform="translate(280 372) rotate(180)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-b" transform="translate(314 430) rotate(180)" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" />
+    <path class="dg-stroke-a" d="M197,382 L266.1,373.7 M260.6,370.3 L266.1,373.7 L261.6,378.3" />
+    <circle class="dg-stroke-a" cx="280" cy="372" r="11" />
+    <path class="dg-stroke-b" d="M295,372 H330 M325,368 L330,372 L325,376" />
+    <path class="dg-stroke-b dg-dash" d="M263,395 H248 M240,395 H225 M217,395 H202" />
+    <path class="dg-stroke-b" d="M252,392 L248,395 L252,398 M229,392 L225,395 L229,398 M206,392 L202,395 L206,398" />
+  </g>
+  <text class="dg-small" x="122" y="358" text-anchor="middle">260 to 340 m</text>
+  <text class="dg-small" x="280" y="349" text-anchor="middle">named target</text>
+  <text class="dg-small" x="340" y="395" text-anchor="end">backs away and</text>
+  <text class="dg-small" x="340" y="408" text-anchor="end">shoots back</text>
+  <text class="dg-small" x="180" y="415" text-anchor="middle">learner's squad</text>
+  <text class="dg-small" x="20" y="451">No freighters, so nothing holds the target.</text>
+  <text class="dg-small" x="20" y="464">The whole enemy team is flown by an earlier</text>
+  <text class="dg-small" x="20" y="477">learned pilot, frozen so it no longer learns.</text>
+  <text class="dg-small" x="20" y="490">Its orders are hidden from it.</text>
+  <text class="dg-small" x="20" y="512">Clock: 60 s, room for a chase</text>
+
+  <rect class="box" x="8" y="536" width="344" height="132" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="556">The same in both</text>
+  <text class="dg-small" x="20" y="576">the attack order on the named target</text>
+  <text class="dg-small" x="20" y="589">passed by any damage on it</text>
+  <text class="dg-small" x="20" y="602">the same pay</text>
+  <text class="dg-label" x="20" y="626">In this run, half of all attack drills</text>
+  <text class="dg-label" x="20" y="639">were kite drills.</text>
+  <text class="dg-small" x="20" y="657">To kite is to fall back while shooting.</text>
+</svg>

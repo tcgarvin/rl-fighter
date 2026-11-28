@@ -41,7 +41,7 @@ in `spacefight.commander.eval`, and `pilot_draw` in commander training
 `--pilot-b`, `pilot_draw`) were removed from the code on 2026-11-19 after this result,
 so `run.sh` and `grid.py` need the code at commit `229877d` to rerun.
 
-<!-- figure-idea: the grid as a picture: side a built from a commander (row) and one pilot flying all its ships (column), always facing the same side b of the scripted commander and randomly drawn pilots; helps the reader see what a "cell" is before the tables. -->
+<div data-figure="diagram" data-src="figures/pairing-grid.svg" data-caption="The rows and columns are named in the list below. Every cell faces the same side b, so cells can be compared match by match."></div>
 
 **The grid.** Side a is a commander (row) with one pilot (column) flying all its strike
 craft, the small piloted ships, or with its pilots drawn ship by ship (last column, "per-ship

@@ -1,0 +1,91 @@
+<svg class="diagram" viewBox="0 0 360 888" role="img" aria-labelledby="dock-drills-title dock-drills-desc">
+  <title id="dock-drills-title">The two dock drills</title>
+  <desc id="dock-drills-desc">The two dock drills are short practice scenarios for coming home. One damaged craft is already ordered home. A seed's two drills share the base, the start and the damage. Only the chasers differ. This is a layout sketch, roughly to scale, not a recorded match. Both maps use 0.3 drawing units a metre. Calm: alone and Under fire: one or two chasers are half the drills each. Each map shows the same azure carrier at the centre of dashed distance rings. The labels 150 m and 350 m are centred in short gaps at the leftmost point of their respective rings. The azure damaged dart is drawn about 250 m up and right of home, pointing up and left to illustrate any heading. A hull bar is about a third full, labelled hull 20 to 50%. A dashed azure curved arrow is labelled ordered to dock in the calm map. Home is a carrier under way in half the drills, or a station or the citadel in a quarter each. A short arrow ahead of the carrier is labelled under way. The craft starts 150 to 350 m out, at any bearing, heading and speed, up to 0.8 of its top speed. Under fire repeats the base, rings, damaged craft, hull bar and dock order, with the label same base. Its map sits lower in the panel to leave clear space below the title and half the drills label. Two ember darts point at the damaged craft, with dashed ember attack lines. A faint dashed arc marks their starting zone behind it. A label to their left reads script craft, 90 to 200 m behind it, ordered to attack it. A short ember leader connects that label to the chasers. Breaking off and going home is learned in a fight. Both end the same way. A separate enlarged bay detail shows a carrier, a bay mouth, a dashed capture circle and an arriving dart. The bay takes it in within 10 m of the bay's dock point, moving no faster than 15 m/s against the bay. A drill ends when it docks, is shot down, or runs out of time: three times its straight-line trip at top speed, plus 15 s. Nothing steers it or slows it for it. The layout and rules come from the drill code and the lab's notes on pilot training.</desc>
+
+  <text class="dg-label dg-label--strong" x="20" y="24">The two dock drills</text>
+  <text class="dg-small" x="20" y="41">One damaged craft, already ordered home.</text>
+  <text class="dg-small" x="20" y="54">A seed's two drills share the base, the start</text>
+  <text class="dg-small" x="20" y="67">and the damage. Only the chasers differ.</text>
+  <text class="dg-small" x="20" y="84">Layout sketch, roughly to scale, not a recorded match.</text>
+  <text class="dg-small" x="20" y="97">Both maps: 0.3 units a metre.</text>
+
+  <rect class="box" x="8" y="112" width="344" height="284" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="132">Calm: alone</text>
+  <text class="dg-small" x="340" y="132" text-anchor="end">half the drills</text>
+
+  <path class="dg-loop" d="M282.7,271.8 A105,105 0 0 1 75.6,261 M75.6,239 A105,105 0 0 1 240.2,164" />
+  <path class="dg-loop" d="M138.4,267.2 A45,45 0 0 1 136.4,261 M136.4,239 A45,45 0 1 1 221.6,267.2" />
+  <text class="dg-small" x="75" y="254" text-anchor="middle">350 m</text>
+  <text class="dg-small" x="135" y="254" text-anchor="middle">150 m</text>
+
+  <path class="dg-a" d="M-12,-7 L6,-7 L11,-3 L11,3 L6,7 L-12,7 Z" transform="translate(180 250) scale(1.3)" />
+  <rect class="dg-chip" x="178" y="240" width="7" height="5" rx="1" />
+  <path class="dg-stroke-a" d="M200,250 H220 M216,247 L220,250 L216,253" />
+  <text class="dg-small" x="234" y="254">under way</text>
+
+  <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(217.5 185) rotate(-135)" />
+  <rect class="box" x="208" y="197" width="27" height="5" rx="1" />
+  <rect class="dg-a" x="209" y="198" width="8" height="3" />
+  <text class="dg-small" x="242" y="204">hull 20 to 50%</text>
+  <path class="dg-stroke-a dg-dash" d="M210,190 C193,204 171,216 180,235" />
+  <path class="dg-stroke-a" d="M175,232 L180,235 L181,229" />
+  <text class="dg-small" x="113" y="188">ordered to dock</text>
+
+  <text class="dg-small" x="180" y="284" text-anchor="middle">home: a carrier under way</text>
+  <text class="dg-small" x="180" y="297" text-anchor="middle">(half the drills), or a station</text>
+  <text class="dg-small" x="180" y="310" text-anchor="middle">or the citadel (a quarter each)</text>
+  <text class="dg-small" x="20" y="373">It starts 150 to 350 m out, at any bearing,</text>
+  <text class="dg-small" x="20" y="386">heading and speed, up to 0.8 of its top speed.</text>
+
+  <rect class="box" x="8" y="408" width="344" height="312" rx="3" />
+  <text class="dg-label dg-label--strong" x="20" y="428">Under fire: one or two chasers</text>
+  <text class="dg-small" x="340" y="428" text-anchor="end">half the drills</text>
+
+  <text class="dg-small" x="30" y="454">script craft,</text>
+  <text class="dg-small" x="30" y="467">90 to 200 m behind it,</text>
+  <text class="dg-small" x="30" y="480">ordered to attack it</text>
+  <path class="dg-stroke-b dg-faint" d="M140,463 H214 L224,467" />
+
+  <g transform="translate(0 28)">
+    <path class="dg-loop" d="M282.7,567.8 A105,105 0 0 1 75.6,557 M75.6,535 A105,105 0 0 1 240.2,460" />
+    <path class="dg-loop" d="M138.4,563.2 A45,45 0 0 1 136.4,557 M136.4,535 A45,45 0 1 1 221.6,563.2" />
+    <text class="dg-small" x="75" y="550" text-anchor="middle">350 m</text>
+    <text class="dg-small" x="135" y="550" text-anchor="middle">150 m</text>
+
+    <path class="dg-stroke-b dg-dash dg-faint" d="M182,432.4 A60,60 0 0 1 277.4,487.2 M201.5,459.1 A27,27 0 0 1 244.4,483.8" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(232 441) rotate(110)" />
+    <path class="dg-b" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(250 454) rotate(140)" />
+    <path class="dg-stroke-b dg-dash" d="M229.3,448.5 L220.2,473.5 M243.6,459.3 L224.5,475.2" />
+    <path class="dg-stroke-b" d="M218.2,468.2 L220.2,473.5 L225.2,470.6 M226,470 L224.5,475.2 L230,474.6" />
+
+    <path class="dg-a" d="M-12,-7 L6,-7 L11,-3 L11,3 L6,7 L-12,7 Z" transform="translate(180 546) scale(1.3)" />
+    <rect class="dg-chip" x="178" y="536" width="7" height="5" rx="1" />
+    <path class="dg-stroke-a" d="M200,546 H220 M216,543 L220,546 L216,549" />
+    <text class="dg-small" x="234" y="550">under way</text>
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(217.5 481) rotate(-135)" />
+    <rect class="box" x="208" y="493" width="27" height="5" rx="1" />
+    <rect class="dg-a" x="209" y="494" width="8" height="3" />
+    <path class="dg-stroke-a dg-dash" d="M210,486 C193,500 171,512 180,531" />
+    <path class="dg-stroke-a" d="M175,528 L180,531 L181,525" />
+    <text class="dg-small" x="180" y="579" text-anchor="middle">same base</text>
+    <text class="dg-small" x="20" y="672">Breaking off and going home is learned</text>
+    <text class="dg-small" x="20" y="685">in a fight.</text>
+
+  </g>
+
+  <g transform="translate(0 28)">
+    <rect class="box" x="8" y="704" width="344" height="148" rx="3" />
+    <text class="dg-label dg-label--strong" x="20" y="724">Both end the same way</text>
+    <path class="dg-a" d="M-12,-7 L6,-7 L11,-3 L11,3 L6,7 L-12,7 Z" transform="translate(51 758) scale(2)" />
+    <rect class="dg-chip" x="63" y="753" width="11" height="10" rx="1" />
+    <circle class="dg-stroke-a dg-dash" cx="75" cy="758" r="10" />
+    <path class="dg-a" d="M-6,-4 L6,0 L-6,4 L-3,0 Z" transform="translate(91 758) rotate(180) scale(0.8)" />
+    <text class="dg-label" x="112" y="744">The bay takes it in within 10 m of</text>
+    <text class="dg-label" x="112" y="757">the bay's dock point, moving no</text>
+    <text class="dg-label" x="112" y="770">faster than 15 m/s against the bay.</text>
+    <text class="dg-small" x="20" y="796">A drill ends when it docks, is shot down, or</text>
+    <text class="dg-small" x="20" y="809">runs out of time: three times its straight-line</text>
+    <text class="dg-small" x="20" y="822">trip at top speed, plus 15 s. Nothing steers it</text>
+    <text class="dg-small" x="20" y="835">or slows it for it.</text>
+  </g>
+</svg>
